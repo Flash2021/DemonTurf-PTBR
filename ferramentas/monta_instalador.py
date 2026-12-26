@@ -15,7 +15,7 @@ DESTINO = {  # pasta de dados de cada jogo, a partir da pasta do Demon Turf na S
     'tw': 'Demon Turf_Data\\Demon Turf Tower\\Demon Turf TOWER_Data',
     'lancador': 'Demon Turf_Data',
 }
-if os.path.isdir('instalador/arquivos'): shutil.rmtree('instalador/arquivos')
+if os.path.isdir('instalador/arquivos'): shutil.rmtree('\\\\?\\' + os.path.abspath('instalador/arquivos'))
 lista = []
 for j, dest in DESTINO.items():
     for d, _, fs in os.walk(f'saida/{j}'):
@@ -23,7 +23,7 @@ for j, dest in DESTINO.items():
             p = os.path.join(d, f); rel = os.path.relpath(p, f'saida/{j}')
             alvo = dest + '\\' + rel.replace('/', '\\')
             lista.append((alvo, sha(os.path.join('backup', j, rel)), sha(p)))
-            q = os.path.join('instalador', 'arquivos', alvo.replace('\\', '/'))
+            q = '\\\\?\\' + os.path.abspath(os.path.join('instalador', 'arquivos', alvo))  # aceita caminho longo (> 260)
             os.makedirs(os.path.dirname(q), exist_ok=True)
             shutil.copyfile(p, q)
 lista.sort()
