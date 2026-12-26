@@ -1,0 +1,3015 @@
+
+## [Turf 2] Turf 2 Citizen Random 1
+L0001 Armadageddonite: You don't seem from around here?
+L0002 Beebz: Well, remember this face <wave intensity=5>crabbo</wave>, cus' I'll be your boss soon enough!
+
+## [Turf 2] Turf 2 Citizen Random 2
+L0003 Armadageddonite: Looks like the cap'n is off sailing again.
+L0004 Beebz: Nuh-uh, I'm right here!
+L0005 Armadageddonite: You? Our boss, lil' one? <wave intensity=5>Hoho</wave>. I doubt it.
+
+## [Turf 2] Turf 2 Citizen Random 3
+L0006 Beebz: Yo! How's it hanging, crabman?
+L0007 Armadageddonite: <wave intensity=5> Ummm...</wave> The name's Jim, who are you exactly?
+
+## [Turf 1] Turf 1 Citizen Random 1 (State1)
+L0008 Apocadesertian: Howdy' stranger!
+L0009 Beebz: Not for long piggy! I'll be your boss soon enough!
+L0010 Apocadesertian: <wave intensity=5>*snort*</wave>
+
+## [Turf 1] Turf 1 Citizen Random 2 (State1)
+L0011 Apocadesertian: It be one o'dem dry days today, lemme' tell ya.
+L0012 Beebz: What are you talking about? This is a desert, it's always dry?!
+L0013 Apocadesertian: Well, today be drier still then.
+
+## [Turf 1] Turf 1 Citizen Random 3 (State1)
+L0014 Apocadesertian: Who are you calling small?!
+L0015 Beebz: <wave intensity=5>Ummm...</wave> I certainly didn't?
+L0016 Apocadesertian: Well, somebody did and I ain't gonna take it.
+
+## [Forktown/Forktown Citizens] Forktown Citizen Random 1
+L0017 Forktowner: Hey Beebz, off to take on the Demon King again?
+L0018 Forktowner: <wave intensity=5>Hahahahaha!</wave>
+L0019 Beebz: Whatever, you'll all believe me soon enough...
+
+## [Forktown/Forktown Citizens] Forktown Citizen Random 2
+L0020 Forktowner: Luci told me all about your grand adventures, Beebz!
+L0021 Beebz: <wave intensity=5>Wh-What</wave> did she say?
+L0022 Forktowner: How adorable it is. Taking on the big guy, it's just too cute!
+L0023 Beebz: <wave intensity=5>Grrrrr....</wave>
+
+## [Forktown/Forktown Citizens] Forktown Citizen Random 3
+L0024 Forktowner: <wave intensity=5>Na nana na naaa!</wave> It's lil' Beebz trying to be the big boss!
+
+## [Midgi] Midgi Beebz Room 1
+L0025 Midgi: Yo Beebz! You... Look annoyed?
+L0026 Beebz: Heck yeah I am. That turd of a Demon King taunted me in my dreams.
+L0027 Midgi: <wave intensity=5>Wh-what?!</wave> You think i-it was actually him?
+L0028 Beebz: I dunno, but I'm more pumped than ever to kick his butt!
+L0029 Midgi: <wave intensity=5>Hehe...</wave> Sounds about right.
+L0030 Midgi: Good thing I figured out exactly <wave intensity=5>whose</wave> butt to kick first! Head up to the town square towards the large bridge.
+L0031 Midgi: You'll see the Demon King's castle gate in front of you, but alas, to power it on we'll need to collect batteries first.
+L0032 Midgi: And the Apocadesert gang has a bunch of them! So turn left and enter that portal and you'll be their turf leader in <wave intensity=5>no time</wave>!
+L0033 Beebz: Alright, let's wreck the Apocadesert gang!
+
+## [Luci] Luci Forktown 1
+L0034 Luci: <wave intensity=5>Oh!</wave> Hey! You look a little grouchy this morning.
+L0035 Beebz: Hey Luce... The Demon King taunted me in my dreams last night.
+L0036 Luci: H-He did? What did the boss say? What did he say <wave inensity=5>exactly</wave>?
+L0037 Beebz: What does it matter? It was just a dream anyway?
+L0038 Luci: <wave intensity=5>Oh!</wave>
+L0039 Luci: Right, yes. Of course it was just a dream and not <wave intensity=5>actually</wave> him.
+L0040 Beebz: ...
+L0041 Luci: Well... Good luck on your little adventure then, Beebzie!
+L0042 Beebz: It's not just a little adventure Luce... I'm actually gonna do it, <wave intensity=5>count on it.</wave>
+
+## [Forktown] Forktown Mod Shop 1
+L0043 Nubi: If it isn't my favorite little demon. Hello Beebz.
+L0044 Beebz: Sup Nubi! Today's the day!
+L0045 Nubi: <wave intensity=5>Ah.</wave> The day of the Demon King's demise, is it?
+L0046 Beebz: Heck yeah it is.
+L0047 Nubi: <wave intensity=5>Sigh...</wave> What is it with children and their insistence to show off.
+L0048 Nubi: My kid's just the same.
+(=L0040) Nubi: ...
+L0049 Beebz: Uh... Everything okay?
+L0050 Nubi: Mh... Yes, actually! Alright Beebz, bring me any sweets you might find and I'll exchange them for some magic mods.
+L0051 Nubi: I'll even let you test them free of charge in my little playground.
+L0052 Nubi: You can browse them in my terminal. (And equip them in the pause menu!)
+L0053 Nubi: How does that sound?
+L0054 Beebz: That sounds freaking awesome? Thanks Nubi!
+
+## [Forktown] Forktown Vanity Shop 1
+L0055 Frankie: Bonjour, madame. Comment puis-je vous aider?
+L0056 Beebz: <wave intensity=5>Um...</wave> What?
+L0057 Frankie: Nobody's cultivated in this hole of a town, Demon King help me.
+L0058 Frankie: I said, how can I help you today, madame?
+L0059 Beebz: I dunno, what'chu got?
+L0060 Frankie: <wave intensity=5>*sigh*</wave> I specialize in dyes.
+L0061 Frankie: I can dye your hair, or your clothes, to make you feel fresh and beautiful.
+L0062 Frankie: Just step over to my terminal to buy them. (And equip them in the pause menu!)
+
+## [Forktown] Forktown Arcade Quest 1
+L0063 Vlad: <wave intensity=5>*sigh*</wave>
+L0064 Beebz: <wave intensity=10>Woaaaaah!</wave> You're a skeleton! And you're upside down!
+L0065 Vlad: How very astute of you, truly your abilitiez of perzeption are a zight to behold.
+L0066 Beebz: Yeah, alright smart guy, I get it. Just sayin' you looked cool is all.
+L0067 Beebz: So! What <wave intensity=5>is</wave> this place?!
+L0068 Vlad: It uzed to be the hottezt place in town. Arcadez with fun gamez for everyone to enjoy.
+L0069 Vlad: But zat waz a long time ago. Now I've got no arcadez left, everything waz stolen from me.
+L0070 Beebz: I think I saw some around town, actually. Want me to bring them back here?
+L0071 Vlad: Doez it matter? Do what you want.
+L0072 Beebz: Oooookay then.
+
+## [Forktown] Forktown Arena Quest 1
+L0073 Rodinger: YOU!
+L0074 Beebz: Umm... Me?
+L0075 Rodinger: YES YOU!
+L0076 Rodinger: WANT TO TEST YOUR METTLE IN COMBAT?!
+L0077 Beebz: S...Sure?
+L0078 Rodinger: ONLY THE STRONGEST SURVIVE THE GLORIOUS BATTLE THAT AWAITS YOU IN THE COLOSSEUM
+L0079 Beebz: I'm... I'm gonna go now.
+
+## [Forktown] Forktown Challenges Quest 1
+L0080 MrMint: Hey, hey, <wave intensity=5>heeeeeeyyyyyyyyy</wave>!
+L0081 Beebz: Woah, dial it down a bit dude.
+L0082 MrMint: But why should I when it's such a beautiful <wave intensity=5>dayyyyy</wave>?
+L0083 Beebz: Uh-huh... Is that... Is that just a mouth drawn on a piece of cloth?
+L0084 MrMint: No, no, no, no. Of course not! No, no, <wave intensity=5>nooooo</wave>!
+L0085 Beebz: Yeah that definitely is. Actually... You look exactly like some of my favorite lollipops...
+L0086 MrMint: <wave intensity=5>Nooooo!</wave> I'm definitely a mint, not a lollipop! Please don't lick me to verify, okay?
+L0087 MrMint: Tell me, wager a game of luck?
+L0088 MrMint: I've got some b-e-a-<wave intensity=5>uuuuuuuuuuu</wave>tiful trials that you might enjoy!
+L0089 MrMint: <wave intensity=5>Yes, yeeeeees</wave>!
+L0090 Beebz: S-Sure...
+
+## [Forktown] Forktown Soccer Quest 1
+L0091 Minoa: Ahaha!
+L0092 Minoa: HA HA HA!
+L0093 Beebz: What's so funny?
+L0094 Minoa: Imagining YOU failing at Demon Soccer Golf, of course!
+(=L0092) Minoa: HA HA HA!
+L0095 Beebz: Are you <wave intensity=5>kidding</wave> me?!
+L0096 Beebz: I freaking RULE at Demon Soccer Golf.
+L0097 Minoa: Oh yeah? Prove it, shrimp!
+L0098 Beebz: Oh, it's ON princess.
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 1
+(=L0080) MrMint: Hey, hey, <wave intensity=5>heeeeeeyyyyyyyyy</wave>!
+L0099 Beebz: Ugh, you again.
+L0100 MrMint: I was just watching some good ol' TV, my favorite soap opera's on!
+L0101 MrMint: I love some juicy <wave intensity=5>dramaaaaa</wave>!
+L0102 Beebz: Uh-huh...
+L0103 MrMint: Anyway, looks like you're making great progress. <wave intensity=5>Bravooooo!</wave>!
+L0104 Beebz: S-Sure.
+L0105 MrMint: Don't let me stop you, good luck finishing my <wave intensity=5>beautifuuuuul</wave> challenge! Haha!
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 2
+L0106 MrMint: Why, hello again! <wave intensity=5>Sooooooo</wave> nice to see you!
+L0107 MrMint: I'm having lunch, care to join me?
+L0108 Beebz: You... Only have one chair here.
+L0109 MrMint: Oh. what does that matter. I could sit on your <wave intensity=5>laaaaaap</wave>?
+L0110 Beebz: I'm good.
+
+## [Forktown/Forktown Citizens] Forktown Citizen Well Joke
+L0111 Forktowner: Nobody knows who built this well.
+L0112 Beebz: Uh-huh..?
+L0113 Forktowner: It's not <i>well</i> documented.
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 3
+L0114 MrMint: Why, <wave intensity=5>hellooooooo</wave> there!
+(=L0040) Beebz: ...
+L0115 MrMint: No need to respond, let's just <wave intensity=5>enjooooy</wave> this natural breeze!
+L0116 Beebz: Sure, sure. As natural as that grin on your face.
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 4
+L0117 MrMint: <wave intensity=5>Whooo-weeee</wave>, it's a tad cramped in here, huh?
+L0118 Beebz: I don't even want to think about <i>what</i> this place is.
+L0119 MrMint: Ah, but it is the <wave intensity=5>beeeeeest</wave> fishing spot I know. Care to join me?
+L0120 Beebz: Yeeaaaah, no.
+
+## [Turf 1] Turf 1 Citizen Random 1 (State2)
+L0121 Apocadesertian: 'Dem be a beautiful night sky tonight.
+L0122 Beebz: Sure, plus it's finally a little less warm.
+L0123 Apocadesertian: Heat too strong for ya, lil' boss?
+L0124 Beebz: Pff, no.
+
+## [Turf 1] Turf 1 Citizen Random 2 (State2)
+L0125 Apocadesertian: I gotta be honest, missy, I did not think ya'd become our boss.
+L0126 Beebz: Told you it would happen though!
+L0127 Apocadesertian: Seeing it happen be a whole different thang, lemme tell ya.
+
+## [Turf 1] Turf 1 Citizen Random 3 (State2)
+L0128 Apocadesertian: I'm dang proud seeing a lil' one like me become the big guy.
+L0129 Beebz: Who are you calling little, huh?
+L0130 Apocadesertian: <wave intensity=5>Hehe...</wave> Fair enough.
+
+## [Turf 1/Special Dialogue] Turf 1 Citizen Baba Yaga
+L0131 Apocadesertian: Well, golly.
+L0132 Beebz: You seeing this?!
+L0133 Apocadesertian: Sure can, boss. Kinda unbelievable, ain't it?
+
+## [Turf 1/Special Dialogue] Turf 1 Citizen Vault Guard State1
+L0134 Apocadesertian: Stop it right thur missy! Ain't no one getting past'us!
+L0135 Beebz: Oh yeah? Watch me!
+L0136 Apocadesertian: <wave intensity=5>W-We... </wave> We are? We're guards after all, protectin' our stash.
+L0137 Apocadesertian: Probably shouldn'ta said that.
+
+## [Turf 1/Special Dialogue] Turf 1 Citizen Vault Guard State2
+L0138 Male Pigman: Howdy, boss mam!
+L0139 Beebz: Sup! Gonna let me through this time?
+L0140 Male Pigman: <wave intensity=5>I-I... </wave> I'm not sure boss, I need'a ask the chief here...
+L0141 Beebz: Eh, don't bother. I'll just take the same route I took last time!
+L0142 Beebz: . . .
+L0143 Beebz: Also, why's there water leaking out of the vault?
+L0144 Male Pigman: Umm... Dunno.
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 5
+L0145 MrMint: <wave intensity=5>Hooooo, booooooy...</wave>
+L0146 Beebz: ... What?
+L0147 MrMint: I bought myself a house but, <wave intensity=5>boyyy ohhh booooy</wave> it doesn't come with any instructions.
+L0148 Beebz: You bought... A house you need to assemble yourself?
+L0149 MrMint: <wave intensity=5>Hahaaaa!</wave> Yup! Isn't it fun?!
+L0150 Beebz: Doesn't look it, no.
+L0151 MrMint: <wave intensity=5>...</wave>
+L0152 MrMint: It totally is, <wave intensity=5>yuuuuup!</wave>
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 6
+L0153 MrMint: Oh, you lil' <wave intensity=5>cutie-patootie</wave>, yes you are!
+L0154 Beebz: W-What's happening here?
+L0155 MrMint: I got myself a little pet pig, isn't he <wave intensity=5>adooooorable</wave>?
+L0156 Beebz: You do know these are... Basically baby Apocadesertians, right?
+(=L0040) MrMint: ...
+L0157 MrMint: <wave intensity=5>Hahaha haaa....</wave>
+
+## [Turf 1/Beebz Solo] Turf 1 Beebz Solo Graffiti
+L0158 Beebz: Hehe, whoever tagged this got my features <wave intensity=5>juuuuust</wave> right.
+
+## [Turf 1] Turf 1 Citizen Miner 1 (State1)
+L0159 Miner: You betta not be thinkin' about minin' this ore over here, missy.
+L0160 Beebz: Don't need to, piggo! I'll own your stash soon enough!
+
+## [Turf 1] Turf 1 Citizen Miner 1 (State2)
+L0161 Miner: Howdy boss.
+L0162 Beebz: Sup! How's the mining going?
+L0163 Miner: Just fine, boss, juuust fine.
+
+## [Turf 1/Special Dialogue] Turf 1 Citizen Scientist 1
+L0164 Scientist: 'I be darned how'd ya get up here, boss?
+L0165 Beebz: <wave intensity=5>Psht!</wave> Easy peasy for someone like me, buddy.
+L0166 Scientist: But of course I should'a known. Whadda'ya think of my newest invention?
+L0167 Beebz: Is that... A shark?!
+L0168 Scientist: Better than that, a submarine primed'ta attack the Armadageddon turf.
+L0169 Beebz: <wave intensity=5>Oh ho ho ho!</wave> Very good fella, very good.
+
+## [Turf 1/Special Dialogue] Turf 2 Citizen Anarchist1
+L0170 Beebz: Yo! This isn't your turf?
+L0171 Armadageddonite: <wave intensity=5>But it will be!</wave> Down with the Apocadesertians!
+
+## [Turf 1/Special Dialogue] Turf 2 Citizen Anarchist2
+L0172 Armadageddonite: <wave intensity=5>Burn their belongings!</wave>
+
+## [Turf 1/Special Dialogue] Turf 2 Citizen Anarchist3
+L0173 Armadageddonite: <wave intensity=5>Long live the Armadaggedonites!</wave>
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 7
+L0174 MrMint: <wave intensity=5>Bum bum bummm! Boop boop bah</wave>!
+L0175 Beebz: Uhh... what are those sounds coming from your mouth?
+L0176 MrMint: Oh heeyy, I'm so glad to see you! Band practice starts in just a few minutes but I forgot my bass.
+L0177 Beebz: Didn't know you were in a band. How many of you are there?
+L0178 MrMint: Me and... That's it! <wave intensity=5>You interesteeed</wave>?
+L0179 Beebz: Um, no.
+
+## [Turf 3] Turf 3 Citizen Random 1
+L0180 New Neo Citizen: I don't care much about your ambitions of becoming our leader, little lady.
+L0181 Beebz: Well, I don't give a <wave intensity=5>hoot</wave> about your opinion, old man!
+
+## [Turf 3] Turf 3 Citizen Random 2
+L0182 New Neo Citizen: Your dress is rather peculiar, what gang are you from, young one?
+L0183 Beebz: The Beebz gang of "kick butt and chew bubble-gum"!
+
+## [Forktown] Forktown Battery Thief
+L0184 Resistance: Hmpf.
+L0185 Beebz: <wave intensity=5>Sooooo...</wave> What's this place about?
+L0186 Resistance: Dun' think I need'a tell ya, impy.
+L0187 Beebz: Riiiight, right... Judging by the dozens of posters lying around, you're trying to start a riot against the big DK.
+(=L0142) Resistance: . . .
+L0188 Beebz: <wave intensity=5>Yeaaah</wave> bud, your hideout kinda stinks.
+L0189 Beebz: But that's okay! I'm planning to overthrow him anyway so I'm on your side.
+L0190 Resistance: I'dat right?
+L0191 Beebz: Yeah.
+L0192 Beebz: So, what can you bring to the table? Living one armed bandit?
+(=L0142) Resistance: . . .
+L0193 Resistance: Heh...
+L0194 Resistance: <wave intensity=5>HEAH HAH HAH HAAAA!!!</wave>
+L0195 Resistance: Ya' got spunk a'right, da't be clear. I'll cut ya' a deal, innit.
+L0196 Beebz: Uh-huuuh?
+L0197 Resistance: If ya' can't beat a turf, ya cun hire me an'de gang to steal deir batteries for ya.
+L0198 Beebz: For real?
+L0199 Resistance: Suuure.
+L0200 Resistance: Jus' gonna cost'ya a preddy pennie y'know wadda mean? Though I'll let ya reclaim it too, got it?
+L0201 Beebz: Got it!
+
+## [Turf 2] Turf 2 Citizen Random 1 (State2)
+L0202 Armadageddonite: 'Hoy Cap'n!
+L0203 Beebz: Captain, huh? Yeah I like the sound of that alright!
+
+## [Turf 2] Turf 2 Citizen Random 2 (State2)
+L0204 Armadageddonite: You told me and I didn't listen, sorry!
+L0205 Beebz: Told you what?
+L0206 Armadageddonite: That you'd become our boss, of course!
+
+## [Turf 2] Turf 2 Citizen Random 3 (State2)
+L0207 Beebz: Sup, crabby!
+L0208 Armadageddonite: <wave intensity=5> Sigh...</wave> You're our boss now but please don't push my buttons.
+
+## [Turf 2/Special Dialogue] Turf 2 Citizen Spiral Highway
+L0209 Beebz: Woah, this wasn't here before?!
+L0210 Armadageddonite: Yup, I have <wave intensity=5>nooooooo</wave> idea who built this monstrosity. Yeesh.
+
+## [Turf 2/Special Dialogue] Turf 2 Nessie Artist
+L0211 Beebz: ... Is this supposed to be..?
+L0212 Artist: My artisitc rendition of Nessie the infamous? You bet!!
+L0213 Artist: Doesn't it look JUST like it?
+L0214 Beebz: <wave intensity=5>Suuuuuure.</wave>
+L0215 Artist: I travel from turf to turf with my baby!
+
+## [Turf 2/Special Dialogue] Turf 2 Citizen Hidden Button
+L0216 Armadageddonite: <wave intensity=5>Listen. To. This.</wave>
+L0217 Armadageddonite: Every day I pour my SHELL into baking this delicious cake.
+L0218 Armadageddonite: <wave intensity=5>And every day...</wave>
+L0219 Armadageddonite: Sorry, this just gets me so mad.
+L0220 Armadageddonite: Every day, these hooligan kids grab it from the counter and <wave intensity=5>EAT IT</wave>.
+L0221 Armadageddonite: So, this time, I hid it high up in the sky. No one will be able to steal it from me.
+L0222 Armadageddonite: Unless they find the hidden lever behind the hou...
+L0223 Armadageddonite: <wave intensity=5>!!!</wave>
+L0224 Armadageddonite: N-Nevermind, go away!
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 9
+L0225 MrMint: <wave intensity=5>Oooo, tasty</wave>!
+L0226 Beebz: What is?
+L0227 MrMint: I'm starting a bed and breakfast and I think I finally have the breakfast dish ready for action! <wave intensity=5>Waaaaanna tryyy</wave>??
+L0228 Beebz: Like I said, what is it?
+L0229 MrMint: It's pigs in a blanket with some sand for flavoring!  It's all the rage in Apocadesert and is spreading to the other turfs!
+L0230 Beebz: ...I think that'll be a no from me.
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 8
+L0231 Beebz: Someone looks like they're ready for the... beach?
+L0232 MrMint: Ohhh, I just came back from there, but it was closed off due to crusties letting their shells loose in the water.
+L0233 Beebz: Y'know you're holding a spiked shell in your hands now, right?
+L0234 MrMint: Oww, I got an ouchie! Can you help mend my poor, poor booboo?
+(=L0063) Beebz: <wave intensity=5>*sigh*</wave>
+
+## [Turf 2/Special Dialogue] Turf 2 Citizen Hidden Room Sewers
+L0235 Armadageddonite: <wave intensity=5>W-Woah!</wave>
+L0236 Armadageddonite: <wave intensity=5>Umm...</wave>Excuse me, but, MAJOR invasion of privacy.
+L0237 Beebz: Woops!
+
+## [Turf 2/Special Dialogue] Turf 2 Prankie
+L0238 Beebz: Woah, you look EXACTLY like Frankie from the shop!
+L0239 Prankie: Yeah dude, I'm like. a distant cousin of his or somethin'?
+L0240 Beebz: <wave intensity=5> S-Sure, but cousins don't look THAT similar...</wave>
+L0241 Prankie: Eh, it happens. Name's Prankie, by the by! Sup!
+L0242 Beebz: Of course it is. Sup, Prankie!
+
+## [Turf 3] Turf 3 Citizen Special Punk
+L0243 Owlman Punk: <wave intensity=5>DOWN WITH THE ARMADAGEDDONITES!</wave>
+L0244 Owlman Punk: <wave intensity=5>LONG LIVE US NEOS!</wave>
+L0245 Beebz: Oookay, then.
+L0246 Beebz: Pretty cool tag though!
+L0247 Owlman Punk: Oh! Thank you!
+
+## [Midgi/Turf 2] Midgi Turf 2 Cave Special
+L0248 Midgi: <wave intensity=5>Hey Beebz!</wave> Didn't expect you to drop by my office!!
+L0249 Beebz: Um.
+L0250 Beebz: I didn't expect you to have an office. Or for it to be in this cave.
+L0251 Midgi: I need some place to work on our turf takeover plans, don't I?
+L0252 Beebz: Fair point!
+L0253 Midgi: Working around water calms me down, this is my home turf after all.
+
+## [Forktown] Bellini Dog Petting
+L0254 Bellini: <wave intensity=5> Yipp! Yipp!</wave>
+L0255 Beebz: D'aw, aren't you an absolute cutie!
+L0256 Beebz: Come here!
+L0257 Bellini: <wave intensity=5>~~~</wave>
+L0258 Beebz: Do you like that belly rub? Aren'chu a good girl! Yes you are!
+
+## [Demon King] Tutorial Demon King 1
+L0259 Demon King: <wave intensity=5>Would ya' look a'dat!</wave> Didn'expect such a lil' demon to walk into'ma dreams!
+L0260 Beebz: Oh yeah? Well, I didn't expect to see a chump like you while sleeping either, but here we are.
+L0261 Demon King: <wave intensity=5>Ha! Ha! Ha!</wave> You got spunk kid, I give'ya that.
+L0262 Beebz: <wave intensity=5>Psht!</wave> I got more than that coming your way, dingus! It's time for my butt to sit on your throne.
+L0263 Demon King: Suuuure, sure.
+
+## [Demon King] Tutorial Demon King 2
+L0264 Demon King: <wave intensity=5>Ohhh! Ahhh! Bravo!</wave>
+L0265 Beebz: Yeah, I could really do without the sarcasm, buddy.
+L0266 Demon King: But ya' doing so well, yes ya' are!  <wave intensity=5>Yes ya' are!</wave>
+
+## [Demon King] Tutorial Demon King 3
+L0267 Demon King: Ya truly believe you can beat <wave intensity=5>ME?! De' KING?</wave>
+L0268 Beebz: Psht, easy buddy. Just you wait, once I'm done with this weird dream I'm having.
+L0269 Demon King: Ya think this is your dream? <wave intensity=5>Ha! Ha! Ha!</wave>
+L0270 Demon King: Ya' don't stand'a chance, runt. No one will even cheer ya' on.
+L0271 Beebz: !!!
+L0272 Beebz: <wave intensity=5> W-Whatever...</wave>
+
+## [Demon King] Tutorial Demon King 4
+L0273 Demon King: <wave intensity=5>Ha! Ha! Ha!</wave> Fine, lil' runt. Good luck on bringin' me down. Dis'll be fun ta'watch! <wave intensity=5>Ha! Ha! Ha!</wave>
+L0274 Beebz: Just you wait... <wave intensity=5> Just you wait...</wave>
+
+## [Demon King] Curse Zone Demon King
+L0275 Demon King: <wave intensity=5>Ha! Ha! Ha!</wave> Ya' entered my domain now, runt! Good luck dealin' with my curse!
+
+## [Turf 3] Turf 3 Citizen Construction Female
+L0276 Construction Worker: Please be careful, sir. There's a lot of construction going on around here.
+L0277 Beebz: S-Sir?! I'm a girl, pal!!
+
+## [Turf 3] Turf 3 Citizen Construction Male
+L0278 Construction Agent: You shouldn't be here without a helmet.
+L0279 Beebz: Psht, it's gonna take more than a bunch'a bricks to get me down!
+
+## [Turf 3] Bellini Shopping
+(=L0254) Bellini: <wave intensity=5> Yipp! Yipp!</wave>
+
+## [Turf 3] Turf 3 Shopping 1
+L0280 Beebz: Hey lady, why is the street closed off?
+L0281 New Neo Citizen: There's a curse going around that is making the shutters go up.
+L0282 New Neo Citizen:  If you could deal with the one in my store, it should fix the problem....please??
+L0283 Beebz: .*sigh*
+L0284 New Neo Citizen: I'll pay you back later, I promise!
+L0285 Beebz: ....Alright fine, I have to get through here anyway.
+
+## [Turf 3] Turf 3 Shopping 2
+L0286 New Neo Citizen: This darn curse is keeping my profits away from me!
+(=L0040) Beebz: ...
+L0287 New Neo Citizen: Er, keeping me away from my loving, loyal customers from getting what they need!
+
+## [Turf 4] Turf 4 Citizen Random 1
+L0288 Temple Golem: Hey there, inferior organic life matter!
+L0289 Beebz: E-Excuse me?
+L0290 Temple Golem: No need to apologize for your inferiority, it is <wave intensity=5>not</wave> your fault!
+L0291 Beebz: Grrr...!
+
+## [Turf 4] Turf 4 Citizen Random 2
+L0292 Shiny Golem: Aren't you adorable for an organic life form! The other turfs of this world are truly fascinating!
+L0293 Beebz: Can it, brick boy, or I'm gonna get my hammer.
+
+## [Turf 4] Turf 4 Forktown Explorer Random 1
+L0294 Forktown Explorer: Exploring Peak Plateau's quite exciting!
+L0295 Beebz: Why's that?
+L0296 Forktown Explorer: Well, did you you know for example, that the Golems were only recently awoken?
+L0297 Forktown Explorer: <wave intensity=5>And it happened because of us snooping in their ruins?!</wave>
+L0298 Forktown Explorer: So yeah, they're pretty new when it comes to turf wars but man, they are STRONG.
+
+## [Forktown] Beebz : Closed Doors
+L0299 Beebz: "Closed for the day, come back later."
+L0300 Beebz: Alright then, guess I will.
+
+## [Midgi] Midgi Beebz Room 1-2
+L0301 Midgi: You still know how to get there right?
+L0302 Midgi: Hop on over to the town square and walk towards the castle! Then take a left on the bridge!
+
+## [Turf 3] Turf 3 Citizen Random 1 (State2)
+L0303 New Neo Citizen: Greetings sensei, how may I aid you today?
+L0304 Beebz: <wave intensity=5>Ohhhh!</wave> Your tone sure has changed now!
+
+## [Turf 3] Turf 3 Citizen Random 2 (State2)
+L0305 New Neo Citizen: I believe your dress is going to become quite popular, sensei.
+L0306 Beebz: What can I say, I'm a trendsetter.
+
+## [Turf 3] Turf 3 State2 Shiny Golem
+L0307 Shiny Golem: Oh. What are <wave intensity=5>you</wave> doing here?
+L0308 Shiny Golem: I thought this course was only for exclusive members who...
+L0309 Shiny Golem: Should I say, dress better.
+L0310 Beebz: Gee, alright goldielocks, suit yourself.
+
+## [Turf 3] Turf 3 State2 Diplomat Golem
+L0311 Shiny Golem: I'm one of the few of my kind who seeks peace with organics.
+L0312 Shiny Golem: New Neo City included, for their technology is admirable.
+L0313 Beebz: <wave intensity =5>Yeaaaah</wave>, I don't think the Demon King will allow for peace but good for you for trying!
+
+## [Turf 3] Turf 3 State2 Diplomat Owl
+L0314 New Neo Citizen: If we could only combine our technology with that of the Peak Plateaunians...
+L0315 New Neo Citizen: Proposing peace only makes sense, why do neither of our leaders accept that?
+
+## [Forktown/Forktown Citizens] Forktown Guards S1
+L0316 Forktowner: HALT! None shall pass this gate to the Demon King!
+L0317 Beebz: Uhhh... Yeah, duh? You don't need to guard a gate that can't turn on anyway.
+L0318 Forktowner: W-what?
+L0319 Beebz: Ugh... Batteries? To turn it on? Ring any bells, genius?
+L0320 Forktowner: But... We were ordered to guard the gate.
+(=L0040) Beebz: ...
+
+## [Forktown/Forktown Citizens] Forktown Bar 1
+L0321 Forktowner: Where the heck's my waiter?! I've ordered my bubbly <wave intensity=5>ages ago...<wave>
+L0322 Beebz: Your... Bubbly?
+L0323 Forktowner: Oh, you don't need to know what that is, hun. You're what, around a thousand years old?
+L0324 Forktowner: Faaaaar too young to even think about bubbly.
+(=L0102) Beebz: Uh-huh...
+
+## [Forktown/Forktown Citizens] Forktown Bar 2
+L0325 Forktowner: I'll be honest with you, these seats do NOT look comfy. Who designed these?!
+
+## [Forktown/Forktown Citizens] Forktown Stage 1
+L0326 Forktowner: Demon Soccer Golf is <wave intensity=5>THE BEST</wave>, isn't it?
+L0327 Beebz:  I guess.
+L0328 Forktowner: SO much better than Demon Hockey Baseball. I do <wave intensity=5>NOT</wave> see what people enjoy in that.
+L0329 Forktowner: Though, I have to admit.. The floating stage is a bit of a problem if the player isn't good.
+L0330 Forktowner: Seen a few share of roofs destroyed from those falling balls.
+
+## [Forktown/Forktown Citizens] Forktown Ruins 1
+L0331 Forktowner: I'm hard at work here, building my dream house!
+L0332 Beebz: Your dream house? Here?
+L0333 Forktowner: Fair enough, this isn't really prime real estate, huh?
+
+## [Forktown/Forktown Citizens] Forktown Market 1
+L0334 Forktowner: I honestly don't even know why I come down here anymore.
+(=L0295) Beebz: Why's that?
+L0335 Forktowner: Just look around, there's absolutely nothing to buy in this run down market.
+
+## [Forktown/Forktown Citizens] Forktown Market 2
+L0336 Forktowner: Mmmhh...
+L0337 Forktowner: <wave intensity=5>Mmmhh...</wave>
+L0338 Forktowner: <wave intensity=5>MMMMMHHHH...</wave>
+L0339 Beebz: <wave intensity=5>Urm...</wave> You okay there?
+L0340 Forktowner: I just can't decide whether I should buy a serpent's apple or a pandora's candy box. My boy loves both.
+
+## [Forktown/Forktown Citizens] Forktown Underground 1
+L0341 Forktowner: Ah, welcome back to the murky, shadowy undergrounds of Forktown, Beebz...
+L0342 Beebz: A little dramatic, don'cha think?
+L0343 Forktowner: The deeply hidden, rotten underbelly of Forktown.
+L0344 Forktowner: The secret hellish landscape lurking beneath...
+L0345 Beebz: Okay, okaaaay enough already.
+
+## [Forktown/Forktown Citizens] Forktown Underground 2
+L0346 Forktowner: Do you feel that breeze?
+L0347 Beebz: No?
+L0348 Forktowner: Me neither.
+
+## [Forktown/Forktown Citizens] Forktown Pigpen 1
+L0349 Forktowner: Tommy doesn't believe me, these are baby Apocadesertians. Not pets! I just know it!!
+
+## [Forktown/Forktown Citizens] Forktown Pigpen2
+L0350 Forktowner: Suzie says these piggies are actually babies that turn into Apocadesertians when they grow older.
+
+## [Forktown/Forktown Citizens] Forktown Nature 1
+L0351 Forktowner: Would you like to hear a poem?
+(=L0347) Beebz: No?
+L0352 Forktowner: No time to see, when purple woods we pass, where little demons hide their candy in grass.
+L0353 Forktowner: No time to see, in dark purple light, streams full of stars, like skies at night.
+L0354 Forktowner: No time to turn at Beauty's glance, and watch her hooves how they can dance.
+(=L0040) Beebz: ...
+L0355 Beebz: Okay, that was actually rather pleasant.
+
+## [Forktown/Forktown Citizens] Forktown Nature 2
+L0356 Forktowner: It's good to get out of the hustle and bustle of the city sometimes. To enjoy nature's splendor.
+(=L0040) Beebz: ...
+L0357 Beebz: Dude, the "city" is like 10 seconds away.
+
+## [Turf 4] Turf 4 Citizen Ice Maze
+L0358 Temple Golem: My sensors are definitely turned around. Where's the nearest exit?!
+
+## [Turf 4] Turf 4 Citizen Random 1 State2
+L0359 Temple Golem: Hello again, superior organic life matter!
+L0360 Beebz: Woah! Superior? Wasn't it inferior before?!
+L0361 Temple Golem: Evidently we needed to upgrade our opinion on you, dear leader.
+L0362 Beebz: Ha! Right on!
+
+## [Turf 4] Turf 4 Citizen Random 2 State2
+L0363 Shiny Golem: I can not believe an <wave intensity=5>organic life form</wave> like you became our leader...
+L0364 Beebz: I can't believe a golden tin can like you is now one of my many followers!
+
+## [Turf 4] Turf 4 Enlightened Guru
+(=L0040) Shiny Golem: ...
+L0365 Beebz: Helloooo? Anyone there?
+(=L0040) Shiny Golem: ...
+L0366 Beebz: Guess not.
+
+## [Turf 1/Special Dialogue] Turf 1 Citizen in Turf 4 (1)
+L0367 Apocadesertian: Oh. hey boss!
+L0368 Beebz: What are you guys doing here?!
+L0369 Apocadesertian: Peak Plateau is RIPE with precious gems and we're planning to steal it all!
+
+## [Turf 1/Special Dialogue] Turf 1 Citizen in Turf 4 (2)
+L0370 Apocadesertian: Those golems won't know what hit'em! <wave intensity=5>He he he he...</wave>
+L0371 Beebz: Right on! Steal those gems while I beat up their boss!
+L0372 Apocadesertian: You can count on it, chief!
+
+## [Turf 2/Special Dialogue] Turf 2 in Turf 4 (1)
+L0373 Beebz: Fancy meeting you guys here!
+L0374 Armadageddonite: Just celebrating world domination with our boss!
+
+## [Turf 2/Special Dialogue] Turf 2 in Turf 4 (2)
+L0375 Beebz: Sup!
+L0376 Armadageddonite: I can't believe I'm in Peak Plateau. We built a metal ship and everything.
+L0377 Armadageddonite: You're really doing it, huh? Uniting us all.
+
+## [Midgi] DK Lair Midgi 1
+L0378 Midgi: Phew... It wasn't easy, was it Beebz?
+L0379 Midgi: But we did it! We're here!
+L0380 Beebz: And I would have never managed this without you, buddy! You and me, the dream team!
+
+## [Luci] DK Lair Luci 1
+(=L0151) Luci: <wave intensity=5>...</wave>
+L0381 Beebz: So, what did you wanna talk about? I don't have much time.
+L0382 Luci: Oh! Beebz!
+L0383 Luci: I...
+L0384 Luci: I've been a bad friend, haven't I?
+L0385 Beebz: I mean... I don't... <wave intensity=5>Umm...</wave>
+L0386 Luci: No, I know I have been. I acted like I cared. Like I believed you.
+L0387 Luci: It was belittling. It was unfair.
+L0388 Luci: <wave intensity=5>I...</wave>
+L0389 Luci: I'm going to make it up to you somehow. I promise.
+L0390 Beebz: I... That...
+L0391 Beebz: That means a lo-... I mean...
+L0392 Beebz: I appreciate it Luce. I really do.
+
+## [Demon Kings Lair] DK Lair T1 Citizen
+L0393 Apocadesertian: It's kind of cold in here... But whatever! Time to kick the King's butt, boss!
+L0394 Beebz: Ha! You betcha!
+
+## [Demon Kings Lair] DK Lair T2 Citizen
+L0395 Beebz: Here to cheer me on, bud?
+L0396 Armadageddonite: <wave intensity=5> Ummm...</wave> I g-guess...
+L0397 Armadageddonite: No! I mean... Yes! I will always cheer you on from now onwards, cap'n!
+
+## [Demon Kings Lair] DK Lair T3 Citizen
+L0398 New Neo Citizen: Young Sensei! Is it truly wise attacking the Demon King in his own lair?
+L0399 Beebz: <wave intensity=5>Ha!</wave> I ain't afraid of that creepo, bring it on!
+
+## [Demon Kings Lair] DK Lair T4 Citizen
+L0400 Temple Golem: Chief! We're ready to assist you in any way possible!
+L0401 Beebz: Suh-weet!
+
+## [Demon Kings Lair] DK Lair Forktown Citizen
+L0402 Forktowner: I-I'm sorry...
+L0403 Beebz: <wave intensity=5>H-Huh?!</wave> What for?
+L0404 Forktowner: For not believing in you Beebz. We always just mocked you...
+L0405 Forktowner: But enough of that! I've got your back now Beebz! Count on it!
+
+## [Midgi] Schematic Unlock 1
+L0406 Midgi: Beebz! Check <wave intensity=5>THIS</wave> out! I bet this'll help ya in the fight!
+
+## [Midgi] Schematic Unlock T1
+L0407 Midgi: That hookshot RULES!
+L0408 Midgi: I bet you can even yank Fredo's armor away with it yo!
+
+## [Turf 1/Boss] Boss Intro
+L0409 Fredo: Well would'ya believe 'dis? Ya' actually managed to get me to duel ya.
+L0410 Fredo: Well, ain't gonna be much of'a duel ey? <wave intensity=5>Ha ha ha ha</wave>!
+L0411 Beebz: Is that so, big guy? Well, I'm up for some bacon, time to get this party going!
+L0412 Fredo: Ye' gonna regret 'dis, shrimp.
+
+## [Turf 2/Boss] Boss Intro
+L0413 Capn Damp: Ah, what'ave we 'ere, a lit-tel an-noy-ing shreemp.
+L0414 Beebz: <wave intensity=5>WHAT</wave> is that accent? I didn't catch a word....
+L0415 Capn Damp: You ar goin' to reg-ret dis, shreemp!
+
+## [Turf 3/Boss] Boss Intro
+L0416 Tomoe: A little rat <wave intensity=5>DARES</wave> to enter <wave intensity=5>MY</wave> domain...
+L0417 Tomoe: To challenge <wave intensity=5>ME</wave>? The queen of owls?!
+L0418 Tomoe: Laughable.
+L0419 Tomoe: Gozen will dispose of you, little rat, without me having to lift a single talon.
+
+## [Turf 4/Boss] Boss Intro
+L0420 Gol and Lem: [DETECTING ANOMALY ON EXTERIOR SHELL]
+L0421 Gol and Lem: Another inferior organic matter trying to meddle with divinity.
+L0422 Gol and Lem: Your struggle is futile, little germ. Perish.
+L0423 Gol and Lem: [INITIATING SHELL CLEANSING PROTOCOL]
+
+## [Turf 2/Boss] Boss Hub Intro
+L0424 Capn Damp: Ahoy, what be dis?
+L0425 Beebz: Eh... Dis be your doom, I guess?
+L0426 Capn Damp: You be hearing dis me crew? Quite a tale, no?
+L0427 Capn Damp: I not be botherin with liddle shrimps. Proove you'self worthy.
+
+## [Turf 3/Boss] Boss Hub Intro
+L0428 Tomoe: Gozen, are my impeccable eyes deceiving me? I think not. I think not.
+L0429 Tomoe: This dirty little street rat dares enter our domain?
+L0430 Tomoe: I shall not even bother addressing it.
+L0431 Beebz: Aren't you all high and mighty, pigeon lord!
+L0432 Tomoe: Impudent. No, I shall not bother with you at all.
+
+## [Turf 4/Boss] Boss Hub Intro
+L0433 Gol and Lem: [MINUTE ENTITY APPROACHING PERIMETER]
+L0434 Gol and Lem: What do you want, organic lifeform. Are you a tourist?
+L0435 Beebz: Nooot quite. Here to take over your Turf. Y'know, like I did with the other ones?
+L0436 Gol and Lem: Amusing. To think you can beat us, the ultimate and divine life form, like you did with organic matter.
+L0437 Gol and Lem: [INITIATE CHALLENGE MODE]
+L0438 Gol and Lem: Do your best, we will observe your attempt to take over our kingdom.
+
+## [Demon King] DK Level 1
+L0439 Demon King: We meet again, lil demon. Just like I expected.... Ha! Ha! Ha!
+L0440 Demon King: So, ya think ya can reach me up here? It's about time we had a lil face te face, don'cha think?
+
+## [Demon King] DK Boss 1
+L0441 Beebz: It‘s time for <wave intensity=5>my butt to sit on your throne.</wave>
+L0442 DK: You think you can beat me?!
+L0443 DK: I‘ll barely have to lift a finger!
+L0444 DK: <wave intensity=5> BA HA HA HA HA!</wave>
+L0445 Beebz: Bring it on!
+
+## [Demon King] DK Boss 2
+L0446 Demon King: How about ya' take a gooood look into'a mirror!
+L0447 Beebz: What the heck?!
+
+## [Turf 1/Boss] Boss Forktown 1
+L0448 Fredo: 'Sup boss...
+L0449 Fredo: Ye' better beat the king, got that? Ye didn't kick my butt for nuthin'.
+
+## [Turf 2/Boss] Boss Forktown 1
+L0450 Capn Damp: Ahoy, cap'n.
+L0451 Capn Damp: Sink his ship, cap'n.
+
+## [Turf 3/Boss] Boss Forktown 1
+L0452 Tomoe: Greetings, Beebz.
+L0453 Tomoe: Your style... Eludes me, but I cannot deny your strength. Conquer the Demon Turfs, Beebz.
+
+## [Turf 4/Boss] Boss Forktown 1
+L0454 Gol and Lem: [ENGAGING LEADER]
+L0455 Gol and Lem: We must confess our arrogance, organic life surprised us. Now it is time you surprise the Demon King.
+
+## [Demon King] Real DK Forktown 1
+L0456 Weird Kid: <wave intensity=5>He he...</wave>
+(=L0093) Beebz: What's so funny?
+L0457 Weird Kid: <wave intensity=10>Huh?!</wave>
+L0458 Weird Kid: N-nuthin...
+(=L0142) Beebz: . . .
+
+## [Demon King] DK Boss End
+L0459 Weird Kid: Ugh...
+L0460 Weird Kid: <wave intensity=5>Ha..</wave>
+L0461 Weird Kid: <wave intensity=5>Ha... Ha...</wave>
+L0462 Weird Kid: <wave intensity=5>Ha ha ha ha ha!</wave>
+L0463 Beebz: What the heck?! What kind of puny form is this now?!
+L0464 Weird Kid: <wave intensity=5>Ha ha ha! </wave>You got me, you got me alright?! Time out!
+L0465 Beebz: Wait, it's YOU! The kid from town! Wh-What's going on here?
+L0466 Weird Kid: Well...
+L0467 Weird Kid: This is the real me, alright? Man, you really whooped me good! Ha ha!
+(=L0142) Beebz: . . .
+L0468 Weird Kid: Um...
+L0469 Weird Kid: L-look I just wanted to hang out with you. You seemed cool and no one ever wants to hang at my place.
+L0470 Weird Kid: Cus y'know, I'm the big bad dude... Makes it hard to make friends and'all.
+L0471 Beebz: <wave intensity=5>Are you serious?!</wave>
+L0472 Weird Kid: Uh... Yeah?
+(=L0142) Beebz: . . .
+L0473 Beebz: Pft...
+L0474 Beebz: Pft... <wave intensity=5>Ha ha ha ha ha!</wave>
+L0475 Weird Kid: <wave intensity=5>He he...</wave> It's pretty dumb if you think about it, huh?
+L0476 Beebz: Uh, yeah! It's super dumb! Ha ha ha ha!
+L0477 Beebz: Oh man... But, why me?
+L0478 Weird Kid: I dunno... It looked to me like you were looking for friends too.
+L0479 Weird Kid: So I taunted you a bit, knowing you'd get here. You're pretty cool y'know?
+L0480 Beebz: Heck yeah I am. But you're not too bad yourself!
+L0481 Weird Kid: Hey, thanks!
+L0482 Beebz: So what do you wanna do now?
+L0483 Weird Kid: I'm not sure.
+L0484 Beebz: <wave intensity=5>Mmh...</wave>
+L0485 Beebz: Wanna play some video games at my place?
+L0486 Weird Kid: Wait, for real? Absolutely!
+
+## [Forktown/Guards] Guards 1
+L0487 Baku: Snooping around again, Beebz?
+L0488 Beebz: Psht! Nope! Scoping out my new crib, considering I'll be the new Queen soon!
+L0489 Bee: Yeah, sure you will. Can't wait to see your <wave intensity=5>insaaaane</wave> fight against the king.
+L0490 Baku: <wave intensity=5>Ha!</wave> Yeah, as if she could even collect the batteries necessary to face our boss.
+L0491 Bee: Run along now, little Beebz.
+L0492 Beebz: <wave intensity=5>Grmbl...</wave> I'll show you all, alright. Just you wait...
+
+## [Turf 1/Special Dialogue] Turf 1 Citizen Scientist 2
+L0493 Scientist: What should I experiment on next, I wonder?
+L0494 Scientist: Spikes on pendulums perhaps? Or spikes on bullets? Spiky terrain?
+L0495 Scientist: Oh, the possiblities are endless!
+
+## [Turf 4] Turf 4 Citizen Random 3
+L0496 Rotten Golem: Even a rotting piece of hardware like me can tell that your exterior shell is inferior to most.
+L0497 Beebz: What?
+L0498 RottenGolem: I'd consider upgrading, if you can. I'm out of golem chips myself.
+
+## [Turf 4] Turf 4 Citizen Random 3 State 2
+L0499 Rotten Golem: I'm impressed.
+(=L0295) Beebz: Why's that?
+L0500 Rotten Golem: You managed to beat our supreme leader without any upgrades!
+L0501 Rotten Golem: Perhaps I, too, can achieve greatness without upgrades!
+L0502 Beebz: You betcha! You look ready to rock to me!
+
+## [Luci] Luci Forktown 1-2
+L0503 Luci: Which turf are you going to conquer first, <wave intensity=5>mighty warrior?</wave>
+
+## [Forktown] Forktown Arcade Quest 1-2
+L0504 Vlad: <wave intensity=5>*sigh*</wave> You're ztill here?
+
+## [Forktown] Forktown Arcade Quest 2
+L0505 Vlad: <wave intensity=5>I-I...</wave>
+L0506 Vlad: T-Thank you. For zaving my arcade. It iz nize to zee it running actively once again.
+L0507 Beebz: You're welcome! I knew you cared about this place!
+L0508 Vlad: I zuppose I do!
+
+## [Forktown] Forktown Arcade Quest 2-2
+(=L0063) Vlad: <wave intensity=5>*sigh*</wave>
+L0509 : Don't make me zay thank you again. I will not.
+
+## [Forktown/Forktown Citizens] Arcade Dialogue 1
+L0510 Forktowner: I never heard about this place before, how cool!
+
+## [Forktown/Forktown Citizens] Arcade Dialogue 2
+L0511 Forktowner: My grandmother used to visit these arcades, major retro vibes.
+
+## [Forktown/Forktown Citizens] Arcade Dialogue 3
+L0512 Forktowner: Woah, these games are so cool! I love this place, yo!!!
+
+## [Forktown] Forktown Soccer Quest 2-2
+L0513 Minoa: We will never talk about this again.
+L0514 Beebz: That sign looks great!
+L0515 Minoa: <wave intensity=5>Hngh!</wave>
+
+## [Forktown] Forktown Soccer Quest 2-1
+L0516 Minoa: Hngh!
+L0517 Minoa: HNGH!
+L0518 Beebz: Uhm... Are you alright? Should I call someone..?
+L0519 Minoa: <wave intensity=5>C-Company policy dictates I need to congratulate you on your victory...!</wave>
+L0520 Minoa: <wave intensity=5>So... Congratulations.</wave>
+L0521 Beebz: Aw! Thanks! Was that so hard?
+L0522 Minoa: Yes, now go away!
+
+## [Forktown] Forktown Photo Quest 1-2
+L0523 Becca: Hey again, fellow demon!
+L0524 Beebz: Uh-huh... Hi <wave intensity=5>fellow</wave> demon. Totally normal greeting by the way.
+L0525 Becca: I know, right? Nailed it!
+(=L0040) Beebz: ...
+L0526 Becca: <wave intensity=5>*cough*</wave> Anyway, head on to the terminal to submit them piccies!
+
+## [Forktown] Forktown Photo Quest 2
+L0527 Becca: <wave intensity=5>Woaaaaaaaah!</wave>
+L0528 Becca: Look at how PACKED this place is! We're booming!
+L0529 Beebz: Guess I took some good snappies, huh?
+L0530 Becca: Heck yeah you did! They rule! And now I have a real bonafide gallery!
+L0531 Becca: <wave intensity=5>Suck it, mom!</wave>
+L0532 Beebz: I'm happy for you, Becca!
+L0533 Becca: Thanks!
+
+## [Forktown] Forktown Photo Quest 2-2
+L0534 Becca: Hey fellow demon and photography buddy!
+L0535 Becca: You're welcome here ANY time!
+
+## [Forktown] Forktown Photo Quest 1
+L0536 Becca: Hey there, fellow demon!
+L0537 Beebz: Fellow demon, huh?
+L0538 Becca: Yup!
+(=L0040) Beebz: ...
+L0539 Becca: <wave intensity=5>*cough*</wave>
+L0540 Becca: A-Anyway, as a fellow demon you must also totally be into photography right?
+L0541 Beebz: Not really!
+L0542 Becca: <wave intensity=5>Oh boy... Maybe I shouldn't have put a downpayment on this place... No one's into photography here...</wave>
+L0543 Becca: <wave intensity=5>I need to start hanging up some pics or I'm dead in the water...</wave>
+L0544 Becca: I tell you what...
+L0545 Becca: How about I task you with snapping some pics of other fellow demons and the demon world...
+L0546 Becca: <wave intensity=10> which I'm totally familiar with by the way obviously...</wave>
+L0547 Becca: and in exchange I give you some sweets as a reward? Maybe that'll get your photography blood pumping!
+L0548 Beebz: ... I guess why not. Might as well on my way to the Demon King.
+L0549 Beebz: It's a deal!
+
+## [Forktown] Forktown Battery Thief 2
+L0550 Resistance: If ya' need me'ta help ya' get batteries, just use the darn terminal, got it?
+
+## [Forktown] Forktown Battery Thief 3
+(=L0184) Resistance: Hmpf.
+L0551 Beebz: <wave intensity=5>He he he...</wave>
+L0552 Resistance: Impy, ya got more spunk than I thought.
+L0553 Resistance: Dang, got all of the batteries huh?
+L0554 Resistance: Impressive.
+
+## [Other] LRG Announcement
+L0555 Beebz: Yo! This game seems pretty dope, Midgi!
+L0556 Midgi: Heck yeah, it is! There's just one problem with it.
+L0557 Beebz: Oh yeah? What's that?
+L0558 Midgi: It doesn't have a physical copy. Doesn't that just <wave intensity=5>suck</wave>?!
+L0559 Beebz: Think again <wave intensity=5>yooooooooo</wave>!
+
+## [Forktown] Forktown Challenges Quest 1-2
+(=L0080) MrMint: Hey, hey, <wave intensity=5>heeeeeeyyyyyyyyy</wave>!
+L0560 MrMint: Did you do any of my trials yet? Did you? <wave intensity=5>Diiiiiiiiid you?!</wave>
+L0561 Beebz: I''m on it but... Um...
+L0562 MrMint: What is it?
+L0563 Beebz: The lollipops in the water below, those aren't the ones you're handing out to me. Are they?
+L0564 MrMint: What lollipops?
+L0565 Beebz: The ones in the water?!
+L0566 MrMint: I have no idea what you're talking about.
+(=L0040) Beebz: ...
+L0567 Beebz: I'm gonna go.
+
+## [Forktown] Forktown Challenges Quest 2
+L0568 MrMint: <wave intensity=5>Woooooweeee, zowieeeee</wave>!
+L0569 MrMint: I can't believe you beat them all! That's <wave intensity=5>amaaaaaazing!</wave>!
+L0570 Beebz: U-Umm... The lollipops in the water are gone.
+L0571 MrMint: Mmmh?
+L0572 Beebz: Nevermind. I don't wanna know.
+
+## [Forktown] Forktown Challenges Quest 2-2
+L0573 MrMint: I wish we could <wave intensity=5>plaaaaay</wave> more together but I got nothing left to give!
+L0574 MrMint: I'm completely broke!
+L0575 MrMint: Got nothing anymore!
+L0576 MrMint: Am completely empty.
+L0577 MrMint: Lonely.
+L0578 MrMint: Cold.
+L0579 MrMint: <wave intensity=5>The things I've done...</wave>
+L0580 Beebz: Ooookay, bye now!
+
+## [Forktown] Forktown Arena Quest 1-2
+L0581 Rodinger: YOU NEED TO FIGHT MORE BATTLES AND UNLEASH YOUR INNER WARRIOR!
+L0582 Rodinger: ARE YOU READY?!
+L0583 Rodinger: I SAID... ARE YOU <wave intensity=5>RRRRREEEEEAAADY</wave>?!
+L0584 Rodinger: Hey, look, there's no need to raise your voice here.
+L0585 Beebz: W-Wait, what? I was ju..!
+L0586 Rodinger: JUST KIDDING! SCREAM! PUNCH! <wave intensity=5>SLAYYYYYYYYY</wave> WARRIOR, <wave intensity=5>SLAAAAAAAY!</wave>
+
+## [Forktown] Forktown Arena Quest 2
+L0587 Rodinger: YEEEESSSS, QUEEN!
+L0588 Rodinger: SLAYER! VANQUISHER OF FOES! BADDEST OF THE BAD!
+L0589 Rodinger: IT'S BEEBZ THE KILLLLLLLEEEEERRRR!!!
+L0590 Beebz: DARN RIGHT THAT'S ME, LOOK AT MY MUSCLES!
+L0591 Beebz: AAAAAAAAHHHHHH!!!
+(=L0591) Rodinger: AAAAAAAAHHHHHH!!!
+
+## [Forktown] Forktown Arena Quest 2-2
+L0592 Rodinger: COME BY THE ARENA AND SLAY MORE FOES ANYTIME, QUEEN!
+L0593 Beebz: <wave intensity=5>Haha!</wave> I will, big guy.
+
+## [Forktown] Forktown Mod Shop 1-2
+L0594 Nubi: Hello Beebz, feel free to test out any magic mods of mine on my terminal.
+L0595 Beebz: Any recommendations? Something that <wave intensity=5>really</wave> kicks butt?
+L0596 Nubi: They all, in a manner of speaking, kick butt. These magic mods are ancient artifacts full of butt kicking power actually.
+(=L0497) Nubi: What?
+L0597 Beebz: You said butt, like, A LOT.
+(=L0040) Nubi: ...
+
+## [Forktown] Forktown Mod Shop 2
+L0598 Nubi: Just look at the state of my shop! You cleared out the shelves!
+L0599 Beebz: Uh... Sorry?
+L0600 Nubi: Nonsense, I'm just impressed, little one. I'll get a new shipment eventually.
+L0601 Nubi: ...So?
+L0602 Beebz: So what?
+L0603 Nubi: Which one's your favorite?
+L0604 Beebz: Like some wise guy once said, they all kick butt!
+
+## [Forktown] Forktown Mod Shop 2-2
+L0605 Nubi: Beebz?
+L0606 Beebz: Yeah?
+L0607 Nubi: Take care of yourself out there, okay?
+L0608 Beebz: Uh, sure. Catch ya later!
+
+## [Forktown] Forktown Vanity Shop 1-2
+L0609 Frankie: Je suis content de te revoir!
+L0610 Beebz: Still don't speak whatever that is, buddy!
+(=L0063) Frankie: <wave intensity=5>*sigh*</wave>
+L0611 Frankie: Please tell me you're here to change your look, madame.
+
+## [Forktown] Forktown Vanity Shop 2
+L0612 Frankie: C'est magnifique! You have tried out all my dyes and look spectacular, madame!
+L0613 Beebz: Merci!
+L0614 Frankie: And you have even learned my language. Merveilleux!
+
+## [Forktown] Forktown Vanity Shop 2-2
+L0615 Frankie: Thank you again, madame, for your enthusiasm.
+L0616 Beebz: You got it!
+
+## [Forktown/Guards] Guards 1-2
+L0617 Bee: <wave intensity=5>*whisper* Did you ever wonder what we're guarding? Like, the gate's turned off anyway!</wave>
+L0618 Baku: <wave intensity=5>*whisper* Shhh!</wave>
+L0619 Baku: Run along now, Beebz.
+
+## [Forktown/Guards] Guards 2
+L0620 Baku: Dang Beebz, you actually collected the batteries?
+L0621 Beebz: You bet!
+L0622 Bee: <wave intensity=5>*whisper* Baku? Hey Baku! What do we do now?</wave>
+L0623 Baku: <wave intensity=5>*whisper* I-I dunno, this never happened before. Do we let her in?</wave>
+L0624 Bee: <wave intensity=5>*whisper* I guess? But aren't we supposed to, y'know... Guard this place?</wave>
+L0625 Baku: <wave intensity=5>*whisper* I don't know the rules man, it's been centuries since guard school.</wave>
+L0626 Bee: <wave intensity=5>*whisper* It's not like she can beat the Demon King anyway. It's fine. It'll be fine.</wave>
+L0627 Beebz: You know I can hear you dorks loud and clear...
+L0628 Baku: *Ahem* You may pass.
+
+## [Forktown/Guards] Guards 2-2
+L0629 Baku: Geez... I didn't believe Luci when she swapped guard duty recently.
+L0630 Bee: She said that you were serious. Said she didn't believe it herself at first.
+L0631 Bee: I mean, you? Against the turf gangs? Alone?!
+L0632 Beebz: I wasn't alone, I had Midgi, my best bud!
+L0633 Baku: Sure, still insanely impressive though.
+
+## [Forktown] Forktown Soccer Quest 1-2
+L0634 Beebz: Neat! The gate to the second turf is open. Here we... Huh?
+L0635 Beebz: Somebody's yelling their lungs out...
+L0636 Minoa: THE DEMON SOCCER GOLF CHALLENGES ARE OFFICIALLY OPEN! WHO'S THE ULTIMATE PLAYER?!
+
+## [Forktown/Forktown Citizens] Forktown Citizen Random 1-2
+L0637 Forktowner: Woah Beebz, um... Look, a turf gang is one thing.
+L0638 Forktowner: But, like, be careful okay? The Demon King's wrath can be intense.
+L0639 Beebz: I thought you said I couldn't beat any Turf, huh?
+L0640 Forktowner: I... <wave intensity=5>No</wave>, I never said that.
+
+## [Forktown/Forktown Citizens] Forktown Citizen Random 2-2
+L0641 Forktowner: So how's your grand aventure going Beebz?
+L0642 Beebz: Haven't you heard? Making some good progress!
+L0643 Forktowner: That's good, sweetie. I'm sure you are.
+L0644 Beebz: <wave intensity=5>Ugh, just take me seriously already...</wave>
+
+## [Forktown/Forktown Citizens] Forktown Citizen Random 3-2
+L0645 Forktowner: <wave intensity=5>Ohhhhh!</wave> Papa says you are out of your mind! Like a crazy person! Hi hi hi hi...
+
+## [Forktown/Forktown Citizens] Forktown Citizen Random 1-3
+L0646 Forktowner: I-I don't believe it...
+L0647 Beebz: Told ya I'd manage!
+L0648 Forktowner: I... I'm sorry for not believing you could.
+L0649 Forktowner: Maybe I should stop being such a sour puss all the time...
+L0650 Forktowner: Maybe I can even get that engineering degree after all!
+L0651 Forktowner: Thanks Beebz! You've really turned my world view upside down, y'know!
+
+## [Forktown/Forktown Citizens] Forktown Citizen Random 2-3
+L0652 Forktowner: Hang on a minute, your grand adventure was actually <wave intensity=5>REAL?!</wave
+L0653 Beebz: Yup! How'd you like me now!
+L0654 Forktowner: I'm so sorry for making fun of you, Beebz!
+L0655 Beebz: That's alright!
+L0656 Forktowner: Now tell me... The Demon King is actually just a kid too?!
+L0657 Beebz: Yup! Turns out he's actually pretty alright!
+L0658 Forktowner: Well, I'll be. Kids these days sure are something...
+
+## [Forktown/Forktown Citizens] Forktown Citizen Random 3-3
+L0659 Forktowner: <wave intensity=5>Woaaaaaaaah!</wave> You think I can become the Demon King too, just like you?!
+L0660 Beebz: Not as long as I'm around!
+
+## [Demon Kings Lair] Forktown T1 Citizen 1
+L0661 Apocadesertian: Never been to Forktown before! But now I can thanks to you, bossman!
+L0662 Beebz: Eh, there isn't much to do in this dinky town.
+
+## [Demon Kings Lair] Forktown T1 Citizen 2
+L0663 Apocadesertian: Everything's so... Purple around here. How do you stand it?
+L0664 Beebz: You get used to it.
+
+## [Demon Kings Lair] Forktown T2 Citizen 1
+L0665 Beebz: How you liking Forktown?
+L0666 Armadageddonite: <wave intensity=5> Ummm...</wave> The lack of shore is making me a bit uncomfortable.
+
+## [Demon Kings Lair] Forktown T2 Citizen 2
+L0667 Armadageddonite: <wave intensity=5>Wooooah!</wave> It's pretty nifty being able to visit this place now, captain!
+
+## [Demon Kings Lair] Forktown T3 Citizen 1
+L0668 New Neo Citizen: Young Sensei! It is truly marvelous that we can visit this place now.
+L0669 Beebz: Glad you're enjoying the field trip!
+
+## [Demon Kings Lair] Forktown T3 Citizen 2
+L0670 New Neo Citizen: The fashion in this town is quite... peculiar.
+
+## [Demon Kings Lair] Forktown T4 Citizen 1
+L0671 Temple Golem: This is such a typical town for organics.
+L0672 Beebz: <wave intensity=5>Uh-huh...</wave>
+
+## [Demon Kings Lair] Forktown T4 Citizen 2
+L0673 Shiny Golem: This castle is suitably bombastic for a superior being like you, chief.
+
+## [Demon Kings Lair] Forktown T1 Citizen 3
+L0674 Apocadesertian: I was really hoping seats would be made for my size here, turns out they aren't
+L0675 Beebz: Story of my life.
+L0676 Apocadesertian: Come to think of it, you don't look much like a Forktowner, do you? Not red enough.
+L0677 Beebz: Yeah... Don't know where I'm from, honestly.
+
+## [Demon Kings Lair] Forktown T4 Citizen 3
+L0678 Broken Golem: Forktown, named as such for being the fork in the road.
+L0679 Beebz: And because of the gigantic cutlery lying around!
+
+## [Demon Kings Lair] Forktown T3 Citizen 3
+L0680 Punk Owlman: THIS PLACE RULES QUEEN!
+
+## [Demon King] Real DK Forktown 2
+(=L0223) Weird Kid: <wave intensity=5>!!!</wave>
+L0681 Beebz: There you are again, what's up with you?!
+L0682 Weird Kid: <wave intensity=10>I...I gotta go...</wave>
+(=L0142) Beebz: . . .
+
+## [Demon King] Real DK Forktown 3
+L0683 Weird Kid: <wave intensity=5>Woah, two already huh...</wave>
+L0684 Beebz: What was that?
+L0685 Weird Kid: <wave intensity=10>O-Oh!!</wave>
+L0686 Weird Kid: N-Nervermind...
+(=L0142) Beebz: . . .
+
+## [Demon King] Real DK Forktown 4
+L0687 Weird Kid: <wave intensity=5>You're doing it! You're doing it!</wave>
+L0688 Beebz: Doing what? Getting close to kicking the Demon King's butt? You bet, one turf to go!
+L0689 Weird Kid: <wave intensity=10>T-To beat him up, yeah...</wave>
+(=L0142) Beebz: . . .
+
+## [Demon King] Real DK Forktown 5
+L0690 Weird Kid: <wave intensity=5>I'm kind of getting nervous...</wave>
+L0691 Beebz: You again... Nervous about what? What's your name anyway?
+L0692 Beebz: Tell me, come on!
+L0693 Weird Kid: <wave intensity=10>N-NO!</wave>
+L0694 Weird Kid: G-Go away!
+L0695 Weird Kid: <wave intensity=5>B-But actually don't...</wave>
+(=L0142) Beebz: . . .
+
+## [Demon King] Real DK Forktown 6
+L0696 Weird Kid: H-Hey Beebz! That game we played at your place was super cool...
+L0697 Beebz: Hey DK! Isn't it? I love morphing through those green tiles, like a badass! Zoom!
+L0698 Weird Kid: Yeah! But then those little wormies totally got us...
+L0699 Weird Kid: <wave intensity=5>Ha ha ha!</wave>
+L0700 Beebz: Totally! I'm glad we got to hang out, DK!
+L0701 Weird Kid: M-Me too! Should we hang out again later with Midgi?
+L0702 Beebz: Uh... Heck yeah? Catch you later bud.
+
+## [Midgi] Midgi Forktown Not Enough Batteries
+L0703 Midgi: Darn it, we still don't have enough batteries to power this stupid gate.
+L0704 Beebz: We will eventually buddy, I'm sure of it!
+L0705 Midgi: <wave intensity=5>Yeah!</wave> Yeah you're right, one step at a time.
+L0706 Midgi: You can do it, Beebz!
+
+## [Midgi] Midgi Forktown Enough Batteries
+L0707 Midgi: <wave intensity=5>He he he he he...</wave>
+(=L0707) Beebz: <wave intensity=5>He he he he he...</wave>
+L0708 Midgi: Are you ready to head in yet? The gate's wide open.
+L0709 Midgi: I knew you'd manage, Beebz!
+L0710 Beebz: Yeah! Though I'm starting to get a bit nervous...
+L0711 Midgi: Don't be! I KNOW you can do it, Beebz!!
+
+## [Midgi] Midgi Forktown Game Beaten
+L0712 Midgi: <wave intensity=5>Woah woah WOAH...</wave>
+L0713 Midgi: My head is STILL spinning from the big reveal. The Demon King was actually just a KID?!
+L0714 Midgi: A kid like US?!
+L0715 Beebz: Pretty crazy, huh?
+L0716 Midgi: Understatement of the century! But he's not a very good gamer, kicked his butt last night!
+L0717 Beebz: Should I invite DK back for a rematch?
+L0718 Midgi: Sure, just have to teach him the ropes first!
+
+## [Luci] Luci Forktown 2 Some Beaten
+L0719 Luci: <wave intensity=5>Ummm... Beebzie...</wave>
+(=L0606) Beebz: Yeah?
+L0720 Luci: Ahem!
+L0721 Luci: Maybe don't continue with your silly journey before the boss gets mad, okay?!
+L0722 Beebz: Why should I care if he gets mad? Plus I thought you didn't believe I could do this anyway!
+(=L0223) Luci: <wave intensity=5>!!!</wave>
+L0723 Luci: Whatever.
+L0724 Beebz: Yeah, WHATEVER.
+
+## [Luci] Luci Forktown 3 Game Beaten
+L0725 Luci: <wave intensity=5>Beebzie!</wave> What you did is absolutely <wave intensity=5>amaaaazing.</wave>
+L0726 Beebz: The town's throwing quite the party, right?
+L0727 Luci: Yes! Everyone is united, so many new faces... And they're all celebrating you, Beebzie!
+L0728 Beebz: That's kind of embarrassing...
+L0729 Luci: No, it's amazing. You're amazing. And I should have known!
+L0730 Luci: Who would have thought that the boss was actually a KID just like you and Midgi... Now that I couldn't have ever predicted.
+L0731 Luci: Definitely still processing that one. Probably for a while. Yuuuuuup.
+
+## [Beebz Solo] Forktown Post Credits Cutscene
+L0732 Beebz: <wave intensity=5>*yawn*</wave>
+L0733 Beebz: Man, yesterday was a DAY. Can't believe DK was just a kid.
+L0734 Beebz: I wonder what he's up to now?
+
+## [Turf 1/Boss] Boss Hub Intro
+L0735 Fredo: Whadda'we have here, ey?
+L0736 Fredo: Lil' shrimp here on holiday o'what?
+L0737 Beebz: Nope, here to kick your butt!
+L0738 Fredo: <wave intensity=5>Ba ha ha ha!</wave> I'dat right? Good luck wi'dat shrimp.
+L0739 Fredo: Ain't gonna get a brawl until ya' convince my gang.
+L0740 Fredo: So, if you wanna tussle... Impress me! Snatch up some of dem batteries we nicked first.
+
+## [Turf 1/Boss] Boss Hub Idle Chatter 1
+L0741 Fredo: Now sod off, shrimp. I don't have time for ya'.
+
+## [Midgi/Turf 1] Turf Hub Intro 1
+L0742 Midgi: Alright, here we are!
+L0743 Midgi: Geez, it's dusty.
+L0744 Midgi: Alright, back to business, Beebz! Looks like we need to steal this battery first.
+L0745 Midgi: Which should then unlock this bridge to the other zones in the Apocadesert!
+L0746 Beebz: Easy enough!
+
+## [Midgi/Turf 1] Turf Hub Intro 2
+L0747 Midgi: <wave intensity=5>Na na na naaaaa!</wave> Ha ha!
+L0748 Midgi: Right on Beebz, now we can access the other zones and steal more of their batteries!
+
+## [Midgi/Turf 1] Turf Hub Boss Time
+L0749 Midgi: <wave intensity=5>Heck yeaaaaah!</wave>
+L0750 Midgi: Bet Fredo didn't expect you to pull it off!
+L0751 Beebz: Time to kick his butt!
+
+## [Midgi/Turf 1] Turf 1 Hub Idle Chatter 1
+L0752 Midgi: Can't wait for you to kick Fredo's butt, Beebz!
+
+## [Midgi/Turf 1] Turf 1 Hub Idle Chatter 2
+L0753 Midgi: Don't forget, you can now change between zone states at any time using my terminal!
+
+## [Turf 1] Forktown Visitor 1
+L0754 Forktowner: Woah, this place is wild! It's so warm!
+
+## [Turf 1] Forktown Visitor 2
+L0755 Forktowner: What a provincial village...
+
+## [Credits] Credits 1
+L0756 Luci: So... You're the Demon King?
+L0757 Weird Kid: I guess.
+L0758 Luci: And... You did most of this just to get friends?
+L0759 Weird Kid: It's only weird when you say it like that.
+L0760 Luci: Sure, sure.
+(=L0040) Luci: ...
+L0761 Luci: <wave intensity=5>Still kinda weird though...</wave>
+
+## [Credits] Credits 2
+L0762 Midgi: Yo! DK, you gotta jump earlier than that!
+L0763 Weird Kid: <wave intensity=5>I'm trying!</wave> Geez! The controls are super slippery.
+L0764 Midgi: You're playing a slime, what did you expect?!
+
+## [Credits] Credits 3
+L0765 Luci: I still can't wrap my head around it. You were always this small and young too?!
+L0766 Weird Kid: What do you mean?
+
+## [Credits] Credits 4
+L0767 Beebz: Luce, you're doing it again.
+L0768 Luci: !
+L0769 Luci: S-Sorry!
+L0770 Beebz: It's okay, we'll work on it together.
+L0771 Luci: <wave intensity=2>...</wave>
+L0772 Luci: Sometimes I wonder if I'm the mature one here...
+
+## [Credits] Credits 5
+L0773 Midgi: You definitely aren't.
+L0774 Midgi: <wave intensity=5>DK! Come one man!</wave> You can do better than THAT!
+L0775 Weird Kid: <wave intensity=5>Argh!</wave> Okay fine, you try it then gaming maestro!
+
+## [Credits] Credits 6
+(=L0010) Beebz: <wave intensity=5>*snort*</wave>
+L0776 Weird Kid: What?!
+L0777 Beebz: Nothing. You dorks are funny, is all.
+
+## [Credits] Credits 7
+L0778 Luci: This is kinda fun, isn't it?
+L0779 Beebz: Yeah! It really is!
+
+## [Midgi and Luci Specials] Turf 1-1
+L0780 Beebz: Hey Luce! Check it <wave intensity=5>ouuuuuuuut</wave>!
+L0781 Beebz: I beat Fredo and am leader of the Apocadesert now!
+L0782 Luci: Oh did you now? How very kind of Fredo!
+L0783 Beebz: Wait, what?
+L0784 Beebz: No, like, I actually did become their leader...
+L0785 Luci: <wave intensity=2>Ha ha...</wave> Okay now, very funny everyone.
+L0786 Luci: You totally got me....
+(=L0040) Luci: ...
+L0787 Luci: Welp!
+L0788 Luci: I guess I'll catch you later <wave intensity=5>oh grand leader of the Apocadesertians!</wave>
+L0789 Luci: <wave intensity=5>Ha ha ha ha!</wave>
+
+## [Midgi and Luci Specials] Turf 1-2
+(=L0468) Midgi: Um...
+L0790 Midgi: You okay Beebz?
+(=L0142) Beebz: . . .
+L0791 Beebz: Y-Yeah! Totally!
+L0792 Midgi: Alright... Well!
+L0793 Midgi: Now that you've beaten Fredo, we can head back to Forktown and check out the Armadageddon turf next!
+L0794 Midgi: Or you could check out what's changed in the Apocadesert now that you're the chief!
+L0795 Midgi: Each zone even has a new battery for you to grab. (They're essentially new levels!)
+L0796 Midgi: You can switch between each state back at my terminal.
+L0797 Beebz: Nice! Let's continue kicking butt Midgi!
+
+## [Midgi and Luci Specials] Turf 2-1
+L0798 Beebz: Luce! Can you believe it, I've beaten two tu...!
+L0799 Luci: <wave intensity=5>WHAT.</wave>
+L0800 Luci: <wave intensity=5>THE HECK.</wave>
+L0801 Luci: <wave intensity=5>IS WRONG WITH YOU?!</wave>
+L0802 Beebz: W-Wait but I...!
+L0803 Luci: Do you have <wave intensity=5>ANY</wave> idea of what you're doing!?
+L0804 Luci: Any idea at all?! The boss is FURIOUS.
+L0805 Beebz: But I told you I'd do it?!
+L0806 Beebz: I thought you were backing me up!
+(=L0063) Luci: <wave intensity=5>*sigh*</wave>
+L0807 Luci: No I wasn't. I thought you were JOKING.
+L0808 Luci: Or at the very least I never imagined you could actually beat Fredo and Damp for REAL?!
+(=L0142) Beebz: . . .
+L0809 Luci: I can't be around you right now.
+
+## [Midgi and Luci Specials] Turf 2-2
+L0810 Midgi: <wave intensity=5>Okaaaaay...</wave>
+L0811 Midgi: A-Anyway...
+L0812 Midgi: Now that you've beaten Damp, we can head back to Forktown again and head to the New Neo City next!
+L0813 Midgi: And... Um... Oh yeah!
+L0814 Midgi: Or you could check out what's changed in Armadageddon again now that you're the captain!
+L0815 Midgi: A-And.... <wave intensity=5>uhhh...</wave>
+L0816 Midgi: Don't forget, each zone even has a new battery for you to grab. Swap between states back at my terminal!
+L0817 Midgi: I... I always got your back Beebz! You know that right?
+L0818 Beebz: ...Thanks Midgi.
+
+## [Midgi and Luci Specials] Turf 3-1
+L0819 Beebz: <wave intensity=5>WOAH!</wave>
+L0820 Beebz: That was intense! Hey Luce did you see..?
+L0821 Beebz: Wait, where is she?
+L0822 Midgi: <wave intensity=2>Um. . . </wave>
+L0823 Midgi: She. . . She didn't show up.
+L0824 Beebz: Oh.
+(=L0142) Beebz: . . .
+L0825 Beebz: . . . . .
+L0826 Midgi: I-I think you looked <wave intensity=5>AMAZING</wave> out there Beebz!
+L0827 Beebz: Yeah? You really think so?
+L0828 Midgi: HECK YEAH!
+L0829 Beebz: You're the best, you know that Midgi?
+L0830 Midgi: WE are the best! Dream team <wave intensity=5>yooooooo</wave>!
+L0831 Midgi: Okay, so what's next on the agenda. . .
+L0832 Midgi: Ah, yes! Time to visit the Peak Plateau turf! Or check out the New Neo City zones again for more batteries.
+L0833 Beebz: Alright buddy, here we go!
+
+## [Midgi and Luci Specials] Turf 4-1
+L0834 Beebz: <wave intensity=5>THAT WAS SO COOL!</wave>
+L0835 Beebz: Gol and Lem were so freaking big! And that laser!
+L0836 Midgi: <wave intensity=5>BWAAAAAAAAAAMMMMM!!!!</wave>
+L0837 Beebz: RIGHT?! And then the ice meteors going <wave intensity=5>shaka shaka sha</wave>..?
+
+## [Midgi and Luci Specials] Turf 4-2
+L0838 Luci: <wave intensity=2>H-Hey...</wave>
+L0839 Beebz: ...What do you want?
+L0840 Luci: <wave intensity=5>Umm...</wave>
+L0841 Luci: Can we talk in private? Maybe back in Forktown?
+L0842 Beebz: I'm kind of busy right now, y'know. With me facing the Demon King in a hot minute.
+(=L0768) Luci: !
+L0843 Luci: Y-Yeah, that's what I wanted to talk about...
+L0844 Beebz: Well, I guess you can meet me in his lair before I give him the ol' butt kicking.
+L0845 Beebz: I guess...
+L0846 Luci: Yeah? Yeah, yeah okay. See you later Beebz.
+
+## [Midgi and Luci Specials] Turf 4-3
+L0847 Midgi: Well, you know what time it is!
+L0848 Midgi: Let's head back into town and towards the Demon King's Castle!
+
+## [Midgi/Turf 2] Turf Hub Intro 1
+L0849 Midgi: Welcome to my home turf!
+L0850 Beebz: Oh, for real? I thought the Armadageddonites rule this place!
+L0851 Midgi: They do, my peeps just hang around here too.
+L0852 Midgi: Alright! Looks like we need to, yet again, conquer this zone first before getting access to the rest!
+L0853 Midgi: Go show them who's boss, Beebz!
+
+## [Midgi/Turf 2] Turf Hub Intro 2
+L0854 Midgi: <wave intensity=5>Woooheeee!</wave>
+L0855 Midgi: Right on time and just like I planned, we've got a path to the other zones, Beebz!
+
+## [Midgi/Turf 2] Turf Hub Boss Time
+L0856 Midgi: <wave intensity=5>It's time to show Cap'n Damp what's what, Beebz!</wave>
+L0857 Beebz: Oh, it's on! Let's do this!
+
+## [Midgi/Turf 2] Turf Hub Idle Chatter 1
+L0858 Midgi: Let's be honest, I don't think Cap'n Damp stands a chance.
+L0859 Midgi: I mean, Fredo kicked the bucket and he looks way more scary.
+
+## [Midgi/Turf 2] Turf Hub Idle Chatter 2
+L0860 Midgi: Like I said before, you can change zone states at any time using my terminal, alright?
+
+## [Midgi/Turf 3] Turf Hub Intro 1
+L0861 Midgi: <wave intensity=5>Woah!</wave>
+L0862 Beebz: Right?! This city ROCKS!
+L0863 Midgi: We should hit the arcades later!
+L0864 Midgi: No! No distractions!
+L0865 Midgi: We gotta clear this zone first before we can tackle the next ones again Beebz!
+L0866 Beebz: No distractions! Roger sir!
+(=L0010) Beebz: <wave intensity=5>*snort*</wave>
+
+## [Midgi/Turf 3] Turf Hub Intro 2
+L0867 Midgi: <wave intensity=5>And just like clockwork, open sesame!</wave>
+L0868 Midgi: Now we can check out the other zones of New Neo City.
+L0869 Midgi: I can't wait! This place is so cool!
+
+## [Midgi/Turf 3] Turf Hub Boss Time
+L0870 Midgi: <wave intensity=5>Laaaaaadies and Gentlemen!</wave>
+L0871 Midgi: <wave intensity=5>The fight is on! Beebz against Tomoe & Gozen!</wave>
+L0872 Midgi: <wave intensity=5>Are you reeaaaaaaadyyyyy?!</wave>
+L0873 Beebz: <wave intensity=5>Oh yeaaaaaah! The Queen's here to slayyyyy!</wave>
+
+## [Midgi/Turf 3] Turf Hub Idle Chatter 2
+L0874 Midgi: Like always, you can now change between zone states at any time using my terminal!
+
+## [Midgi/Turf 3] Turf Hub Idle Chatter 1
+L0875 Midgi: <wave intensity=5>Mmmh...</wave>
+L0876 Beebz: What's up?
+L0877 Midgi: Of all turf leaders, Tomoe gives me the most worries.
+L0878 Midgi: She's too smart to fall for any obvious traps...
+L0879 Midgi: We'll have to find some sort of opening. Some weakness.
+L0880 Beebz: We'll figure something out buddy! Just gotta wing it!
+
+## [Midgi/Turf 4] Turf Hub Intro 1
+L0881 Midgi: <wave intensity=5>Brrrrrr!</wave>
+L0882 Beebz: <wave intensity=5>Achoo!</wave>
+L0883 Midgi: We might be underdressed.
+L0884 Midgi: But no matter! Peak Plateau is our last stop before the big guy, mister Demon King himself!
+L0885 Beebz: <wave intensity=5>*sniff*</wave>
+L0886 Beebz: O-O-Okay! So I gotta clear this zone again first before we have access to the other ones, right?
+(=L0885) Midgi: <wave intensity=5>*sniff*</wave>
+L0887 Midgi: Y-Y-You got it! The gangs are kinda predictable that way, huh.
+
+## [Midgi/Turf 4] Turf Hub Intro 2
+L0888 Midgi: <wave intensity=5>H-H-H-Huzzah!</wave>
+L0889 Midgi: <wave intensity=5>Brrrr!</wave>
+L0890 Midgi: Hopefully one of the other zones is a b-b-b-bit warmer!
+
+## [Midgi/Turf 4] Turf Hub Boss Time
+L0891 Midgi: <wave intensity=5>[INITIATING FINAL BOSS FIGHT]</wave>
+L0892 Beebz: Say what?!
+L0893 Midgi: Just practicing my Gol & Lem robot impressions!
+L0894 Midgi: Knock'em dead, Beebz!
+
+## [Midgi/Turf 4] Turf Hub Idle Chatter 2
+L0895 Midgi: Oh boy, here we go! So close to tackling the big DK!
+L0896 Midgi: Or you can check out how the zones changes and toggle between zone states at any time using my terminal.
+
+## [Midgi/Turf 4] Turf Hub Idle Chatter 1
+L0897 Beebz: M-M-Midgi, I'm freezing.
+L0898 Midgi: Y-Y-You're cold?! I'm in a tub of water!!
+L0899 Beebz: O-Oh...
+
+## [Turf 2/Boss] Boss Hub Idle Chatter
+L0900 Capn Damp: Walk de' plank now, got no time for ye'.
+
+## [Turf 3/Boss] Boss Hub Idle Chatter
+L0901 Tomoe: Gozen, does this little rat expect me to acknowledge her further?
+L0902 Tomoe: I said, begone.
+
+## [Turf 4/Boss] Boss Hub Idle Chatter
+L0903 Gol and Lem: [IGNORING ANY FURTHER INPUT]
+
+## [] Forktown Visitor 1
+(=L0754) Male Demonman: Woah, this place is wild! It's so warm!
+
+## [] Forktown Visitor 2
+(=L0755) Female Demonman: What a provincial village...
+
+## [Turf 2] Forktown Visitor 1
+L0904 Forktowner: I've always wanted to take some vacation here!
+
+## [Turf 2] Forktown Visitor 2
+L0905 Forktowner: Typical, I finally visit and it's about to rain...
+
+## [Turf 3] Forktown Visitor 1
+L0906 Forktowner: I-I... Am a bit overwhelmed by this giant city.
+
+## [Turf 3] Forktown Visitor 2
+L0907 Forktowner: Woah, flying cars?!
+
+## [Turf 4] Forktown Visitor 1
+L0908 Forktowner: Last time we came here, we awoke the golems...
+
+## [Turf 4] Forktown Visitor 2
+L0909 Forktowner: This new turf certainly is something. It's cold, that's what it is...
+
+## [Midgi] DK Lair Midgi 2
+L0910 Midgi: I'd wish you good luck, but you don't need it.
+L0911 Midgi: You've got this in the bag, yo!
+
+## [Luci] DK Lair Luci 2
+(=L0151) Luci: <wave intensity=5>...</wave>
+L0912 Luci: G-Go kick his butt, okay?!
+
+## [Demon Kings Lair] DK Lair Forktown Citizen 2
+L0913 Forktowner: You actually did it! That's insane!!
+L0914 Forktowner: Not going to lie, kind of fangirling right now!
+
+## [Demon Kings Lair] DK Lair T1 Citizen 2
+L0915 Apocadesertian: I knew it, boss! I knew you'd become the UBERBOSS!
+
+## [Demon Kings Lair] DK Lair T2 Citizen 2
+L0916 Armadageddonite: Well done, captain!
+
+## [Demon Kings Lair] DK Lair T3 Citizen 2
+L0917 New Neo Citizen: Actual, true unity... Sensei, I am in awe.
+L0918 New Neo Citizen: Granted, this unity was reached through dictatorial violence but...
+L0919 New Neo Citizen: It DID lead to universal peace.
+
+## [Demon Kings Lair] DK Lair T4 Citizen 2
+L0920 Temple Golem: Phenomenal, one for the records. I will save this in my memory and never delete it!
+
+## [Demon King] DK Lair
+L0921 Demon King: <wave intensity=5>FINE!</wave>
+L0922 Demon King: Time to show you who's the <wave intensity=5>REAL</wave> King!
+
+## [Midgi] DK Lair Midgi 3 (Vault Unlock 1)
+L0923 Midgi: That's NUTS! You did absolutely everything?!
+
+## [Demon King] DK Level 2
+(=L0142) Demon King: . . .
+L0924 Demon King: It's finally about to happen.
+(=L0226) Beebz: What is?
+L0925 Demon King: <wave intensity=2>Huehuehuehue....</wave>
+
+## [Forktown] Forktown Arcade Quest 3
+L0926 Vlad: <wave intensity=5>Wow!</wave>
+L0927 : Now you even beat all ze new gamez you brought?
+L0928 Vlad: Amazing, Beebz!
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 10
+L0929 MrMint: <wave intensity=5>Beeeeebz!</wave>
+L0930 Beebz: What?! Kind of on the clock here?
+L0931 MrMint: Oh. don't worry. I just have a shoooort story to tell you.
+L0932 Beebz: Yeah, okay... C'mon, be quick about it!
+L0933 MrMint: Alright. <wave intensity=5>Wheeeeere</wave> to begin.
+L0934 MrMint: There once was a man.
+L0935 MrMint: ...Or was it a woman?
+L0936 Beebz: Nope, not sitting around for this.
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 11
+L0937 MrMint: Mmmmh...
+L0938 MrMint: <wave intensity=5>Mmmmh...</wave>
+L0939 MrMint: <wave intensity=5>MMMMH...</wave>
+(=L0876) Beebz: What's up?
+L0940 MrMint: Up? Not at all, everything's downhill from here.
+L0941 Beebz: You gotta be kidding me.
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 12
+L0942 MrMint: I just can't get myself to make the bed today.
+L0943 MrMint: I hope any guests won't mind the mess.
+L0944 MrMint: <wave intensity=5>Oh hey theeeeere!!</wave>
+L0945 Beebz: Dude. This barely constitutes a room.
+L0946 Beebz: And I'm your only guest. Like. Ever.
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 13
+L0947 MrMint: Is mint even a taste?
+L0948 MrMint: What <wave intensity=5>IS</wave> minty to begin with?!
+L0949 MrMint: <wave intensity=5>Oh hiiiiii!</wave> It's me! Mr. Mint!
+L0950 Beebz: ...I know?
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 14
+L0951 MrMint: Gosh, I wish I had wings like my brother did.
+L0952 MrMint: Though he did always have a stick up his butt.
+L0953 MrMint: <wave intensnity=5>Yup, yup!</wave>
+L0954 Beebz: I'm gonna pretend like I was never here.
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 15
+L0955 MrMint: <wave intensity=5>Hi, hi, hiiii!</wave>
+L0956 Beebz: Hey.
+L0957 MrMint: This one's real good cardio, lemme tell you!
+L0958 MrMint: Just look at my buff legs!
+L0959 Beebz: <wave intensity=2>(T-They are thinner than anything ever should be...)</wave>
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 16
+L0960 MrMint: These are some chunky monkey fans!
+(=L0497) Beebz: What?
+L0961 MrMint: These fans! They are real chunky monkeys!
+L0962 MrMint: I've never seen chunkier monkey fans!
+L0963 MrMint: <wave intensity=5>REAL CHUNKY MONKEYS!</wave>
+L0964 Beebz: I-I don't even know where to start with this one.
+L0965 Beebz: But I never want to hear the combination of those words ever again.
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 17
+L0966 MrMint: Time out! Time out!
+L0967 Beebz: From what?
+L0968 MrMint: TIME OUT!
+L0969 Beebz: Oh, you mean my ability.
+L0970 MrMint: Took your <wave intensity=5>TIME</wave> with that one, ey?
+(=L0142) Beebz: . . .
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 18
+L0971 MrMint: Time for a cheer, you ready Beebz?!
+L0972 MrMint: <wave intensity=5>B</wave> stands for badass!
+L0973 MrMint: <wave intensity=5>E</wave> stands for... Um...
+L0974 MrMint: Emazing!
+L0975 MrMint: <wave intensity=5>E</wave> stands for... Wait, E again?
+L0976 MrMint: Geez, cheering your name is HARD.
+L0977 Beebz: Good effort bud.
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 19
+L0978 MrMint: Want to join me for some <wave intensity=5>beeeeeeeeeee ball</wave>?
+L0979 Beebz: Why are you saying it like that?
+L0980 MrMint: Like what?
+L0981 Beebz: Bee ball. Instead of B-ball.
+L0982 MrMint: I don't understand.
+L0983 Beebz: Is that ball filled with bees?
+(=L0040) MrMint: ...
+L0984 MrMint: I feel like you want me to answer nooo..?
+L0985 Beebz: Literally nothing about you makes any sense. Ever.
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 20
+L0986 MrMint: Do you like my <wave intensity=5>raaaaaace course</wave>?
+L0987 Beebz: This one's weird, even for you.
+L0988 Beebz: Talking of which... Where is <wave intensity=5>this</wave> anyway?
+L0989 MrMint: It's right there!
+L0990 Beebz: No, like, where ARE we right now.
+L0991 MrMint: ...Right here?
+L0992 Beebz: <wave intensity=5>NO!</wave> Like... All of your challenges are in this weird toybox dimension.
+L0993 MrMint: O-Over yonder?
+L0994 Beebz: Nevermind.
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 21
+L0995 MrMint: I've seen these relics before and I <wave intensity=5>looooove</wave> them!
+L0996 Beebz: The slime decals?
+L0997 MrMint: What? No no no no no.
+L0998 MrMint: I'm talking about my headwear!
+L0999 Beebz: Top hats?
+L1000 MrMint: <wave intensity=5>No no no no...</wave> What's beneath my hat. Want to seeee?
+L1001 Beebz: No. Definetly not. Do. Not. Need to know.
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 22
+L1002 MrMint: Look at my giant pipe!
+L1003 Beebz: Nope, immediately getting out of here.
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 23
+L1004 MrMint: Knock, knock!
+L1005 Beebz: ...Who's there?
+(=L0497) MrMint: What?
+L1006 Beebz: Isn't this the start of a knock knock joke?
+L1007 MrMint: We're next to a bell, you're supposed to say ding dong next, <wave intensnity=5>siiiilly</wave>!
+L1008 Beebz: Huh? Since when? Says who?
+L1009 MrMint: I dunno! <wave intensity=5>Knock, knock, ding, dong!</wave>
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 24
+L1010 MrMint: Sled lightly. Ground's slanted.
+L1011 Beebz: Was that a "tread lightly" pun?
+L1012 MrMint: Not understand. You repeat?
+L1013 Beebz: Nevermind, you're just broken.
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 25
+L1014 MrMint: <wave intensity=5>Hiiiiiiii!</wave>
+L1015 MrMint: I built you a snowman! It looks just like you!
+L1016 Beebz: Oh yeah?
+L1017 MrMint: Yes! It tastes like ice cold freezing water!
+L1018 Beebz: You licked it? Why?!
+(=L0142) MrMint: . . .
+L1019 MrMint: Isn't snow just <wave intensity=5>greaaaaaat</wave>?
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 26
+L1020 MrMint: Beebz! Is that you! Help! I can't see?!
+L1021 Beebz: What? Why?
+L1022 MrMint: I don't have any eyes Beebz.
+L1023 MrMint: <wave intensity=5>I DON'T HAVE ANY EYES!!!</wave>
+L1024 Beebz: Uh... Yeah? You, like, never did?
+(=L0824) MrMint: Oh.
+L1025 MrMint: Right, I guess I can see.
+(=L0040) MrMint: ...
+L1026 MrMint: Beebz, how does that work exactly?
+L1027 Beebz: <wave intensity=5>DON'T ASK ME, YOU WEIRDO?!</wave>
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 27
+L1028 MrMint: My plants fell through...
+L1029 Beebz: What were you planning?
+L1030 MrMint: No. My pet plant fell through that platform.
+L1031 Beebz: C'mon man, you can do better than that.
+(=L0040) MrMint: ...
+L1032 MrMint: Nope <wave intensity=5>ha haaaaaaa</wave>!
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 28
+L1033 MrMint: Be <wave intensity=5>carefuuuuuullll</wave> out there!
+L1034 MrMint: This sure is a sticky situation!
+L1035 Beebz: Dude, you are literally the architect of these weird challenges.
+L1036 MrMint: <wave intensity=5>NOOOOO! MY IMMERSION?!</wave>
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 29
+L1037 MrMint: Oh hey Be-
+L1038 Beebz: Don'cha DARE make an ice related joke or pun.
+(=L0768) MrMint: !
+(=L0142) MrMint: . . .
+L1039 MrMint: . . . . . .
+L1040 Beebz: I knew it.
+L1041 MrMint: . . . . . . . . .
+L1042 MrMint: You're being <wave intensity=5>awfully</wave> co-
+L1043 Beebz: Don't you dare finish that sentence.
+(=L0768) MrMint: !
+(=L0142) MrMint: . . .
+L1044 Beebz: Okay, I'm leaving.
+
+## [Forktown/Mini Challenges] Mini Challenge Mint 30
+L1045 MrMint: You love pachinko, <wave intensity=5>riiiiiight</wave>?!
+L1046 Beebz: Not really to be ho-
+L1047 MrMint: And wouldn't it be even more fun to BE the ACTUAL pachinko ball?
+L1048 Beebz: Definitely no-
+L1049 MrMint: <wave intensity=5>Well, you are in luuuuuuuuck!</wave>
+L1050 Beebz: Oh boy...
+
+## [Demon Kings Lair] DK Battery Thief
+(=L0554) Resistance: Impressive.
+L1051 Resistance: It's actually happening.
+L1052 Beebz: I told you it would!
+
+## [Demon Kings Lair] DK Arena
+L1053 Rodinger: THE QUEEN IS FINALLY ASCENDING TO HER RIGHTFUL THRONE!
+
+## [Demon Kings Lair] DK Photo Hunt
+L1054 Becca: Least I could do after all your help with the gallery is to come cheer you on!
+
+## [Demon Kings Lair] DK Mini Challenge
+L1055 MrMint: <wave intensity=5>Hooooooooo boooooyyyyy!</wave>
+L1056 MrMint: You beat all my trials, so you'll beat this for sure! Yes, yes!
+
+## [Demon Kings Lair] DK DSG
+L1057 Minoa: Blegh... Head of the company wants me to wish you luck.
+L1058 Minoa: So.
+L1059 Minoa: Good luck.
+
+## [Demon Kings Lair] DK Mod
+L1060 Nubi: Hey Beebz! Using this fancy new camera my kid gave me to call you!
+L1061 Nubi: I hope your meeting with the Demon King goes well.
+L1062 Nubi: I really do...
+L1063 Nubi: Just remember this... He's not what he seems, okay?
+
+## [Demon Kings Lair] DK Vanity
+L1064 Frankie: Bon courage! You can do it!
+
+## [Turf 1] Turf 1 War 1
+L1065 Apocadesertian: Get out of here! This is war! The Armadageddonites have invaded!
+
+## [Turf 2] Turf 2 War 1
+L1066 Armadageddonite: Death to the Apocadesertians! We shall rule you all!
+
+## [Turf 2] Turf 2 War 2
+L1067 Armadageddonite: Outrageous! The Neo gang took over one of our islands!
+L1068 Armadageddonite: <wave intensity=5>ATTAAAACK!</wave>
+
+## [Turf 3] Turf 3 War 2
+L1069 New Neo Citizen: This turf will eventually belong to us and our mighty queen. Tomoe!
+
+## [Turf 3] Turf 3 War 1
+(=L0243) Owlman Punk: <wave intensity=5>DOWN WITH THE ARMADAGEDDONITES!</wave>
+(=L0244) Owlman Punk: <wave intensity=5>LONG LIVE US NEOS!</wave>
+(=L0245) Beebz: Oookay, then.
+
+## [Turf 3] Turf 3 War 3
+L1070 Owlman Punk: <wave intensity=5>THEY ARE HERE! THE ROBOTS HAVE COME!</wave>
+L1071 Owlman Punk: <wave intensity=5>DOWN WITH THE PEAK PLATEAUNIANS!</wave>
+L1072 Beebz: <wave intensity=2>(That's pretty awkward to say huh? Plateau-nians. Heh.)</wave>
+
+## [Turf 3] Turf 3 War 4
+L1073 New Neo Citizen: Our technology is not inferior to theirs! But our minds are! <wave intensity=5>Charge!</wave>
+
+## [Turf 4] Turf 4 War 1
+L1074 Temple Golem: We are superior in every way. New Neo City will fall to US.
+
+## [Turf 4] Turf 4 War 2
+L1075 Shiny Golem: Down with the organics!
+
+## [Turf 3] Turf 3 War 5
+L1076 Owlman Punk: I am freezing... Do we really want to invade this turf?
+L1077 Owlman Punk: OF COURSE WE DO!
+
+## [Turf 3] Turf 3 War 6
+L1078 New Neo Citizen: This turf shall be ruled by US!
+
+## [Turf 4] Turf 4 War 3
+L1079 Temple Golem: <wave intensity=5>CHAAAARGE!</wave>
+
+## [Turf 4] Turf 4 War 4
+L1080 Shiny Golem: You <wave intensity=5>DARE</wave> invade us? Inferior organics!
+
+## [Forktown] Slimemantha and Vanity 1
+L1081 Beebz: Yo! You guys doing a selfie?
+L1082 Vanity: Um... <wave intensity=5>Excuse me?</wave> Who are you?
+L1083 Beebz: Beebz! And you are?
+L1084 Vanity: Why should I tell you that? Do you even have a 'gram?
+L1085 Beebz: A what now?
+L1086 Vanity: <wave intensity=5>*sigh*</wave> Look, I don't talk to people with less than 10k followers on 'gram okay?
+L1087 Slimemantha: <wave intensity=5>Vanity! I told you that doesn''t define people's worth!</wave>
+(=L0040) Beebz: ...
+L1088 Slimemantha: Hi! This is Vanity and I'm Slimemantha.
+L1089 Slimemantha: We're currently trying to get #slime trending.
+L1090 Beebz: So you can get another 10k followers?
+L1091 Slimemantha: I mean. Yeah?
+L1092 Beebz: Good luck, I guess!
+
+## [Forktown] Slimemantha and Vanity 2
+L1093 Vanity: <wave intensity=5>Oh my gosh!</wave> Beebz! Get over here, let's do a quick pic for 'gram!
+L1094 Beebz: Uhhhh, sure.
+L1095 Vanity: When our friends back at Los Diablos see this, they'll be green with envy! I mean, this is Beebz! The turf slayer!
+L1096 Slimemantha: Not sure how I feel about the "green with envy part"...
+(=L0010) Beebz: <wave intensity=5>*snort*</wave>
+L1097 Slimemantha: Alright, everyone ready? 3... 2...
+L1098 Vanity: Wait! My horns look too small in this angle!
+L1099 Beebz: What? No way! Your horns rule dude!
+(=L0223) Vanity: <wave intensity=5>!!!</wave>
+L1100 Vanity: Y-You think so? Alright, let's do this!
+L1101 Vanity: <wave intensity=5>Cheeeeeese!</wave>
+L1102 Slimemantha: <wave intensity=5>Cheeeese!</wave>
+(=L1102) Beebz: <wave intensity=5>Cheeeese!</wave>
+
+## [Turf 1/Special Dialogue] Turf 1 Citizen Scientist 3
+L1103 Scientist: My last experiment went a bit wrong...
+L1104 Scientist: I was trying to capture the spirit of a dying Apocadesertian.
+L1105 Scientist: You know, the one you see when you... Well... You know!
+L1106 Scientist: And that somehow turned into the room catching fire and flooding with lava.
+L1107 Scientist: Science sure is fascinating!
+L1108 Beebz: Science... Sure.
+
+## [Turf 2/Special Dialogue] Turf 2 Citizen Sewer Wrong
+L1109 Armadageddonite: <wave intensity=5> Yo!</wave> You're definitely not supposed to be here.
+L1110 Armadageddonite: How did you get here? Get back to the factory, you weirdo.
+
+## [Turf 3] Turf 3 Citizen Restaurant1
+L1111 New Neo Citizen: You got a reservation for this place? You? Really?
+
+## [Turf 3] Turf 3 Citizen Restaurant2
+L1112 New Neo Citizen: Not sure how you got in here young lady but please remain civil.
+
+## [Turf 3] Turf 3 Citizen Spooky 1
+L1113 New Neo Citizen: I... I haven't seen this tower before.
+L1114 New Neo Citizen: It couldn't have just appeared, right?
+L1115 New Neo Citizen: This is all a bit frightening.
+
+## [Turf 3] Turf 3 Citizen Spooky 2
+L1116 New Neo Citizen: The light is rather strange tonight...
+
+## [Turf 3] Turf 3 Citizen Spooky 3
+L1117 New Neo Citizen: Why is it so spooky around here?!
+
+## [Turf 3] Turf 3 Citizen Craptrain
+L1118 New Neo Citizen: This train is a MESS.
+L1119 New Neo Citizen: It's falling apart and it emits bombs?!
+
+## [Turf 4] Turf 4 Ruins 1
+L1120 Temple Golem: How did you get into my house?!
+L1121 Temple Golem: <wave intensity=5>And why is there a portal in here now?!</wave>
+
+## [Demon King] DK Boss 2-2
+L1122 Demon King: U-Ugh...
+
+## [Forktown] Green Lizard
+L1123 Beebz: What... Is this?
+
+## [Midgi] Schematic Unlock T2
+L1124 Midgi: Woah! It's insane how fast you'll go with that move, Beebz!
+
+## [Midgi] Schematic Unlock T3
+L1125 Midgi: Man... I wish I could fly like that! So cool!
+
+## [Midgi] Schematic Unlock T4
+L1126 Midgi: Your power levels are getting INTENSE, Beebz!
+L1127 Midgi: Slowing down time? That rules!
+
+## [Forktown] Beebz : Memes
+L1128 Beebz: <wave intensity=5>Ha!</wave> I forgot I tagged this spot.
+
+## [Beebz Solo] Beebz Axe
+L1129 Beebz: Woah. Almost walked into this axe-identally.
+L1130 Beebz: <wave intensity=5>Eeeey?</wave>
+(=L0142) Beebz: . . .
+L1131 Beebz: Who am I even talking to...
+
+## [Beebz Solo] Beebz Exhibit
+L1132 Beebz: Looks like this exhibit isn't open yet, huh?
+
+## [Beebz Solo] Beebz Fire
+L1133 Beebz: <wave intensity=5>Ohhhhhhh! What a big fire!</wave>
+L1134 Beebz: Waidda minute, why am I so excited about that.
+L1135 Beebz: I just sounded like a stupid caveman.
+L1136 Beebz: <wave intensity=5>Ooga! Oooga! Biiiig fire!</wave>
+L1137 Beebz: I gotta be careful.
+L1138 Beebz: Can't tarnish my carefully crafted "whatever" attitude.
+
+## [Beebz Solo] Beebz Boat
+L1139 Beebz: I highly doubt that this "boat" ever floated. What IS that design?!
+
+## [Beebz Solo] Beebz No Enter Sign
+L1140 Beebz: It ain't pretty but the sign does the job alright.
+L1141 Beebz: Never gotten mail once! Not that I know anyone who'd send me mail anyway...
+
+## [Beebz Solo] Beebz Iron Maiden
+L1142 Beebz: I-Isn't that a bit grim?!
+
+## [Beebz Solo] Beebz Skull Rock
+L1143 Beebz: That's a weird rock.
+(=L0142) Beebz: . . .
+L1144 Beebz: Almost like it has a... Face...
+L1145 Beebz: ^,,^
+L1146 Beebz: Yeah, a face just like that.
+
+## [Beebz Solo] Beebz Car
+L1147 Beebz: Oh yeah, that's niiiice.
+L1148 Beebz: Once I can drive, I'll get a roofless model like this fo sho.
+
+## [Beebz Solo] Beebz Snowman
+L1149 Beebz: Hey! Who made that?!
+L1150 Beebz: That totally looks like me!
+
+## [Beebz Solo] Beebz Snowcat
+L1151 Beebz: Ow! Yeah! That's bright, REAL bright.
+L1152 Beebz: Should definitely not look straight into that anymore.
+
+## [Turf 1] Turf 1 Citizen Miner Tutorial
+L1153 Miner: I wish I had 'dem abilities 'dat some Forktowner's seem t'have...
+L1154 Beebz: What abilities?
+L1155 Miner: The one about placing 'dem flags so you can teleport between 'dem. Seems real useful t'me.
+
+## [Turf 1] Turf 1 Citizen Male Tutorial
+L1156 Apocadesertian: You better not be thinkin' about stealin' our sweets, you hear?
+L1157 Apocadesertian: The boss is real fond of'em, almost likes'em as much as our gems.
+L1158 Beebz: (Is that right? Better use my magic arrow to find them all. <wave intensity=5>hehehehehe...</wave>)
+
+## [Turf 1] Turf 1 Citizen Female Tutorial
+L1159 Apocadesertian: Dang, how'd ya make it up here?!
+
+## [Turf 1/Boss] Boss Level Taunt Burg
+L1160 Fredo: Are my gang givin' ya trouble yet, shrimp?
+L1161 Fredo: <wave intensity=5>Wa ha ha ha!</wave>
+L1162 Beebz: Not really, bacon boy.
+L1163 Beebz: And y'know... This is a rather large castle. I wonder if this is where you hide your stash.
+(=L0707) Beebz: <wave intensity=5>He he he he he...</wave>
+L1164 Fredo: Don'cha dare...
+L1165 Fredo: PAH!
+L1166 Fredo: Nothin' to worry about, ya won't be able to enter anyway.
+L1167 Fredo: Good luck, shrimp! <wave intensity=5>Wa ha ha ha!</wave>
+L1168 Beebz: (I should just smash this stupid TV.)
+
+## [Turf 1/Boss] Boss Level Taunt Cave
+L1169 Fredo: Shrimp.
+L1170 Beebz: Bacon boy.
+L1171 Fredo: <wave intensity=5>Grrr....</wave>
+L1172 Fredo: You betta don't wreck my science labs, ya hear?!
+L1173 Beebz: Science labs?! I didn't expect you all to be the science-y type, to be honest.
+L1174 Fredo: Don't judge a book by its cova, yo momma never told you that?!
+L1175 Fredo: We do great research here! How painful are spikes, bullets, giant wrecking balls...
+L1176 Beebz: <wave intensity=5>Ohhhhhh...</wave>
+L1177 Beebz: THOSE are your experiments? It's good to know you're just a stupid log after all.
+L1178 Fredo: GRAH!
+
+## [Turf 1/Boss] Boss Level Taunt Ravine
+(=L1161) Fredo: <wave intensity=5>Wa ha ha ha!</wave>
+L1179 Fredo: Trouble climbing this ravine, lil' shrimp?!
+L1180 Fredo: I'd barely have to lift my arms to get up here.
+L1181 Beebz: Doubt you even can, piggy went to the market a few too many times.
+L1182 Fredo: <wave intensity=5>Grrr...</wave>
+L1183 Beebz: You're a big boy. Real fat, greasy bacon. Big chungus. Just an absolute unit, y'know?
+L1184 Fredo: I'll enjoy squashing you, shrimp.
+
+## [Turf 2/Boss] Boss Level Taunt Port Town
+L1185 Capn Damp: Ahoy! Who be dis?
+L1186 Beebz: Is that stupid greeting your catch phrase or something?
+L1187 Capn Damp: Oh, it be you.
+L1188 Capn Damp: Aye, Port Manteau be a good place fo'a landlubber.
+L1189 Beebz: Don'cha worry, I'll get to your ships soon enough, captain crapbeard.
+L1190 Capn Damp: <wave intensity=5>Yo ho ho ho ho!</wave>
+L1191 Capn Damp: I be doubting dis very much.
+L1192 Beebz: (Yup, I'm gonna wreck this stupid thing.)
+
+## [Turf 2/Boss] Boss Level Taunt Sewer
+L1193 Capn Damp: Ahoy!
+L1194 Beebz: Sup.
+L1195 Capn Damp: Ah! It be the liddle landlubber!
+L1196 Capn Damp: Welcome to de factory.
+L1197 Beebz: I thought y'all weird crabby pirates not the industrious type?
+L1198 Beebz: What are you manufacturing anyway? I bet it's a bunch of junk, whatever it is.
+L1199 Capn Damp: Dat be right.
+(=L0226) Beebz: What is?
+L1200 Beebz: Wait.
+L1201 Beebz: You're actually just making <wave intensity=5>junk</wave>?
+L1202 Capn Damp: Aye. Junk, waste, trash... All dem thingies.
+L1203 Beebz: <wave intensity=5>B-But...</wave> No, I'm not even gonna ask why.
+
+## [Turf 2/Boss] Boss Level Taunt Waterfall
+L1204 Capn Damp: Who dere?
+L1205 Beebz: Your favorite demon <wave intensity=5>yooooooo!</wave>
+L1206 Capn Damp: Oh, it you....
+L1207 Beebz: Don't have to sound so disappointed crabbo.
+L1208 Capn Damp: What you be thinking about me Armadda?
+L1209 Beebz: Pretty nice, gotta say.
+L1210 Beebz: Looking forward to sailing the seas with them!
+L1211 Capn Damp: Ha!
+L1212 Capn Damp: You could barely scrub me decks, landlubber.
+
+## [Turf 3/Boss] Boss Level Taunt Subway
+L1213 Tomoe: Gozen, why do I need to converse with this <wave intensity=5>wretched</wave> thing?
+L1214 Tomoe: Are you lost, poor girl?
+L1215 Tomoe: Look for a train attendant to help you out.
+L1216 Beebz: <wave intensity=5>Ohhhhhhh... Your condescending tone REALLY ticks me off. Yuuuup!!
+L1217 Beebz: (Let's wreck her expensive TV at least.)
+
+## [Turf 3/Boss] Boss Level Taunt Construction
+L1218 Tomoe: It is you. Again.
+L1219 Tomoe: Gozen!
+L1220 Tomoe: Can't you talk to this vermin? Why must I degrade myself so?
+(=L0142) Tomoe: . . .
+L1221 Tomoe: Fine. I shall do it myself.
+L1222 Tomoe: What do you want, little rat?
+L1223 Beebz: What do you think, pigeon lord?! I'm here to wreck your turf, duh!
+L1224 Tomoe: *sigh*
+L1225 Tomoe: You'll cause me a migraine with your insistent yapping. Like a stray dog barking away.
+
+## [Turf 3/Boss] Boss Level Taunt Highway
+L1226 Tomoe: Do you even possess a driver's license, child?
+L1227 Beebz: Nah. but I got something better to get around with.
+L1228 Tomoe: Is that right? A little tricycle perhaps? Or have you moved on to bicycles with training wheels yet?
+L1229 Beebz: Ha! <wave intensity=5>Geniuuus!</wave>
+L1230 Beebz: A true marvel how your little bird brain comes up with these absolute BANGERS.
+(=L0142) Tomoe: . . .
+L1231 Tomoe: <wave intensity=5>GOZEN!</wave>
+L1232 Tomoe: This rat is getting on my last nerve...
+L1233 Tomoe: How do I turn this infernal thing OFF!?
+L1234 Beebz: <wave intensity=5>Hehehehe...</wave>
+
+## [Turf 4/Boss] Boss Level Taunt Ski Piste
+L1235 Gol and Lem: [INITIATING GREETING]
+L1236 Gol and Lem: Welcome tourist, to the famous ski pistes of Peak Plateau.
+L1237 Beebz: Wait... <wave intensity=5>What?</wave>
+L1238 Beebz: Are you guys just glorified tour guides now?!
+L1239 Gol and Lem: [PROCEED WITH LEGAL DISCLOSURES]
+L1240 Gol and Lem: Peak Plateaunians are not responsible for any death that may occur on the ski pistes.
+L1241 Beebz: This entire journey has been full of weird encounters.
+L1242 Beebz: But this. <wave intensity=5>MAN.</wave>
+L1243 Beebz: This might just be the most ridiculous one yet.
+L1244 Gol and Lem: Organics are ridiculous.
+L1245 Beebz: That's just your go-to, huh?
+L1246 Beebz: <wave intensity=5>ORGANICS ARE RIDICULOUS. BEEP BOOP.</wave>
+L1247 Beebz: *snort*
+
+## [Turf 4/Boss] Boss Level Taunt Ruins
+L1248 Gol and Lem: [INITIATING GREETI-]
+L1249 Gol and Lem: [ERROR] [RECOMPILING]
+L1250 Gol and Lem: W-Welcome to to t-t-t <wave intensity=5>*bzzzzt*</wave> CHRT!
+L1251 Gol and Lem: [ERROR RETRIEVING MESSAGE]
+L1252 Beebz: Aw, the thing's busted!
+L1253 Beebz: I guess your technology isn't that super after all, huh?
+L1254 Beebz: I mean look at this place, it's in ruins!
+L1255 Beebz: But here I am, organic and healthy as a... As a... <wave intensity=5>*ATCHOOO!!*
+L1256 Gol and Lem: It looks like you're getting a cold, little organic pest.
+L1257 Gol and Lem: We can not get sick, for we are superior.
+L1258 Beebz: <wave intensity=2>*sniffle*</wave>
+L1259 Beebz: Yeah, yeah, what was this location's greeting again?
+(=L1250) Gol and Lem: W-Welcome to to t-t-t <wave intensity=5>*bzzzzt*</wave> CHRT!
+L1260 Beebz: <wave intensity=5>He he he he...</wave>
+
+## [Turf 4/Boss] Boss Level Taunt Hanging Ceiling
+L1261 Gol and Lem: [INITIATE WARNING]
+L1262 Gol and Lem: You are not welcome here, organic being.
+L1263 Beebz: And why's that, glorified tin can?
+L1264 Gol and Lem: [IGNORING PITIFUL INSULT]
+L1265 Gol and Lem: These are sacred grounds.
+L1266 Beebz: <wave intensity=5>Ummm...</wave> Sorry to tell ya buds but more like "sacred ceilings" am I right?
+L1267 Beebz: Why's everything upside down here anyway?
+L1268 Gol and Lem: Gravity is a matter of perspective.
+(=L0142) Beebz: . . .
+L1269 Beebz: Was that... Was that an attempt at a <wave intensity=5>joke?!</wave>
+L1270 Gol and Lem: The only joke I see is you.
+L1271 Gol and Lem: [PLAYING LAUGHTER AUDIO CLIP]
+L1272 Beebz: Ugh, never mind. I'm just gonna wreck this thing again and be done with it.
+
+## [Turf 1] Turf 1 Citizen Burg
+L1273 Apocadesertian: Phew! That was quite the climb.
+L1274 Apocadesertian: I hope I don't trip and fall now...
+L1275 Apocadesertian: <wave intensity=5>Maaaaan...</wave> I wish I could place those teleport flags like some Forktowners can.
+
+## [Forktown] GeeGee Cat Petting
+L1276 Beebz: Hey lil' one, can I pet ya?
+(=L0142) GeeGee: . . .
+L1277 Beebz: I'll take that as a yes! Lil' cutieeee!
+(=L0257) GeeGee: <wave intensity=5>~~~</wave>
+
+## [Forktown] Forktown Challenges Champion Hall
+L1278 Beebz: Where the <wave intensity=5>HECK</wave> am I?!
+(=L0142) Beebz: . . .
+L1279 Beebz: <wave intensity=5>AHHH!</wave>
+L1280 Beebz: And how did you get here as well?!
+L1281 MrMint: What do you mean? I was always here?
+L1282 Beebz: N-No you weren't! You were right behind me in the other room...
+L1283 Beebz: Why do you have a crazy portal in your room anyway?!
+L1284 MrMint: Doesn't everyone?
+L1285 Beebz: NO!
+L1286 MrMint: Huh.
+L1287 MrMint: <wave intensity=5>Aaaaaaaaaa</wave>nyway, this is the hall of champions!
+L1288 Beebz: The what now?
+L1289 MrMint: All the <wave intensity=5>aaaaaaamaaaaazing</wave> heroes who beat my EPIC trials.
+L1290 Beebz: Your epic... Ugh. You're a nightmare.
+L1291 MrMint: Thank you!
+
+## [Beebz Solo] Beebz Adventure Room
+L1292 Beebz: Now... Now this is just too freaky.
+
+## [Forktown] Attack Arena
+L1293 Rodinger: DON'T. TEST. ME.
+
+## [Forktown] Attack Challenges
+L1294 MrMint: <wave intensity=5>Ahhhhhh!</wave>
+(=L0142) MrMint: . . .
+L1295 MrMint: That felt nice, actually!
+
+## [Forktown] Attack DSG
+L1296 Minoa: <wave intensity=5>YOU WANNA GET IT, PUNK?!</wave>
+
+## [Forktown] Attack Photo
+L1297 Becca: <wave intensity=5>Ouch!</wave>
+L1298 Becca: H-Hey! What was that for?
+
+## [Forktown/Guards] Attack Guards
+L1299 Baku: Yeaaaah, wouldn't do that if I were you.
+
+## [Midgi] Attack Midgi
+(=L0699) Midgi: <wave intensity=5>Ha ha ha!</wave>
+L1300 Midgi: Very funny, Beebz!
+
+## [Luci] Attack Luci
+L1301 Luci: <wave intensity=5>Yo.</wave>
+L1302 Luci: Knock it off, Beebzie.
+
+## [Demon King] Attack DK
+(=L0337) Weird Kid: <wave intensity=5>Mmmhh...</wave>
+L1303 Weird Kid: Not the right time or place.
+L1304 Beebz: Huh? What are you talking about?
+
+## [Midgi] Midgi Halloween
+L1305 Midgi: Usually I'm too scared to enjoy Halloween...
+L1306 Midgi: But this is nice!
+
+## [Luci] Luci Halloween
+L1307 Luci: <wave intensity=5>Ohhhh!</wave> Happy Halloween Beebzie!
+L1308 Luci: Don't get too spooped, okay?
+L1309 Beebz: Har Har...
+
+## [Forktown/Forktown Citizens] Gallery Dialogue 1
+L1310 Forktowner: What beautiful photography!
+L1311 Forktowner: You're quite the artist, Beebz!
+
+## [Forktown/Forktown Citizens] Gallery Dialogue 2
+L1312 Forktowner: The collection is a bit one sided... Displaying only one artist.
+
+## [Forktown/Forktown Citizens] Gallery Dialogue 3
+L1313 Forktowner: I like these pictures A LOT!
+
+## [Turf 1] Turf 1 Citizen Miner Cyclone
+L1314 Miner: 'Dem weather always be nasty up here.
+L1315 Beebz: So why stick around?
+L1316 Miner: Plenty o'dem tasty gems around to mine fo.
+
+## [Turf 1] Turf 1 Citizen Male Cyclone
+L1317 Apocadesertian: I wish our mine wasn't in this tornado prone area...
+
+## [Turf 1] Turf 1 Citizen Female Cyclone
+L1318 Apocadesertian: <wave intensity=5>*cough, cough*</wave>
+L1319 Apocadesertian: This dang WIND!
+
+## [Midgi] Trials Talk
+L1320 Midgi: Yo! Beebz!
+L1321 Midgi: What's up? Practicing for Trials?
+L1322 Beebz: You know it!
+L1323 Midgi: Sure is a good place for it. But look... Forktown down below is so tantalisingly close.
+L1324 Midgi: And from that hub you could access all the other turfs and levels...
+L1325 Beebz: What <wave intensity=5>ARE</wave> you talking about, Midgi?
+L1326 Midgi: Your main adventure of course! But we'll tackle that another time.
+L1327 Beebz: Heck yeah we will! I'll kick that Demon King's butt soon enough.
+
+## [Luci] Trials Talk
+L1328 Luci: <wave intensity=5>Beebzie!</wave> Tackling those Trials, ey?
+L1329 Luci: Certainly seems more doable than becoming the Demon Queen.
+(=L0462) Luci: <wave intensity=5>Ha ha ha ha ha!</wave>
+(=L0040) Beebz: ...
+L1330 Beebz: Just you wait, Luce, just you wait and see.
+
+## [Beebz Solo] Luci Room
+L1331 Beebz: Luce...
+
+## [Luci] Luci House
+(=L1301) Luci: <wave intensity=5>Yo.</wave>
+L1332 Luci: A lil' privacy please?!
+L1333 Beebz: (Dang! Just wanted to take a <wave intensity=5>quiiiiick</wave> peek!)
+
+## [Demon King] DK Vault
+L1334 Weird Kid: Yo, Beebz! You got into the vault, nice!
+L1335 Beebz: Admit it, you rigged up the security system to give me another challenge, right?
+L1336 Weird Kid: Heh, nothing gets past you huh. And..?
+L1337 Beebz: And what?
+L1338 Weird Kid: Was it challenging?
+L1339 Beebz: <wave intensity=5>Naaaaaaaah!</wave>
+L1340 Weird Kid: Hah!
+L1341 Weird Kid: Okay, fine. One more challenge: Find all the keys and I'll show you the Demon King's...
+L1342 Beebz: *ahem*
+L1343 Weird Kid: Oh! Right!
+L1344 Weird Kid: Demon QUEEN'S crown!
+L1345 Beebz: What's so special about a crown?
+L1346 Weird Kid: <wave intensity=5>Oh, ho hooooo!</wave> Suh-weeeet naive Beebz.
+L1347 Weird Kid: Trust me, you want that crown badly.
+L1348 Beebz: Psht, fine! You're on!
+
+## [Midgi] DK Lair Midgi 3 (Vault Unlock 2)
+L1349 Midgi: Now you can pick up that crown, it packs some <wave intensity=5>SERIOUS</wave> fire power!
+L1350 Midgi: Check out all of the abilities it gives you in your Equip menu! *whistles*
+L1351 Beebz: ...Equip menu?
+
+## [Turf 3] Turf 3 Citizen Spaghetti
+L1352 New Neo Citizen: What a tragedy...
+L1353 New Neo Citizen: Based on the fork, the case is clear.
+L1354 New Neo Citizen: Somebody was eating some spaghetti with tomato sauce and tripped.
+
+## [Turf 1] T1 S1 ARENA - MINER PIG
+L1355 Miner: 'Dis be one of me'special caves. Got lots'o'dem gems here.
+L1356 Beebz: Hey! Good to know!
+L1357 Miner: <wave intensity=5>Oh, ho, ho! Now don'cha even think about stealing 'dem gems, ya hear?!</wave>
+
+## [Turf 1] T1 S1 ARENA - TOWER PIG
+L1358 Apocadesertian: H-Hey! How'd you get in here? Guards, guards!
+L1359 Beebz: Relaaaaax, I'm just on my way out, piggy.
+
+## [Turf 1]  T1 S2 ARENA - LITTLE TOWER PIG 
+L1360 Apocadesertian: <wave intensity=5>You seeing this?!</wave> Somebody sprayed some graffiti of you on the wall and made you look disg-
+L1361 Beebz: And made me look... <wave intensity=5>AWESOME</wave>?! Woah this rules! Look at those wings, and the fangs... Chef's kiss y'know?
+L1362 Apocadesertian: Ch-Chef's kiss..? I mean... Yeah boss, looks super... Super cool. Yeah.
+
+## [Turf 1] T1 S2 ARENA - MINER PIG
+L1363 Miner: I suppose 'dis be OUR special cave now, ey bossman?
+L1364 Beebz: Yuuup!
+
+## [Turf 1] T1 S2 ARENA - TOWER PIG
+L1365 Apocadesertian: Hey boss! Nice and cool in here, innit?
+L1366 Beebz: <wave intensity=5>Haaahhh....</wave> Yeah, almost don't wanna leave!
+
+## [Turf 1] T1 S1/S2 CAVE DWELL- MINER PIG
+L1367 Miner: 'Dis cave is'a gold mine lemme tell ya!
+L1368 Beebz: You mean a gem mine.
+L1369 Miner: Huh?
+L1370 Beebz: You're mining for gems, no?
+(=L0142) Miner: . . .
+L1371 Miner: 'Suppose yer right.
+
+## [Turf 1] T1 S1/S2 CAVE DWELL - CITY TOP 1
+L1372 Apocadesertian: The view up here's nice but the commute to work is... Perilous, to say the least.
+
+## [Turf 1] T1 S1/S2 CAVE DWELL - CITY TOP 2
+L1373 Apocadesertian: I dunno why we built these tall buildings here, aren't we already pretty high up?
+
+## [Turf 1] T1 S1/S2 FLOWER - CAVE PIG
+L1374 Apocadesertian: Oh, hey there! This is my little cozy get-away from all the noise out there. Have a seat!
+
+## [Turf 1] T1 INTRO S2 - HIGH UP PIG
+L1375 Apocadesertian: Boss! No more cake over here but I saw a bunch'a sweets around.
+L1376 Beebz: Right on!
+
+## [Turf 1] T1 INTRO S2 - MINER PIG
+L1377 Miner: Howdy boss, ye' mind teachin' me how to do 'dem flag teleport tricks you do?
+L1378 Beebz: Maybe some other time!
+
+## [Turf 1] T1 INTRO S2 - FIELD PIG
+L1379 Apocadesertian: <wave intensity=5>Umm...</wave> Why'd the landscape suddenly change?
+L1380 Apocadesertian: Is... Is this night haunted?!
+
+## [Turf 1] T1 INTRO S1/S2 - MINER PIGS TOP
+L1381 Miner: Good te'take a breather every now'n den.
+(=L1318) Beebz: <wave intensity=5>*cough, cough*</wave>
+L1382 Beebz: A breather?! In this storm? Y'all are mad!
+
+## [Turf 2] T2 S1 BAY - INSIDE HOUSE
+(=L0038) Armadageddonite: <wave intensity=5>Oh!</wave>
+L1383 Armadageddonite: Excuse me, who are you and what are you doing in my house?
+
+## [Turf 2] T2 S1 BAY - Top of Sewage
+L1384 Armadageddonite: I run this little sewage facility here!
+L1385 Beebz: Cool, I guess. The ocean water does look pretty clean!
+L1386 Armadageddonite: I know right?! We're trying our best to pump more sewage in it but it's hard work.
+L1387 Beebz: Wait... What? You're dumping sewage INTO the ocean?
+L1388 Armadageddonite: Obviously? What else does a sewage factory do. <wave intensity=5>Duh!</wave>
+
+## [Turf 2] T2 S2 BAY - ISLAND
+L1389 Armadageddonite: WHERE IS ALL THIS LAVA COMING FROM, CAPTAIN?!
+L1390 Beebz: I-I dunno, it's not a seasonal thing here?
+L1391 Armadageddonite: What?! <wave intensity=5>NO! OF COURSE NOT!</wave>
+
+## [Turf 2] T2 S1 INTRO - ISLAND
+L1392 Armadageddonite: My husband is the seafaring type and is almost never home.
+L1393 Armadageddonite: But at least he bought me this fancy little island!
+L1394 Armadageddonite: Though our... House? Shack? Could do with some more work though.
+
+## [Turf 2] T2 S1 PORT TOWN- TOWN 1
+L1395 Armadageddonite: This is the famous Port Manteau! Did you know Cap'n Damp grew up here?!
+L1396 Armadageddonite: Everyone was really surprised when he just... Didn't... Stop... Growing.
+L1397 Beebz: Yeah, dude's a big boy.
+
+## [Turf 2] T2 S1 PORT TOWN - TOWN 2
+L1398 Armadageddonite: This port town has honestly seen better days.
+L1399 Armadageddonite: The ladders to other neighborhoods broke and the docks aren't even at water level.
+
+## [Turf 2] T2 S1/S2 VOLCANO - GENERAL
+L1400 Armadageddonite: View's pretty amazing, right? I wonder if I can see Cap'n Damp's ship from up here...
+L1401 Beebz: Sure, yeah, but it's a bit hot isn't it? Like seriously, I'm sweating buckets here.
+L1402 Armadageddonite: Wouldn't know, got no sweat glands and we're cold blooded anyway, cool all the time!
+
+## [Turf 2] T2 S1 TIDES - GENERAL
+L1403 Armadageddonite: Most people left this place due to the heavy tides...
+L1404 Armadageddonite: But I don't mind getting wet every now and then!
+L1405 Armadageddonite: We all came from the sea after all! What's a bit of salt water, right?
+L1406 Beebz: I dig your attitude, crabbo! You show'em all!
+
+## [Turf 2] T2 S2 SEWER - GENERAL
+L1407 Armadageddonite: Welcome to SHQ! Sewer Headquarters!
+L1408 Armadageddonite: No one creates more waste than us!
+L1409 Beebz: I'm not even gonna start getting into how idiotic that statement is...
+
+## [Turf 2] T2 S2 PORT TOWN - TOWN 5
+L1410 Armadageddonite: Woah, storm's-a-coming!
+L1411 Beebz: Yeah, it's getting intense!
+
+## [Turf 2] T2 S2 PORT TOWN - TOWN 4
+L1412 Armadageddonite: Some hooligans took over the lower levels...
+
+## [Turf 2]  T2 S1 PORT TOWN - TOWN 3
+L1413 Armadageddonite: Mh? All alone in Port Manteau? Where's your mommy?
+L1414 Beebz: Cute, real cute.
+
+## [Turf 2] T2 S1 WATERFALL - MID LEVEL
+(=L0142) Armadageddonite: . . .
+L1415 Beebz: Hey!
+(=L0142) Armadageddonite: . . .
+L1416 Beebz: Hell<wave intensity=5>ooooooo</wave>?
+(=L0142) Armadageddonite: . . .
+L1417 Beebz: YOOO!!!
+L1418 Armadageddonite: Oh! Sorry! I didn't hear ya, waterfall's are super loud, aren't they?
+
+## [Turf 3] T3 S1 HIGHWAY - START
+L1419 New Neo Citizen: Have you ever wondered why we even have roads, considering that we possess flying cars?
+L1420 Beebz: Not really.
+L1421 New Neo Citizen: ..!
+L1422 New Neo Citizen: <wave intensity=5>M-Me</wave> neither.
+
+## [Turf 3] T3 S2 HIGHWAY - START
+L1423 New Neo Citizen: The roads are gone...
+L1424 Beebz: Isn't that what you wanted? Flying cars and all that?
+(=L1421) New Neo Citizen: ..!
+L1425 New Neo Citizen: <wave intensity=5>I-I</wave>... Yes, but this feels strange now.
+
+## [Turf 3] T3 S1 INTRO - OFFICE
+L1426 New Neo Citizen: Grrrr...
+L1427 New Neo Citizen: I've had it up to HERE with these shenanigans.
+L1428 New Neo Citizen: Who on Demon King's purple earth designed this office?!
+L1429 New Neo Citizen: How am I supposed to get ANYWHERE?! Am I supposed to <wave intensity=5>fly</wave> to my cubicle?
+L1430 Beebz: I mean... Can't you? You're an owl, aren'tchu?
+L1431 New Neo Citizen: Oh!
+L1432 New Neo Citizen: Quite right, totally slipped my mind. Silly me!
+
+## [Turf 3] T3 S1 INTRO - SHOP
+L1433 New Neo Citizen: I just don't know what to grab for dinner.
+L1434 New Neo Citizen: If I'm being honest with myself, I might enjoy perusing more than the actual act of buying anything.
+
+## [Turf 3] T3 S2 INTRO - NEON SIGN
+L1435 New Neo Citizen: I can't wait to stop by the Oni Cafe later tonight. Everyone's so kind over there!
+
+## [Turf 3] T3 S1 ROOFTOP - POOL PARTY
+L1436 New Neo Citizen: This rooftop is rather pleasant, however I find the sandpit a bit distasteful.
+L1437 New Neo Citizen: I could do without children, like you, up here.
+L1438 Beebz: A bit immature of you, isn't it? Maybe you're the one who's meant to build some sandcastles!
+L1439 New Neo Citizen: Tsk!
+
+## [Turf 3] T3 S2 ROOFTOP - POOL PARTY
+L1440 New Neo Citizen: <wave intensity=5>Brrr.....</wave>
+L1441 New Neo Citizen: I-I think s-someone left their AC a-at full blast.
+L1442 Beebz: Woah! New Neo City ACs are no joke, the pool froze over!
+
+## [Turf 3] T3 S1 SHOPPING - BOUNCER
+L1443 New Neo Citizen: Clubs are for demons 2100 years and older, child. Can't let ya' pass.
+L1444 Beebz: Whatever, must be a lame party then. Music stinks too.
+L1445 New Neo Citizen: It's M.R. EON PHAT BARD.
+L1446 Beebz: Dang. I actually <wave intensity=5>reaaaally</wave> like them...
+
+## [Turf 3] T3 S1 SHOPPING - WAITING IN LINE
+L1447 New Neo Citizen: I can't wait to enter this disco establishment! I've heard so many good things!
+
+## [Turf 3] T3 S2 SKYSCRAPER - GENERAL
+L1448 New Neo Citizen: This whole district is still green and spooky... Anything you can do about that, sensei?
+L1449 Beebz: Naaah.
+L1450 Beebz: And why would I, I'm vibing with it honestly.
+
+## [Turf 4] T4 S1 ANCIENT RUINS - TOP
+L1451 Rotten Golem: Tragic. This area was once a glorious city of enlightenment.
+L1452 Beebz: You've seen better days yourself, huh? Want me to rip off those plants?
+L1453 Rotten Golem: Appreciated. But they are part of me now, these plants are now my companions.
+(=L0142) Beebz: . . .
+L1454 Rotten Golem: What is it? Something on your mind?
+L1455 Beebz: Seems like you really... <wave intensity=5>grew</wave> fond of those plants, huh?
+(=L0142) Rotten Golem: . . .
+L1456 Beebz: (Midgi would have laughed...)
+
+## [Turf 4] T4 S1/S2 TEMPLES - BOTTOM
+L1457 Rotten Golem: I can't get back up... Been here for who knows how long.
+
+## [Turf 4] T4 S1 TEMPLES - NEAR DOOR
+L1458 Shiny Golem: <wave intensity=5>Mmmmhh...</wave> Peculiar.
+L1459 Beebz: Wassup?
+L1460 Shiny Golems: A bunch of Apocadesertians are constantly sneaking in and out of that door with a bunch of worthless gems of ours.
+L1461 Shiny Golems: I wonder if they know that those are just props for the museum.
+
+## [Turf 4] T4 S2 TEMPLES - TOP
+L1462 Temple Golem: I really should install that flight modifier, but I wonder if my chip will fry...
+L1463 Beebz: <wave intensity=5>Uh...</wave> Your chip will what now?
+L1464 Temple Golem: Don't worry about it, chief, organics don't have to deal with the stress of hardware upgrades.
+L1465 Temple Golem: Anyway, where was I... Ah, yes! I wonder if I also need some extra RAM if I wanted the booster pack...
+
+## [Turf 4] T4 S1 ICE CAVE - SINGLE<<right()>>
+L1466 Temple Golem: I believe a Forktowner built this tower a long time ago.
+L1467 Temple Golem: It's certainly got the... <wave intensity=5>rustic</wave> quality of an organic build.
+L1468 Beebz: I think it looks charming!
+L1469 Temple Golem: That confirms it. This atrocity really isn't one of ours.
+
+## [Turf 4] T4 S1 INTRO - END
+L1470 Shiny Golem: Greetings organic.
+L1471 Beebz: Yo. Question! Why are none of your buildings techy?
+L1472 Shiny Golem: Techy..?
+L1473 Beebz: Yeah, like, you're all robots. New Neo City looked way more advanced!
+L1474 Shiny Golem: If I had lungs, I'd sigh right now...
+L1475 Shiny Golem: Listen, little organic being.
+L1476 Shiny Golem: Our minds live in an endless, complex system of networks. Each of us, an individual. Yet, we're all part of one whole.
+L1477 Shiny Golem: We, literally, have the whole cosmos accessible in our minds. We can simulate anything imaginable.
+L1478 Shiny Golem: We have entirely surpassed the need to even fully exist in the physical realm and don't need ou-
+(=L0994) Beebz: Nevermind.
+L1479 Beebz: Forget I asked. <wave intensity=5>Yeeesh</wave>!
+
+## [Turf 4]  T4 S2 INTRO - END
+L1480 Shiny Golem: Greetings Chief. I apologize for belittling you earlier.
+L1481 Shiny Golem: Despite all of our simulations, I would have never imagined that you'd achieve beating Gol and Lem.
+L1482 Beebz: It's all good, goldy!
+
+## [Turf 4] T4 S1 SKI PISTE - GENERAL
+L1483 Temple Golem: Greetings organic matter!
+L1484 Beebz: Ya ya, greetings and whatever... Listen!
+L1485 Beebz: Your feet don't match the bindings of the skis & snowboards here at all. What's up with that?!
+L1486 Temple Golem: They're for our organic tourists! We detest skiing!
+L1487 Beebz: I... I really don't understand this whole winter resort thing you have going here.
+
+## [Turf 4] T4 S2 SKI PISTE - GENERAL
+L1488 Temple Golem: Greetings chief! Have you tried skiing yet? Or are you perhaps a snowboarder?
+L1489 Beebz: Neither.
+(=L0295) Temple Golem: Why's that?
+L1490 Beebz: <wave intensity=5>Because my feet are too small to fit in any bindings...</wave>
+L1491 Temple Golem: What was that? You're mumbling, chief.
+L1492 Beebz: I'm too small to fit the skiis, okay?!
+
+## [Turf 4] T4 S1 WOODLANDS - INSIDE HOUSE
+(=L0768) Temple Golem: !
+L1493 Beebz: Yes, yes, this is your house and I just waltzed in...
+L1494 Temple Golem: What? No, no. Not at all!
+L1495 Temple Golem: This is some Forktowner's abode, I just walked in as well.
+(=L0824) Beebz: Oh.
+(=L0142) Temple Golem: . . .
+L1496 Beebz: I'm gonna go...
+
+## [Turf 4] T4 S2 WOODLANDS - DEEP SNOW
+L1497 Shiny Golem: I'm getting snow stuck in my leg pistons and now the snowstorm's even blowing snow particles into my vents.
+L1498 Beebz: Sounds annoying. I h-have to admit, this snowstorm's got me pretty cold too...
+L1499 Shiny Golem: Annoying? Not at all! It's cooling down my hardware wonderfully, I can run a million more calculations at once now!
+
+## [Turf 4] T4 S2 Woodlands Forktown Explorer - Near House
+L1500 Forktown Explorer: Don't bother me right now, I'm looking for clues.
+L1501 Forktown Explorer: Can't shake the feeling that someone's been in my house while I was out on my expedition...
+
+## [Turf 4] T4 S2 WOODLANDS - NEAR HOUSE
+L1502 Temple Golem: Shh, I was never in that house...Okay?
+L1503 Temple Golem: And if that Forktowner asks, we've never met.
+L1504 Beebz: Umm, who are you again?
+L1505 Temple Golem: See, you've got the hang of it already!
+
+## [Turf 3] T3 S1 Subway - END
+L1506 New Neo Citizen: The trains have been chugging along with no delay, but my stop still feels <wave intensity=5>sooooo</wave> far away!
+L1507 New Neo Citizen: It-it feels like we've been looping through the same areas this whole time...
+
+## [Turf 1] T1 Grand Canyon S1 - Barn
+L1508 Apocadesertian: I wanna pet the baby animals in the barn, but I don't wanna get bitten like last time...
+
+## [Turf 1] T1 Grand Canyon S2 - Barn
+L1509 Apocadesertian: Ouch, my hand! I didn't know the little creatures have horns now!
+L1510 Apocadesertian: Ugh, it hurts more than that time I went to pet that hedgehog...
+
+## [Forktown] Yooka and Laylee
+L1511 Beebz: <wave intensity=5>Woah!</wave> I didn't expect anyone up here!
+L1512 Beebz: Especially not you two! Maybe a different green lizard though...
+L1513 Beebz: Anyway? What's up?
+L1514 Yooka Laylee: ???
+L1515 Beebz: Oh, right! Different language! Let's see here....
+
+## [Midgi] Midgi Shop Hints
+(=L1320) Midgi: Yo! Beebz!
+L1516 Midgi: Did you try out any mods yet? Some of them are pretty amazing like an extra checkpoint flag!
+L1517 Midgi: Or you could spend your sweets on some cool dyes!
+
+## [Midgi] DK Gate Unlocked
+L1518 Midgi: <wave intensity=5>BEEBZ!</wave> Get over here, we did it! We unlocked the gate!!
+
+## [Midgi] Midgi Return Trip Hint
+L1519 Midgi: <wave intensity=5>Yo Beebz!</wave> Look over here real quick!
+L1520 Midgi: We're getting closer and closer to turning on the Demon King's gate!
+L1521 Midgi: But we still need a bunch!
+L1522 Midgi: Don't forget to do the return trip versions of previous zones to collect extra batteries.
+L1523 Midgi: Otherwise we won't have enough even <wave intensity=5>ONCE</wave> you beat the Peak Plateau turf!
+L1524 Beebz: You got it, do return trips of previous turfs AND kill it in Peak Plateau.
+L1525 Beebz: I got this!
+
+## [Turf 1] Turf 1 Forktowner Revolutionist 1
+L1526 Forktowner: <wave intensity=5>Yo!</wave>
+L1527 Forktowner: <wave intensity=5>Beebz! Over here!</wave>
+(=L0040) Beebz: ...
+L1528 Beebz: Dude, I'm right here. What's up?
+L1529 Forktowner: I'm from the resistance. Have you talked to our boss in Forktown yet?
+L1530 Forktowner: <wave intensity=5>Nevermind</wave>, doesn't matter.
+L1531 Forktowner: <wave intensity=5>LISTEN.</wave> You can climb to the top of this tower and fight a bunch of piggies...
+L1532 Forktowner: <wave intensity=5>OR</wave>
+L1533 Forktowner: You can activate that button over there which rings the lunch bell.
+L1534 Beebz: Allowing me to nab the battery easy-peasy huh?
+L1535 Forktowner: You betcha! Good thing I discovered that ey?
+L1536 Forktowner: Good luck on taking down that <wave intensity=5>"king"</wave> of ours. Pah!
+
+## [Turf 1] Turf 1 Forktowner Revolutionist 2
+L1537 Forktowner: <wave intensity=5>Well done!</wave>
+L1538 Forktowner: <wave intensity=5>Nab that battery before they come back.!</wave>
+
+## [Turf 1] Turf 1 Hub Special 1
+L1539 Apocadesertian: Fredo's kind of'a big deal around here.
+L1540 Beebz: A big ego leads to a quick fall yo.
+L1541 Apocadesertian: <wave intensity=5>Wha..?</wave> No, like, he's literally friggin' huge is what I mean.
+L1542 Apocadesertian: I wonder if he drank a lotta milk as a piglet.
+L1543 Beebz: I... I don't think that's how it works.
+
+## [Turf 1] Turf 1 Hub Special 2
+L1544 Apocadesertian: Howdy foreigner!
+L1545 Beebz: Howdy.
+(=L0142) Apocadesertian: . . .
+(=L0497) Beebz: What?
+L1546 Apocadesertian: <wave intensity=5>. . .</wave>
+L1547 Beebz: You clearly wanna say something, spit it out already.
+L1548 Apocadesertian: H-How... How'd y'all breathe with that... Nose thing of yers.
+L1549 Apocadesertian: How do you suck in air without a big honking snout?
+L1550 Beebz: I... Don't even know where to begin with that.
+
+## [Turf 1] Turf 1 Hub Special 3
+L1551 Apocadesertian: It's the darndest thang...
+(=L0226) Beebz: What is?
+L1552 Apocadesertian: If yer atta restaurant waiting for the waiter...
+L1553 Apocadesertian: Don't that make you the waiter?
+L1554 Beebz: That's the stupidest thing I've eve...
+(=L1286) Beebz: Huh.
+L1555 Beebz: Well, actually... I... Dang.
+
+## [Turf 2] Turf 2 Hub Special 1
+(=L0063) Armadageddonite: <wave intensity=5>*sigh*</wave>
+L1556 Beebz: What's up crusty, you're looking a bit down.
+L1557 Armadageddonite: I'm on sailing duty with Capn' Damp.
+L1558 Beebz: Isn't that a good thing? A big honor to serve or something stupid like that.
+(=L0142) Armadageddonite: . . .
+L1559 Armadageddonite: Well, yes. But I'm going to miss my favorite soap opera.
+L1560 Beebz: What's it called? Can't you just record it for later?
+L1561 Armadageddonite: What are you talking about? I said I'm gonna miss my bubble bath date with my wi-
+L1562 Beebz: Nope, tmi. <wave intensity=5>TMI</wave>! I'm outta here.
+
+## [Turf 2] Turf 2 Hub Special 2
+L1563 Armadageddonite: Just between you and me...
+(=L0606) Beebz: Yeah?
+L1564 Armadageddonite: We crustaceans can regrow any lost limbs.
+L1565 Armadageddonite: So Cap'n Damp's pegleg is really just a fashion statement.
+L1566 Beebz: <wave intensity=5>Oh ho hooooo...</wave>
+L1567 Beebz: Writing that one down for a sick burn later.
+
+## [Turf 2] Turf 2 Hub Special 3
+L1568 Armadageddonite: Your body looks terribly inefficient for swimming.
+L1569 Beebz: Odd thing to randomly say to a stranger but... Yeah? Totally.
+L1570 Beebz: That's why I transform into a lil' squid yo.
+L1571 Armadageddonite: ...Oh. That's terribly convenient.
+L1572 Beebz: Sure is!
+
+## [Turf 3] Turf 3 Hub Special 1
+L1573 New Neo Citizen: There are so many novelty pet cafe's around these days.
+L1574 New Neo Citizen: I recently discovered a hamster themed one and it was delightful.
+L1575 New Neo Citizen: A pettable snack!
+L1576 Beebz: Ew, gross!
+(=L0142) Beebz: . . .
+L1577 Beebz: (I probably shouldn't mention that Forktown has owl themed ones.)
+
+## [Turf 3] Turf 3 Hub Special 2
+L1578 New Neo Citizen: I do enjoy a good rinsing in an onsen.
+L1579 New Neo Citizen: Though reapplying the oil in my feathers is a bit bothersome.
+L1580 Beebz: Um. Sure..? If you say so.
+
+## [Turf 3] Turf 3 Hub Special 3
+L1581 New Neo Citizen: Konnichiwa! O-genki desu ka?
+L1582 Beebz: Say what now?
+
+## [Turf 4] Turf 4 Hub Special 3
+L1583 Rotten Golem: M-My v-voice chip i-is m-malfunctio-n-ning c-causing a s-s-stutter...
+L1584 Beebz: Don't sweat it tinman, doesn't bother me!
+L1585 Rotten Golem: R-Really? E-Eventhough I l-l-lack p-perfec-c-tion?
+L1586 Beebz: <wave intensity=5>Psht!</wave> Perfection's overrated, you're fine the way you are.
+(=L0768) Rotten Golem: !
+L1587 Rotten Golem: T-Thank y-you...
+
+## [Turf 4] Turf 4 Hub Special 2
+L1588 Temple Golem: 01000011 01100001 01101110 00100111 01110100 00100000 01100111 01100101 01110100 00100000 01101101 01100101 00111111
+L1589 Temple Golem: 01010100 01101000 01100101 01101110 00100000 01100111 01101111 00100000 01100001 01110111 01100001 01111001 00101110
+L1590 Beebz: This is getting ridiculous.
+
+## [Turf 4] Turf 4 Hub Special 1
+L1591 Shiny Golem: Check and... Mate!
+L1592 Beebz: Um... There's, like, no chessboard in sight?
+L1593 Shiny Golem: <wave intensity=5>heh</wave>
+L1594 Shiny Golem: Typical from an inferior organic life form like you.
+L1595 Shiny Golem: I am playing chess via netscape, in my mind.
+(=L0102) Beebz: Uh-huh...
+L1596 Shiny Golem: And, might I add, I just won against the grandmaster [ToiletScrublord64].
+L1597 Beebz: <wave intensity=5> Woooow, how cooooool!~</wave>
+L1598 Shiny Golem: I detect a sharp hint of sarcasm.
+L1599 Beebz: Ya think?
+
+## [Turf 2] Special Niko
+L1600 Beebz: Woah!
+L1601 Beebz: Yo!
+L1602 Niko: <wave intensity=5>Hiiiii!</wave>
+L1603 Beebz: How'd you get here? We don't see your kind here often!
+L1604 Beebz: In fact...
+L1605 Beebz: I can only think of one certain <wave intensity=5>impostor</wave> back in Forktown.
+L1606 Niko: Dunno! But my boss told me I need to make friends everywhere so...
+L1607 Niko: <wave intensity=5>WANNA BE MY FRIEND?!</wave>
+L1608 Pepper: Niko... That's... That's not how it works.
+L1609 Pepper: Friendships are serious business, so, take  it seriously!
+L1610 Beebz: <wave intensity=5>Um...</wave>
+L1611 Beebz: You've got a talking frog as a pet. <wave intensity=5>Sooo...</wave>
+L1612 Beebz: Obviously I wanna be friends?! Let's hang out sometime Niko!
+
+## [NEON] NEON Intro Cutscene 1
+L1613 Luci: Yo! Beebzie! Check out this weird painting we found.
+L1614 Beebz: What the heck's that?!
+
+## [NEON] NEON Intro Cutscene 2
+L1615 Midgi: Yeah, weird's an understatement Luci! I kind of want to...
+L1616 Midgi: <wave intensity=2>Touch it...</wave>
+L1617 Beebz: Midgi, no! Don't..!
+
+## [NEON] NEON Intro Cutscene 3
+L1618 Beebz: <wave intensity=2>Ooookay...</wave> Now we're inside a painting.
+L1619 Luci: Never a dull moment with you Beebzie, huh?
+
+## [NEON] NEON Luci 1
+L1620 Luci: Yo Beebzie! It's kind of weird in here but... It also kinda feels like a vacation doesn't it?
+L1621 Beebz: Whadda'ya mean?
+L1622 Luci: Well, you kind of deserve a break after beating the big Demon King and all...
+L1623 Luci: You did a lot, y'know?
+L1624 Beebz: I guess you're right Luce, thanks! Let's enjoy this... <wave intensity=5>REALLY</wave> weird vacation together then!
+L1625 Luci: Y-Yeah!
+
+## [NEON] NEON Midgi 1
+L1626 Midgi: I guess we gotta figure out how to get outta this place, huh?
+L1627 Midgi: <wave intensity=2>Hope you don't mind...</wave> But I placed some of my tips around in case you need any help!
+L1628 Beebz: Yo, thanks Midgi! You've always got my back!
+L1629 Midgi: You know it! You and me, the dream team <wave intensity=5>yooooo!</wave>
+
+## [NEON] NEON Luci 2
+L1630 Luci: This place is kinda sick! Reminds me of New Neo City doesn't it Beebzie?
+L1631 Beebz: Yup, just more weird.
+L1632 Luci: True enough.
+L1633 Luci: Weird in a kinda cool way though?
+L1634 Beebz: Fo sho!
+L1635 Luci: By the way! I saw a weird shiny vinyl thingie hidden somewhere, what are those about?
+L1636 Beebz: I dunno. I think it unlocks more stuff or something. Like in a videogame...
+L1637 Luci: <wave intensity=5>Now THAT'S weird!!</wave>
+
+## [NEON] NEON Midgi 2
+L1638 Midgi: Beebz! I've been tinkering on some new gadgets!
+L1639 Midgi: <wave intensity=2>For some reason they require sweets to work though...</wave>
+L1640 Beebz: That's fine by me! I'm sure your mods ROCK!
+L1641 Midgi: <wave intensity=5>Heck yeah!</wave> Make sure to check'em out inbetween courses yo!
+
+## [NEON] NEON Midgi 3
+L1642 Midgi: <wave intensity=5>*huff* *huff* *huff*</wave>
+L1643 Beebz: Everything okay there?
+L1644 Midgi: <wave intensity=5>H-huh?</wave> Yeah, I'm fine! I could have sworn I saw a vinyl around this mountain...
+L1645 Midgi: But no matter how much I run around I can't find it anymore.
+L1646 Beebz: A vinyl?
+L1647 Beebz: What would you need that for in here?
+L1648 Midgi: Look, we're in a painting and I saw a floating vinyl.
+L1649 Midgi: Can ya blame me for wanting it? Who knows what it does in here!
+L1650 Beebz: ... Fair enough!
+
+## [NEON] NEON Luci 3
+L1651 Luci: Beebzie! Check a look!
+L1652 Beebz: Check a what now?
+L1653 Luci: I found this giant paint brush and it's kinda funky!
+L1654 Beebz: Funky? Whadda'ya mean... Huh, is it faintly humming?
+L1655 Luci: See? Kinda funky! I wonder what it does!
+L1656 Luci: Besides the most obvious, like using it on a giant painting.
+L1657 Beebz: I bet you couldn't even lift it!
+L1658 Luci: Ha! Watch me!
+(=L0142) Luci: . . .
+L1659 Luci: <wave intensity=5>Hnnnnnngh!</wave>
+L1660 Luci: <wave intensity=5>HUAAAAAARGH!</wave>
+(=L0142) Luci: . . .
+L1661 Beebz: Not budging, huh?
+L1662 Luci: I don't wanna talk about it.
+
+## [NEON] NEON Boss Time Cutscene
+L1663 Beebz: Alright... Things are getting pretty weird around here now.
+L1664 Beebz: Maybe I'm getting close to the exit?
+L1665 Luci: Beebzie! Check it out! I can ride this giant paintbrush!
+L1666 Beebz: <wave intensity=5>Haha</wave>, you look ridiculous!
+L1667 Luci: More like ridiculously <wave intensity=5>AWESOME</wave>?!
+L1668 Luci: Check it, I can even paint new stuff with it. Lemme help ya out!
+
+## [NEON] NEON Game Beaten Cutscene 1
+L1669 Luci: I can see the exit! <wave intensity=5>Go, go, goooo!</wave>
+L1670 Beebz: C'mon Midgi, let's go!!
+
+## [NEON] NEON Game Beaten Cutscene 2
+L1671 Midgi: <wave intensity=5>*huff* *huff*</wave> Oh geez...
+
+## [NEON] NEON Luci 4
+L1672 Luci: Had to come back for one more run, huh Beebzie?
+L1673 Beebz: <wave intensity=5>Yuuuup!</wave>
+L1674 Luci: I don't think I'm gonna use that paint brush again though...
+L1675 Luci: Kind of did more harm than good, right?
+
+## [NEON] NEON Midgi 4
+L1676 Midgi: Well, I'm all outta mods...
+L1677 Beebz: Don't need any more, got plenty of good ones! Thanks Midgi!
+L1678 Midgi: <wave intensity=5>Y-Yeah?</wave> I'm glad!
+L1679 Midgi: Alright, let's explore this crazy painting one more time!
+L1680 Beebz: Right on, <wave intensity=5>let's gooooooo!</wave>
+
+## [NEON] NEON Beebz Solo 1
+L1681 Beebz: This is so stupid...
+L1682 Beebz: But...
+L1683 Beebz: Also kind of cute...
+
+## [NEON] NEON Luci Playground
+L1684 Luci: This seems like a pretty dope place to just relax and hang out.
+(=L0468) Beebz: Um...
+L1685 Beebz: We got sucked into a painting, don'cha wanna figure out how to get out?
+L1686 Luci: Sure, sure. But it's kinda chill here so why not relax a bit first?
+L1687 Beebz: I guess... Why not.
+
+## [NEON] NEON Midgi Playground
+L1688 Midgi: This can act like the base of our operation!
+L1689 Midgi: <wave intensity=2>I'm going to build the coolest mods for you...</wave>
+L1690 Beebz:  I'm sure you will!
+L1691 Beebz: But... Midgi...
+(=L0606) Midgi: Yeah?
+L1692 Beebz: What's... <wave intensity=5>that</wave> over there?
+L1693 Midgi: A little photo booth I built so we can take some pics together!
+(=L0142) Beebz: . . .
+L1694 Midgi: W-What..?
+L1695 Beebz: (It's really cute.)
+
+## [NEON] NEON Luci Playground Tip
+L1696 Luci: Did Midgi tell ya about our new hangout place?
+L1697 Beebz: Say what now? We have a hangout?
+L1698 Luci: Yeah dawg! Trying to find some snacks to bring back. (Check out the Playground in the main menu!)
+
+## [NEON] NEON Midgi Playground Tip
+L1699 Midgi: <wave intensity=5>*phew*</wave> Alright, the playground's set!
+L1700 Beebz: The... Playground?
+L1701 Midgi: Yeah! Luci and I found an island where I set up some training grounds for you!
+L1702 Midgi: Not that you need it but you can learn some more advanced tricks over there!
+L1703 Beebz: Never hurts doing a bitta training to become EVEN MORE AWESOME!
+L1704 Beebz: (I should check out the Playground in the main menu!)
+
+## [NEON] NEON Midgi Secret 1
+L1705 Midgi: Woah, this place is <wave intensity=5>BEAUTIFUL!</wave>
+L1706 Beebz: Right?! This giant tree might be dead but new life sprouts from its shell.
+L1707 Beebz: It's like... Life goes on after you pass but what you leave behind remains your legacy.
+(=L0040) Midgi: ...
+L1708 Beebz: <wave intensity=5>W-what?</wave>
+L1709 Midgi: You're quite something, you know that Beebz?
+L1710 Beebz: Whatever!
+
+## [NEON] NEON Luci Secret 1
+L1711 Luci: This place is freaking trippy.
+L1712 Beebz: <wave intensity=5>Whaat?</wave>
+L1713 Beebz: What tipped you off? Is it the floating subways? The endless void beneath us? The weird paint I leave behind everywhere?
+L1714 Luci: <wave intensity=5>Har har...</wave>
+L1715 Luci: I'm kinda glad this happened though.
+(=L1621) Beebz: Whadda'ya mean?
+L1716 Luci: Well... After everything I did to you, it's just...
+L1717 Luci: Kinda... Nice... To hang out together.
+(=L0142) Luci: . . .
+L1718 Luci: Y'know?
+L1719 Beebz: <wave intensity=5>Heck yeah I know!</wave>
+L1720 Beebz: I'm kinda glad too, Luce.
+
+## [TOWER] TOWER Beebz Why Leave
+L1721 Beebz: Why would I head back to Forktown right now?
+
+## [TOWER] TOWER Beebz Big
+L1722 Beebz: Now <wave intensity=5>THAT</wave> is a big tower. Geez...
+
+## [TOWER] TOWER Hub Luci 1
+L1723 Luci: Yo Beebzie! You alright?
+L1724 Beebz: Yeah, why?
+L1725 Luci: <wave intensity=5>Well...</wave> That jester did hex ya, right?
+L1726 Luci: And you lost a bunch of abilities?
+L1727 Beebz: Eh, whatever! I'll just kick his butt and get'em back!
+(=L1376) Luci: Right on!
+(=L0142) Luci: . . .
+L1728 Luci: <wave intensity=2>Though climbing that tower is gonna be rough business...</wave>
+
+## [TOWER] TOWER Hub Midgi 1
+L1729 Midgi: That jester <wave intensity=5>SUCKS!</wave>
+L1730 Midgi: I took the liberty to haul a bunch of our stuff to set up camp.
+L1731 Midgi: Something tells me we might be here for a bit until you climb that tower...
+L1732 Beebz: Good call yo! And don't worry Midgi, I got this!
+L1733 Midgi: <wave intensity=5>Heck yeah!</wave>
+
+## [TOWER] Well Dressed Man Hub 1
+L1734 Well Dressed Man: <wave intensity=1>Do I hear footsteps approaching?</wave>
+L1735 Beebz: Um... Yeah?
+L1736 Well Dressed Man: <wave intensity=1>Well met, little voice</wave>
+L1737 Beebz: You... Okay down there?
+L1738 Well Dressed Man: <wave intensity=1>I've been better... But I've been worse too.</wave>
+L1739 Well Dressed Man: <wave intensity=1>Mmmhhehehehe...</wave>
+L1740 Beebz: <wave intensity=>Oooookay</wave>, I'm just gonna go then.
+L1741 Well Dressed Man: <wave intensity=1>You do that, you do that, little voice.</wave>
+L1742 Well Dressed Man: <wave intensity=1>Or... I can help relieve that hex of yours.</wave>
+L1743 Beebz: Wait, what? You can do that?!
+L1744 Well Dressed Man: <wave intensity=1>Why yes...</wave>
+L1745 Well Dressed Man: <wave intensity=1>You see, Jester and I are... acquainted. </wave>
+L1746 Beebz: Did he... Put you in there? And placed that sign there too?
+L1747 Well Dressed Man: <wave intensity=1>What sign?</wave>
+L1748 Beebz: Uh, nevermind. Carry on weirdo!
+L1749 Well Dressed Man: <wave intensity=1>Well... His hexes are tied to his tower.</wave>
+L1750 Well Dressed Man: <wave intensity=1>Reach a certain height and I reinstate your powers...</wave>
+L1751 Well Dressed Man: <wave intensity=1>One... By... One... Mmmhhhehehehe</wave>
+L1752 Beebz: ... Good to know, I guess I'll make sure to check in now and then.
+L1753 Well Dressed Man: <wave intensity=1>Do that, little voice, do that...</wave>
+L1754 Beebz: <wave intensity=5>Yeaaah...</wave>  I'm gonna go now.
+
+## [TOWER] TOWER Hex Room Midgi
+L1755 Midgi: <wave intensity=5>AaAaAAaaAAAHHHH!!!</wave>
+L1756 Beebz: Midgi?! H-How?!
+L1757 Midgi: <wave intensity=5>I stuck my head in this guy's portal... But I can't get fully through.</wave>
+L1758 Beebz: That's okay Midgi, get back out, quick!!
+L1759 Midgi: <wave intensity=5>Just wanted to cheer you on but this is horrifying...</wave>
+
+## [TOWER] Well Dressed Man Hex Room 1
+L1760 Well Dressed Man: <wave intensity=1>Well done... Little voice, well done.</wave>
+L1761 Beebz: Aren't you stuck in that well outside?
+L1762 Well Dressed Man: <wave intensity=1>Why, yes...</wave>
+L1763 Well Dressed Man: <wave intensity=1>However, my hand still fits through a portal you see...</wave>
+(=L0102) Beebz: Uh-huh...
+L1764 Well Dressed Man: <wave intensity=1>Giving me the opportunity to remove one of the Jester's hexes for you.</wave>
+L1765 Well Dressed Man: <wave intensity=1>But nothing can be as it once was, little voice. </wave>
+L1766 Well Dressed Man: <wave intensity=1>In what manner do you want this power to return to you? Anew and rekindled....</wave>
+
+## [TOWER] Jester 1
+L1767 Jester: <wave intensity=10>HA! HA! HA! HA! HA!</wave>
+
+## [TOWER] TOWER Intro 1
+L1768 Beebz: <wave intensity=5>Ahhh...</wave> Life's good!
+L1769 Beebz: Being the Demon Queen is turning out to be a piece of cake!
+
+## [TOWER] Tower Intro 2
+L1770 Jester: I didn't vote for ya... <wave intensity=10>Hee he hee....</wave>
+L1771 Beebz: ...Who's this floating weirdo?
+L1772 Jester: Oh, no one really.
+L1773 Jester: <wave intensity=10>JUST YOUR WORST NIGHTMARE!</wave>
+L1774 Jester: Enjoy being powerless, <wave intensity=10>oh mighty Queen!</wave>
+
+## [TOWER] Tower Intro 3
+L1775 Luci: <wave intensity=5>BEEBZIE!</wave> What happened?!
+L1776 Midgi: Are you alright?!
+
+## [TOWER] Tower Intro 4
+L1777 Beebz: So THAT'S the Jester's tower huh?
+L1778 Beebz: Let's see if I can get rid of this dang hex on me.
+L1779 Beebz: <wave intensity=5>Grmbl...</wave>
+
+## [TOWER] Jester Beaten
+L1780 Jester: <wave intensity=10>AGH!</wave>
+L1781 Jester: <wave intensity=10>I... Forgot... To... Leave myself.</wave>
+L1782 Jester: <wave intensity=10>A-am I an Idio-</wave>
+
+## [TOWER] Well Dressed Man Hex Room 1 Revisit
+L1783 Well Dressed Man: <wave intensity=1>It is done little voice...</wave>
+L1784 Beebz: Woah, this feels different!
+L1785 Well Dressed Man: <wave intensity=1>As it should little voice... Strength from your past, reforged for the struggles ahead. </wave>
+L1786 Well Dressed Man: <wave intensity=1>May you find yourself by the end.</wave>
+
+## [TOWER] Jester Boss Intro
+(=L1767) Jester: <wave intensity=10>HA! HA! HA! HA! HA!</wave>
+L1787 Jester: <wave intensity=10>Honestly...</wave> I'm laughing but actually I'M ANNOYED.
+L1788 Jester: You weren't supposed to get up here! I've got nothing up my sleeves... <wave intensity=5>(I don't even have arms.)</wave>
+L1789 Jester: <wave intensity=10>SIKE!</wave>
+L1790 Jester: Bet you can't outrun this bomb!
+(=L0142) Beebz: . . .
+L1791 Beebz: I gotta climb back down before this explodes now, huh?
+L1792 Jester: Yup.
+L1793 Beebz: <wave intensity=5>Ugh...</wave>
+L1794 Jester: Honestly I expected a bit more of a reaction...
+
+## [TOWER] TOWER Hub Luci 2
+L1795 Luci: Beebzie! I can <wave intensity=5>NOT</wave> believe you managed to scale that tower!
+L1796 Luci: I shouldn't be surprised, everytime you say you'll do something you... Just do it.
+L1797 Luci: But color me surprised anyway!
+
+## [TOWER] TOWER Hub Midgi 2
+L1798 Midgi: You did it yo! You've got your powers and beat the Jester!
+L1799 Beebz: Guy kinda beat himself to be honest!
+
+## [TOWER] Well Dressed Man Hub 2
+L1800 Well Dressed Man: <wave intensity=1>The Jester has been defeated, I hear?</wave>
+L1801 Beebz: Yup! Want me to get you out?
+L1802 Well Dressed Man: <wave intensity=1>...</wave>
+L1803 Well Dressed Man: <wave intensity=1>I'm afraid I've gotten used to this abode, little voice.</wave>
+L1804 Beebz: <wave intensity=>Oooookay...</wave>
+L1805 Well Dressed Man: <wave intensity=1>Perhaps, being down here, has led me to further embrace my own agoraphobia.</wave>
+L1806 Beebz: So... I just leave you here then?
+L1807 Well Dressed Man: <wave intensity=1>Yes, little voice...</wave>
+L1808 Well Dressed Man: <wave intensity=1>But I thank you for dealing with the Jester nonetheless. </wave>
+L1809 Well Dressed Man: <wave intensity=1>Perhaps, some day, we'll even be able to become friends once more...</wave>
+L1810 Beebz: Well.. I doubt that. Then again, you both are now closer to each other than you think. Literally.
+L1811 Well Dressed Man: <wave intensity=1>Goodbye little voice...</wave>
+L1812 Beebz: Goodbye weird hand dude!
+
+## [TOWER] TOWER Hex Room Luci
+L1813 Luci: <wave intensity=5>Ohhh...</wave>
+L1814 Luci: <wave intensity=5>Ohhh, nooo...</wave>
+L1815 Luci: This doesn't feel right <wave intensity=5>AT ALL.</wave>
+L1816 Beebz: Hey Luce, enjoying that portal whirlpool?
+L1817 Luci: If it wasn't already abundantly clear, no.
+L1818 Beebz: ...pfft.
+L1819 Luci: <wave intensity=5>hehehe...</wave>
+L1820 Beebz: <wave intensity=5>Hahaha!</wave>
+L1821 Beebz: Alright, gotta bounce. See ya Luce!
+
+## [TOWER] TOWER Hex Room Mr Mint
+(=L0080) MrMint: Hey, hey, <wave intensity=5>heeeeeeyyyyyyyyy</wave>!
+(=L0142) MrMint: . . .
+L1822 MrMint: Where the heck am I?!
+L1823 Beebz: Kind of hard to explain.
+L1824 MrMint: I d<wave intensnity=5>oooouuuuu</wave>bt it! Try me, I'm <wave intensity>veeeery</wave> clever you know?
+L1825 Beebz: You're in a portal made by a weird hand in a well who is helping me get rid of a hex placed on me by a Jester dude who has a tower that's impossibly tall.
+(=L0142) MrMint: . . .
+L1826 MrMint: That makes no sense!
+L1827 MrMint: Are you feeling <wave intensity=5>okaaaaaay</wave>?
+(=L0994) Beebz: Nevermind.
+
+## [TOWER] TOWER Hex Room Becca
+L1828 Beebz: Fellow demon!! What are YOU doing here?!
+L1829 Becca: I... Have no idea! I saw this cool portal looking thingie and was, like, I GOTTA take a piccie!
+L1830 Beebz: Sounds like you alright!
+L1831 Becca: Is this a normal thing among us demons?
+L1832 Beebz: Totally.
+L1833 Becca: Really?!
+L1834 Beebz: Not at all.
+
+## [TOWER] TOWER Hex Room Tomoe
+L1835 Tomoe: Little one, do you require assistance?!
+L1836 Tomoe: Gozen just informed me of your predicament and I am ready to take flight!
+L1837 Beebz: Aw, I remember when you still called me a lil' rat!
+L1838 Beebz: I'm good Tomoe, but thank you!
+L1839 Tomoe: I was mistaken at the time, you know that little one.
+L1840 Tomoe: I'd be happy to lend aid whenever you need it!
+L1841 Beebz: I'll make sure to remember that! See ya later!
+
+## [TOWER] TOWER Hex Room Weird Kid
+L1842 Weird Kid: <wave intensity=5>Soooo...</wave>
+L1843 Weird Kid: I'm in a portal. Made by a weird dude in a well and you're currently fighting a jester to get your powers back.
+L1844 Weird Kid: Did I get that right?
+L1845 Beebz: Pretty much!
+L1846 Weird Kid: Dang, how do you always get yourself in these situations Beebz?
+L1847 Beebz: Usually because some random guy suddenly starts some beef with me.
+L1848 Beebz: <wave intensity=5>Know what I mean..?</wave>
+L1849 Weird Kid: <wave intensity=5>Heh.</wave> Fair enough I guess!
+
+## [TOWER] TOWER Hex Room Revolutionist
+(=L1194) Beebz: Sup.
+(=L0184) Resistance: Hmpf.
+L1850 Beebz: Why so grumpy old fella?
+L1851 Resistance: Grumpy? Lemme tell ya, darn brat! Yer taking down mo' leadership and...
+L1852 Resistance: Ye forgot'e invite me... It's kinda ma' thing y'know...
+(=L1421) Beebz: ..!
+L1853 Beebz: You can't be serious, <wave intensity=5>ha ha ha!</wave>
+L1854 Resistance: Pah, nevermind, 'twas stupid of me.
+L1855 Beebz: Ha... No, no. I'm sorry, I promise next time I take on "the man" again I'll invite you along!
+
+## [TOWER] Well Dressed Man Hex Room 2
+L1856 Well Dressed Man: You've scaled another set of floors... <wave intensity=1>Impressive, little voice.</wave>
+L1857 Beebz: Gotta hand it to me, I'm pretty impressive ey?
+L1858 Well Dressed Man: You've got much to climb yet, little voice.
+L1859 Beebz: I-It was a pun... Y'know... HAND it to someo-
+L1860 Well Dressed Man: But it does allow me to lift another curse for you.
+L1861 Well Dressed Man: Once more, what destiny do you choose to be yours?
+L1862 Beebz: Just gonna ignore the joke entirely huh...
+
+## [TOWER] Well Dressed Man Hex Room 3
+L1863 Well Dressed Man: <wave intensity=1>Do I hear your little footsteps once more..?</wave>
+L1864 Beebz: Yup, it's me again.
+L1865 Beebz: And gotta be honest with ya, got it up to <wave intensity=2>HERE</wave> with this dang tower.
+L1866 Well Dressed Man: Patience, little voice, patience.
+L1867 Well Dressed Man: With each step y-
+L1868 Beebz: And if I hear the Jester's laugh ONE MORE TIME I swear...
+(=L0142) Well Dressed Man: . . .
+L1869 Well Dressed Man: Perhaps the lift of another hex will lift your spirits.
+L1870 Beebz: It'll help.
+
+## [TOWER] Well Dressed Man Hex Room 4
+L1871 Well Dressed Man: <wave intensity=1>Mmmh...</wave>
+L1872 Beebz: What? *pants*
+L1873 Well Dressed Man: I am impressed by your determination, little voice.
+L1874 Well Dressed Man: When I set you upon your quest, I did not expect you to succeed.
+L1875 Beebz: Yeah, I get that a lot. And then I kick everyone's butt and prove'm otherwise.
+L1876 Well Dressed Man: <wave intensity=1>Mmmhhhehehehe...</wave>
+L1877 Well Dressed Man: I've grown fond of you, little voice, very fond indeed.
+L1878 Well Dressed Man: Let us waste time no further and reinstate another of your powers, <wave intensity=1>mmmh?</wave>
+L1879 Beebz: Right on, weirdo!
+
+## [TOWER] Well Dressed Man Hex Room 5
+L1880 Well Dressed Man: <wave intensity=1>I've been awaiting you, little voice...</wave>
+L1881 Beebz: <wave intensity=1>*pants* *pants*</wave>
+L1882 Beebz: Y-Yeah, just one sec alright?
+(=L1881) Beebz: <wave intensity=1>*pants* *pants*</wave>
+L1883 Beebz: You have no idea how many times I've climbed this dang tower already.
+L1884 Well Dressed Man: Rest, little voice. This room's under my protective spell.
+L1885 Beebz: Look, I don't wanna be greedy but got any other spells to help me out?
+L1886 Well Dressed Man: I wish upon the stars, which I haven't gazed upon in eons due to my infernal inprisonment, that I could.
+L1887 Well Dressed Man: Alas, I can do no more than lift more of the Jester's hexes for you.
+L1888 Beebz: Eh, don't worry about it. That'll do bud!
+
+## [TOWER] Well Dressed Man Hex Room 6
+L1889 Well Dressed Man: <wave intensity=1>Only a few more floors...</wave>
+L1890 Well Dressed Man: Well DONE, little voice!
+L1891 Beebz: Yeah, yeah. Well this little voice is about done with Jester's nonsense.
+L1892 Beebz: How'd he squeeze you in that well anyway? And why?
+(=L0142) Well Dressed Man: . . .
+L1893 Well Dressed Man: I suppose I may tell you my tale.
+L1894 Beebz: Condensed version, please.
+L1895 Well Dressed Man: It all began when...
+L1896 Beebz: Nu-uh, that sounds like the start of a whole thing. I said I wanna hear the TLDR, yeah?
+(=L0142) Well Dressed Man: . . .
+L1897 Well Dressed Man: This tower once belonged to me.
+L1898 Well Dressed Man: The Jester, who hails from a far away land, took a liking to it and banished me to the underground.
+L1899 Beebz: Got it, even more of a reason for me to kick his butt!
+L1900 Beebz: Time to lift another hex yo!
+
+## [TOWER] Well Dressed Man Hex Room 7
+L1901 Well Dressed Man: <wave intensity=1>The time for you to face the Jester is nearly upon us, little voice.</wave>
+L1902 Well Dressed Man: <wave intensity=1>Mmmhhhehehehe..!</wave>
+L1903 Beebz: Heck yeah!
+L1904 Beebz: Think he's gonna put up a fight?
+(=L0142) Well Dressed Man: . . .
+L1905 Well Dressed Man: He may.
+L1906 Well Dressed Man: It is hard to understand that creature, for his mind is muddled with insanity.
+L1907 Beebz: Either way, better prep for it yeah?
+L1908 Beebz: I'm feeling better than ever thanks to your help, let's lift that last curse and get you outta there bud!
+L1909 Beebz: Time for some butt kicking!
+L1910 Well Dressed Man: Well put, little voice. Let us proceed to assault his behind post-haste.
+L1911 Beebz: I... Don't EVER wanna hear you say that again.
+
+## [TOWER] New Passage

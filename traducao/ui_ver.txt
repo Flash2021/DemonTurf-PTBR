@@ -1,0 +1,1937 @@
+U0001 [artistStatement] A famous poet hiding amongst Forktown, pretty cool right?!
+U0002 [artistStatement] A hermit crab hermiting in his den. Well, I thought it was funny.
+U0003 [artistStatement] Absolutely stunning. Its fragility makes ya think, don’t it?
+U0004 [artistStatement] Are these piggies Apocadesertian babies or just pets? No one knows!
+U0005 [artistStatement] Art that can floats amidst storms, poetic I think?
+U0006 [artistStatement] Did that scientist ever think how he'll get the sub out of that tub?!
+U0007 [artistStatement] Did we just get cursed?! What IS that?!
+U0008 [artistStatement] Fight to the brink of death in this totally intense arena yo!
+U0009 [artistStatement] Geez, just think about the constructional hazards.
+U0010 [artistStatement] Geez, somebody should file a complaint. It's falling apart yo!
+U0011 [artistStatement] Graffiti is one of the truest forms of art, right after photography obvs.
+U0012 [artistStatement] Honestly, the hype didn't live up. It's just an ice snowman. Iceman?
+U0013 [artistStatement] Humans tend to draw horses instead of crabs. At least so I've heard...
+U0014 [artistStatement] I feel like I gained magical abilities just LOOKING at the picture. Na-na-na-naaaa!
+U0015 [artistStatement] I feel like there's something familiar about this...
+U0016 [artistStatement] I hope the Apocadesertians leave this beauty be and don't drill it away.
+U0017 [artistStatement] I wonder if there's a solitary pig princess waiting for her heroic hog.
+U0018 [artistStatement] I'd love to try their tartar but the prices are NUTS.
+U0019 [artistStatement] I'm sweating, anybody else feeling the heat?!
+U0020 [artistStatement] I've been told that somebody just slipped and dropped their spaghetti.
+U0021 [artistStatement] If this is ancient, how come those spikes are glowing red like that?!
+U0022 [artistStatement] Is it a demon? No one knows, but it sure is ugly.
+U0023 [artistStatement] It looks so peaceful up there, I almost envy this motionless being.
+U0024 [artistStatement] Look at’em thieves, gleaming with pride despite their dastardliness.
+U0025 [artistStatement] Looks a bit like a snoozefest tbh, but they're good people.
+U0026 [artistStatement] Midgi was in here?! What a weird coincidence.
+U0027 [artistStatement] My stomach turns just looking at this, what a view right?
+U0028 [artistStatement] Nobody expected this to happen, look at him!!
+U0029 [artistStatement] Oh yeah, that's the stuff. Look at that manly New Neo Citizen.
+U0030 [artistStatement] Some people say the ghost's inside turn you into paintings! Oooh!
+U0031 [artistStatement] SUUUUUPER!
+U0032 [artistStatement] That's a bit too shiny for my tastes.
+U0033 [artistStatement] That's a crane alright.
+U0034 [artistStatement] That's clearly just a pig head on a fish body. Kind of like a weird mermaid?!
+U0035 [artistStatement] That's one of the weirdest things I've ever seen, is it a demon?!
+U0036 [artistStatement] The big cheese, the Demon King, resides here. Who was the king or queen before him!?
+U0037 [artistStatement] The impossible made possible, they're really here. Wow.
+U0038 [artistStatement] The owner claims he's escaped the maws of a giant worm only to see his arcade's turn to dust. Yeah, right.
+U0039 [artistStatement] The perfect place to drink some purpleberry juice or just hang out among fellow demons!
+U0040 [artistStatement] These peeps look TOUGH. Gnarly stuff.
+U0041 [artistStatement] They look so determined, it gets my heart pumpin'!
+U0042 [artistStatement] This isn't illegal is it? We totally bought tix okay?!
+U0043 [artistStatement] Tick tock, time is fleeting. Sorry, didn't mean to get existential.
+U0044 [artistStatement] Truly horrifying. If I were a child, I’d be haunted by this sight for the rest of my life. Seriously.
+U0045 [artistStatement] What are those gems even used for? Sold to buy more drills I guess?
+U0046 [artistStatement] What beautiful architecture, makes you just stop and gawp ey?
+U0047 [artistStatement] What. Is. That. Actually, I don't wanna know.
+U0048 [artistStatement] Why didn't you bring back some gold coins? Or were the cuuuursed!
+U0049 [artistStatement] Wow, no kidding, look at that ship floating on lava. Wow.
+U0050 [artistStatement] Yeah, these machines are shiny and spectacular, alright!
+U0051 [bindingPromptText] Press any input to rebind to 
+U0052 [call:ProcessText] "Restructure any input you like to whatever you like! Just don't get confused!<br><br>Remapped input won't be reflected in the moveset menu or on tutorial signs in-game."
+U0053 [call:set_text] "Add a realtime timer for your total playtime, pauses during the loading screen!"
+U0054 [call:set_text] "Add your custom username to the GUI. Maximize street cred while playing!"
+U0055 [call:set_text] "Adds depth to shading, but can  be turned off if performance is an issue."
+U0056 [call:set_text] "Adds pop to the lighting, but can  be turned off if performance is an issue."
+U0057 [call:set_text] "Adjust how sensitive the camera x controls are!"
+U0058 [call:set_text] "Adjust how sensitive the camera y controls are!"
+U0059 [call:set_text] "Adjust how sensitive the mouse controls are. Want it jerky? Jerk it! Want it smooth? S-Smooth it?"
+U0060 [call:set_text] "Adjust how sensitive the right stick camera x controls are!"
+U0061 [call:set_text] "Adjust how sensitive the right stick camera y controls are!"
+U0062 [call:set_text] "Adjust how sensitive your camera x input is while using glide."
+U0063 [call:set_text] "Adjust how sensitive your camera x input is while using rollout."
+U0064 [call:set_text] "Adjust how sensitive your camera y input is while using glide."
+U0065 [call:set_text] "Adjust how sensitive your camera y input is while using rollout."
+U0066 [call:set_text] "Adjust how sensitive your left stick input is. You'd be surprised how different it might feel!"
+U0067 [call:set_text] "Adjust or entirely turn off shadows depending on your performance needs."
+U0068 [call:set_text] "Adjust the gameplay volume, a punch will feel less punchy but a serene scene will feel more... Serene?"
+U0069 [call:set_text] "Adjust the intensity of the hit reaction from enemies!"
+U0070 [call:set_text] "Adjust the menu volume, in case you don't want buttons to be super boopy. Just a little boopy is enough for you."
+U0071 [call:set_text] "Adjust the music volume in case you want to play your own sick beats."
+U0072 [call:set_text] "Adjust the voice over volume. I wish this setting existed in real life!"
+U0073 [call:set_text] "Adjust the volume of all the sounds at once, in case you need to play without someone noticing."
+U0074 [call:set_text] "ALLOWS YOU TO SIT DOWN ON CHAIRS, LIE IN BEDS, INTERACT WITH BUTTONS OR TALK WITH PEOPLE!"
+U0075 [call:set_text] "Are you cool with always seeing the hookshot UI even when it's not equipped? It's a good reminder but you might not need it!"
+U0076 [call:set_text] "CAN BE CHARGED TO HIT HARDER! DURING THE CHARGE BEEBZ MOVES FLOATIER!"
+U0077 [call:set_text] "Can't see anything? Darkness enveloping you? Just me? Adjust this to brighten up the game!"
+U0078 [call:set_text] "Change this to favor higher resolution images or smoother framerate."
+U0079 [call:set_text] "CHARGE AND RELEASE A BUBBLE THAT SLOWS DOWN TIME ON ENEMIES, HAZARDS AND OBJECTS. CHARGE EQUATES SIZE/SPEED! DOUBLE TAP FOR INSTANT RELEASE!"
+U0080 [call:set_text] "Choose whether you hold or toggle the turf wheel!"
+U0081 [call:set_text] "Choose whether you need to keep holding the turf wheel input or not!"
+U0082 [call:set_text] "Color blind? Not a problem compadre! Tell us what type and we'll adjust the visuals accordingly."
+U0083 [call:set_text] "CYCLE BETWEEN FUN FILTERS! TAKE A CLASSIC B&W OR GO RETRO!"
+U0084 [call:set_text] "D'aw, look at lil' Beebz and her selfies!"
+U0085 [call:set_text] "Disable certain visual effects on water to improve performance. Requires level reset."
+U0086 [call:set_text] "Disable lights at a distance for a performance boost."
+U0087 [call:set_text] "Disable to put the game in windowed mode."
+U0088 [call:set_text] "Disables the dyes applied when equipping a mod."
+U0089 [call:set_text] "Disables the RGB Split visual effect if you're not vibing with it."
+U0090 [call:set_text] "DIVE DOWN DRAMATICALLY UNTIL YOU SEE SPEED LINES AND SWOOP BACK UP TO GAIN SOME HEIGHT!"
+U0091 [call:set_text] "DO THREE SUCCESSIVE JUMPS WHILE RUNNING, EACH GAINING YOU A BIT OF EXTRA HEIGHT AND A TON OF EXTRA FLAIR!"
+U0092 [call:set_text] "Do you like the quick toggle? Enable this to cycle between your two most recent abilities instead of cycling them!"
+U0093 [call:set_text] "Do you need glasses? I might need glasses... Anyway, lower the quality for some performance improvements!"
+U0094 [call:set_text] "Don't like the slow mo when  selecting a turf ability? Disable it!"
+U0095 [call:set_text] "DRASTICALLY CHANGE DIRECTION WHILE RUNNING CAUSING A SKID FROM WHICH YOU CAN PERFORM A SIDE JUMP FROM. QUITE HIGH!"
+U0096 [call:set_text] "Earthquake! Earthquaaaaake! Nevermind, just the controller. Turn it off if it bothers you."
+U0097 [call:set_text] "ENTER THIS MODE TO START TAKING PICTURES! AN ICON WILL APPEAR IF A PHOTO HUNT QUEST OBJECTIVE IS IN SIGHT."
+U0098 [call:set_text] "Flip the camera input horizontally. Try it if that's more your speed!"
+U0099 [call:set_text] "Flip the camera input vertically while gliding."
+U0100 [call:set_text] "Flip the camera input vertically. If that's your jam, make sure to turn this on!"
+U0101 [call:set_text] "For speedrunning specialists! Never dwell on your mistakes, just restart instead!""
+U0102 [call:set_text] "GLIDE LONG DISTANCES IN THIS FORM. NOSE DIVING AND RISING UP GAINS YOU HEIGHT."
+U0103 [call:set_text] "Got fluctuating FPS? Cap it if it bothers you."
+U0104 [call:set_text] "Great for hunting down trophy times! Always show that level timer!"
+U0105 [call:set_text] "Hold or toggle the input to walk slowly on keyboard! Choices matter!!"
+U0106 [call:set_text] "HOLD THE BUTTON TO JUMP TO YOUR MAXIMUM POTENTIAL HEIGHT."
+U0107 [call:set_text] "HOLD THE BUTTON TO START ROLLING AT GREAT SPEEDS! YOU CAN ALSO JUMP DURING THIS AND ARE IMMUNE TO SLIPPERY SURFACES! STUNS ENEMIES WHEN YOU HIT THEM."
+U0108 [call:set_text] "HOLD THE JUMP INPUT ON LANDING TO DRIBBLE! LET GO OF INPUT ON IMPACT FOR EXTRA HEIGHT. CAN BE CHANGED TO ALSO REQUIRE HOLDING SPIN IN THE GAMEPLAY SETTINGS."
+U0109 [call:set_text] "HOLD TO BRING THIS MENU UP AND EQUIP ANY AVAILABLE TURF ABILITY! TAP TO QUICK SELECT!"
+U0110 [call:set_text] "HOLDING THIS BUTTON ALLOWS YOU TO RESPAWN BACK TO THE LAST CHECKPOINT IF YOU'RE STUCK."
+U0111 [call:set_text] "I can do pretty much ANYTHING!"
+U0112 [call:set_text] "IF THE RETICLE IS CIRCULAR, YOU WILL BE PULLED TOWARDS THE TARGET LIKE A SLINGSHOT!"
+U0113 [call:set_text] "IF THE RETICLE IS SQUARE YOU WILL PULL THE TARGET TOWARDS YOU, STUNS ENEMIES IN COMBAT!"
+U0114 [call:set_text] "IF YOU QUICKLY START MOVING WHILE STANDING YOU'LL EVEN SPRINT WITH A QUICK BURST OF SPEED!"
+U0115 [call:set_text] "Increase or decrease the GUI size, you can even remove it entirely!"
+U0116 [call:set_text] "INITIATE THE GLIDE WHILE GROUNDED TO DO A QUICK DASH THAT LEAVES A KNOCKBACK CYCLONE BEHIND! YOU CAN EVEN JUMP OR PUNCH OUT OF IT! "
+U0117 [call:set_text] "INITIATE THE ROLLOUT IN THE AIR TO SLAM DOWN TO THE GROUND!"
+U0118 [call:set_text] "INITIATE TIME OUT IN THE AIR TO SHOOT THE TIME BULLET DOWNWARDS TO RELEASE A SLOW-DOWN BUBBLE RIGHT BENEATH YOU!!"
+U0119 [call:set_text] "INTERACTING WITH YOUR CHECKPOINTS ALLOWS YOU TO TRAVEL BETWEEN THEM."
+U0120 [call:set_text] "It looks so fluffy... Make it look less fluffy for a performance gain."
+U0121 [call:set_text] "JUMP AGAINST A WALL TO TRIGGER A WALL CLING FROM WHICH YOU CAN WALL JUMP OFF FROM."
+U0122 [call:set_text] "JUMP IN THE AIR AFTER YOUR FIRST JUMP TO USE YOUR DEMONIC ABILITIES FOR A SECOND JUMP"
+U0123 [call:set_text] "JUMP OUT OF A SPIN TO DO A SUPER JUMP CARRYING YOU GREAT DISTANCES QUICKLY! CAN'T BE DONE AFTER A DOUBLE JUMP. HOLD LAST JUMP INPUT UNTIL YOU LAND TO DRIBBLE."
+U0124 [call:set_text] "JUMP UNTO AN ENEMY TO BOUNCE OFF THEM CAUSING THEM TO BE TEMPORARILY STUNNED."
+U0125 [call:set_text] "Know where you're going? Enable this to only trigger the cutaway camera when desired."
+U0126 [call:set_text] "Know where you're going? Enable this to only trigger the focus camera when desired."
+U0127 [call:set_text] "MAKE SURE TO CONSTANTLY OBSERVE SURROUNDINGS WHILE PLATFORMING!"
+U0128 [call:set_text] "Make sure to customize your loadout Beebz!"
+U0129 [call:set_text] "Not a fan of stories? Turn this off to game without interruptions!"
+U0130 [call:set_text] "Objects will become less detailed in the distance. Usually you won't notice it.  Lower it for performance gain."
+U0131 [call:set_text] "PRESS THE BUTTON AND THE CAMERA REORIENTS ITSELF RIGHT BEHIND YOU!"
+U0132 [call:set_text] "PRESSING THESE BUTTONS LETS YOU DIVE UNDER OR RAISE BACK UP TO THE SURFACE. YOU CAN'T USE MANY MOVES UNDERWATER."
+U0133 [call:set_text] "QUICKLY EXIT ROLLOUT TO TEMPORARILY DRIFT ACROSS THE SURFACE, YOU CAN USE THIS TO READJUST AND REENTER ROLLOUT QUICKLY!"
+U0134 [call:set_text] "SLAM INTO ENEMIES DURING ROLLOUT TO HIT THEM HARD!"
+U0135 [call:set_text] "Some screens need, some screens don't. WARNING: Can cause issues with streaming software."
+U0136 [call:set_text] "SPAWN A MAGIC ARROW TO POINT YOU TO THE CLOSEST SWEETS NEAR YOU. PRIORITIZES KEYS IN COLLECTABLE ZONES!"
+U0137 [call:set_text] "That's... A lot to collect, huh?"
+U0138 [call:set_text] "The higher the quality, the bigger strain on the performance. Pick what works for you!"
+U0139 [call:set_text] "THE SPIN CAN ALSO BE USED THE REFLECT BULLETS BACK, HARD TO AIM THOUGH!"
+U0140 [call:set_text] "This is my favourite screen in any game!"
+U0141 [call:set_text] "THIS TRIGGERS AUTOMATICALLY ON SLIPPERY OR STEEP SURFACES. BE CAREFUL!"
+U0142 [call:set_text] "TOGGLE BETWEEN THE CAMERA AUTOMATICALLY REORIENTING ITSELF OR REMAINING ENTIRELY MANUAL."
+U0143 [call:set_text] "Toggle this off to showcase that deathless run you totally pulled off."
+U0144 [call:set_text] "Toggle this off to unclutter the UI in case you know all of the controls by heart like a true gamer!"
+U0145 [call:set_text] "Toggle whether Beebz is a chatterbox or not during gameplay. This does not affect dialogue lines."
+U0146 [call:set_text] "Turn this off if you don't want us saving any photos you take in photo mode to your Album."
+U0147 [call:set_text] "Turn this off in case you get dizzy, we don't want you to have a headache!"
+U0148 [call:set_text] "Turn this off to stop the camera behind reorienting behind you when going through doors."
+U0149 [call:set_text] "Turn this on to require holding spin when triggering the dribble. Disable to only require the jump input.
+U0150 [call:set_text] "Turn this on to unequip all hex abilities when starting a new run! Only changeable in the Hub."
+U0151 [call:set_text] "Tutorials are for babies! Well, not really. But you can turn them off anyway!"
+U0152 [call:set_text] "USE THE SPIN IN THE AIR TO QUICKLY COVER HORIZONTAL DISTANCE AND FALL DOWN SLOWER FOR A SHORT PERIOD OF TIME! LET GO TO FALL & MOVE SLIGHTLY FASTER AGAIN"
+U0153 [call:set_text] "USE THE SPIN NEAR ENEMIES TO TEMPORARILY DISORIENT THEM. PUNCHES HIT EXTRA HARD DURING THIS!"
+U0154 [call:set_text] "USEFUL IF YOU NEED TO WALK MORE CAREFULLY IN A PERILOUS SITUATION."
+U0155 [call:set_text] "Volumetric light is expensive! Not like, money expensive, but expensive for performance! So pretty though..."
+U0156 [call:set_text] "Want dem edges jaggy? Or silky smooth? Your choice! Turn it off for performance gain."
+U0157 [call:set_text] "We don't judge screen sizes, set what feels right!"
+U0158 [call:set_text] "WHEN ENTERING A BODY OF WATER YOU CAN SLOWLY SWIM AROUND ON THE SURFACE."
+U0159 [call:set_text] "WHILE UNDERWATER YOU CAN USE THIS MOVE TO GET AROUND QUICKLY."
+U0160 [call:set_text] "YOU CAN  USE THE CHARGED PUNCH TO REFLECT BULLETS, ALLOWS FOR PRECISE AIMING!"
+U0161 [call:set_text] "YOU CAN ALSO PUNCH MID-AIR, ANGLING THE PUNCH DOWNARDS. CAN NOT BE CHARGED."
+U0162 [call:set_text] "YOU CAN ALSO TAKE SELFIES USING DIFFERENT FUN EXPRESSIONS! CHEEEESE!"
+U0163 [call:set_text] "YOU CAN HOLD YOUR HOOKSHOT TO SLOWLY PULL AND EVENTUALLY YANK OBJECTS & ENEMIES WITH GREAT FORCE! SOME OBJECTS REQUIRE IT!"
+U0164 [call:set_text] "YOU CAN REPEATEDLY PRESS THE BUTTON TO SHOOT OFF SMALL AND WEAK PUNCHES IN QUICK SUCCESSION."
+U0165 [call:set_text] "YOU CAN SET UP TO 3 CHECKPOINTS IN A LEVEL. WHEN YOU GET HIT, THIS IS WHERE YOU GO BACK TO. CAN'T BE PLACED IN CERTAIN AREAS."
+U0166 [call:set_text] "YOU CAN ZOOM IN OR OUT AT ANYTIME DEPENDING ON WHAT SCENARIO YOU FIND YOUSELF IN!"
+U0167 [call:set_text] "ZOOM IN OR OUT TO GET THAT PICTURE JUST RIGHT! SNAP!"
+U0168 [call:set_text] AMBIENT OCCLUSION
+U0169 [call:set_text] ANTI ALIASING
+U0170 [call:set_text] At this point in development we also started implementing turf abilities. At the time we intended them to unlock AFTER the bosses as a reward but we soon realized it would be cooler to unlock them FOR fighting the boss.
+U0171 [call:set_text] At this point we had a clear idea of all of Beebz's moves which meant it was time to go full speed ahead on her redesign and draw over 1000 unique sprites for her! This was also the moment where we re-evaluated some of her demon forms to make them look more appealing. We also toyed with hats but scrapped the idea due to the insane workload it would have entailed.
+U0172 [call:set_text] At this point we were also done designing most of the assets for our second turf, Armadageddon! Which meant we were now working on New Neo City as well. It was important to us that each turf has a very unique feeling to them.
+U0173 [call:set_text] At this point you can finally start seeing the game's moveset coming together. All the primary principles are now here. Jump types, punches for combat etc. It's just in heavy need of refinement.
+U0174 [call:set_text] BUT NONE STAND A CHANCE TO THE DEMON KING HIMSELF.
+U0175 [call:set_text] CHARGED PUNCH
+U0176 [call:set_text] CLOSE THE MOVESET LIST!
+U0177 [call:set_text] COLOR BLIND SETTINGS
+U0178 [call:set_text] Cutscenes are now in full swing as well, oftentimes storyboarded as a video first before they're created in the engine. This helps with matching the pace of VO etc.
+U0179 [call:set_text] DEATH POINTS
+U0180 [call:set_text] DEPTH OF FIELD BLUR
+U0181 [call:set_text] DISPLAY YOUR NAME
+U0182 [call:set_text] FRAME CAPPING
+U0183 [call:set_text] FREEZE FRAMES
+U0184 [call:set_text] Game development is a lot about iteration. You create something, test it, and then improve on it over and over again. This is also very true for a lot of the art, including particle effects! Here we experimented with more impactful explosions!
+U0185 [call:set_text] GLIDE CAMERA SENSITIVITY X
+U0186 [call:set_text] GLIDE CAMERA SENSITIVITY Y
+U0187 [call:set_text] Here we're showcasing some new tech we started implementing using Unity's ProBuilder & Polybrush. These tools allowed us to design levels within the engine, without having to use other programs. This cut down a lot of time spent exporting/importing and allowed us to tweak the level design on the fly.
+U0188 [call:set_text] Here's a quick sample of how the insides of buildings are designed. The rooms are often bigger than the buildings themselves, which is why they're positoned below them instead. The player gets teleported there quickly with a visual transition, so normally the player would never notice this!
+U0189 [call:set_text] HOOKSHOT UNEQUIPED
+U0190 [call:set_text] I SAY IT'S TIME TO KICK HIS SORRY BUTT OUTTA HERE.
+U0191 [call:set_text] INVERT CAMERA HORIZONTAL
+U0192 [call:set_text] INVERT CAMERA VERTICAL
+U0193 [call:set_text] INVERT GLIDE VERTICAL
+U0194 [call:set_text] It was time to give integral characters like Midgi a fresh coat of paint and more animation frames, just like Beebz! We prioritized how many facings and how many animations they have based on their importance in the story and/or gameplay.
+U0195 [call:set_text] IT'S SEPERATED INTO TURFS AND THEIR GANG LEADERS.
+U0196 [call:set_text] It's very important to be as clever as possible when it comes to asset creation to keep the complexity in a level down. We want the game to perform well, after all! So we implemented a system that transformed flat planes into convincing looking windows. It looks like there is a room behind the glass, but nope, it's just a flat plane!
+U0197 [call:set_text] Just like with the particles, we also played more and more with light & reflections to futher amplify effects in game! 
+U0198 [call:set_text] Leaderboards were an integral part to our previous game Slime-san. They extend the shelf life of your game even past 100% completion and can be really fun to compete in! Our goal this time around was to build a system that is cross-platform compatible, we wanted anyone to be able to compete with everyone!
+U0199 [call:set_text] LEFT STICK SENSITIVITY X
+U0200 [call:set_text] Level creation is now a major part of our time investment. We had a lot of levels that needed to be created and some, like the tutorial, needed to be revamped entirely. It always starts out with rough blocks before we start adding art assets.
+U0201 [call:set_text] LEVEL OF DETAIL BIAS
+U0202 [call:set_text] MANUAL CAMERA CUTS
+U0203 [call:set_text] MANUAL CAMERA FOCUS
+U0204 [call:set_text] Menus got another redesign as well to become more uniform in layout, but more playful and fun in visual variation. We wanted these menus to have as much character as our... Well, characters.
+U0205 [call:set_text] Mods were done, so what else can we give the player as a reward for collecting stuff? It was vitally important to us that we always reward the player for being a completionist. So we landed on dyes! This meant coming up with a shader that can detect the right colors in the sprite and swap them out in real time! 
+U0206 [call:set_text] More reactive stuff for Beebz! We improved the water splashes to be three dimensional (not depicted here) and edited her shader further to now show a wet water line. Depending on how much she enters the water, she gets wet up to that point and slowly dries of over time.
+U0207 [call:set_text] MOUSE LOOK SENSITIVITY
+U0208 [call:set_text] Next up was Luci for her redesign and additional facings plus animations. Usually we first discussed her design, then we sketched out the initial frames followed by coloring.
+U0209 [call:set_text] Now we're talking! We finally revisited Beebz's sprite work and gave her look a fresh coat of paint. This was the beginning of months of art work to implement well over 1000 unique animation sprites. Wow!
+U0210 [call:set_text] One aspect that can not be overlooked in game development is optimizing games to perform better. One way we managed to achieve that is by implementing an impostor system. We took pictures of most of our 3D objects at several perspectives and swap to those 2D pictures if the 3D object is far away. Due to the distance and depth of field blur the player won't notice the visual difference but the game needs to render a lot less! If it's really far way it'll vanish entirely, which is called culling.
+U0211 [call:set_text] Our character controller for Beebz was done and it was time to work on our bosses! Five in total, our goal was to make them bombastic and unique. Which included several phases, music that dynamically changes based on your actions and more. We spent a lot of time on whiteboards sketching out ideas before we settled on their core design.
+U0212 [call:set_text] Our playground scene got bigger and bigger, filled with more hazards and interactions. We realized quickly that we needed a solution to visualize everything that existed in a level from afar. So we implemented Gizmos/Icons to represent everything.
+U0213 [call:set_text] RIGHT STICK LOOK  SENSITIVITY X
+U0214 [call:set_text] RIGHT STICK LOOK  SENSITIVITY Y
+U0215 [call:set_text] ROLLOUT CAMERA SENSITIVITY X
+U0216 [call:set_text] ROLLOUT CAMERA SENSITIVITY Y
+U0217 [call:set_text] SCREEN SHAKE
+U0218 [call:set_text] SMALL PUNCH
+U0219 [call:set_text] TEXTURE SETTINGS
+U0220 [call:set_text] The art for our fourth turf was now also mostly complete, the last one before you tackle the Demon King! It gets very hectic and dramatic once you're on your way to him, so we wanted the last turf just before that to be a bit calmer and soothing.
+U0221 [call:set_text] The coup de grace that elevated our environments to the next level was when we added volumetric lighting. This means light now has volume, as in you can see it cast rays in the actual space you're in. This added so much ambience to our worlds but meant going through all levels again for a lighting check.
+U0222 [call:set_text] The final stretch of the game! Fixing bugs, polishing more details, adding more pleasing elements and trying our best to make the game as spectacular as possible! We also spent a lot of time making the game run on all different platforms. We hope you enjoyed the game and had a good time reading through this little trip down memory lane! Ciao!
+U0223 [call:set_text] The game was feature and content complete. But it still needed more polish and had plenty of bugs that needed fixing! It was time to start a private beta and ask for feedback! We implemented a system for people to report bugs & send suggestions over without leaving the game! It gets sent straight to us, nicely categorized and with additional information like their hardware. This helped a lot!
+U0224 [call:set_text] The hookshot is the first turf ability the player unlocks and we wanted to make sure its use is as multi-purpose as it gets! So you can pull yourself up hooks, but you can also yank objects towards you and use it in combat. It really opens up your possiblities!
+U0225 [call:set_text] The new art for Midgi is in and the dialogue system has been completely revamped to look more stylish, be more playful and act more inline with the rest of the GUI.
+U0226 [call:set_text] The primary game flow was complete and the came could be beat. The cutscenes were in place and it was time to start working on credits. Note that the art for Midgi and Luci are still incomplete and that a lot of things like the camera angles & dialogue UI are going to be redesigned.
+U0227 [call:set_text] This is technically already layout design 3 of Forktown! The one we ended up sticking with, so you can even spot some familiar structures already! Previous designs included a spiral mountain layout and a city buried beneath the ground with a giant screen for a fake sky.
+U0228 [call:set_text] This was a scene we actually used for testing purposes for several months! It was our odd little playground that allowed us to experiment with new mechanics and hazards! Like sliding on that bue slope or the first pass on AI navigation for our enemies. Some hazards in here have remained, albeit much more polished, in the game to this day!
+U0229 [call:set_text] This was our first stress test for our pathfinding. How many NPCs with several facings could we have in the scene at once? Do they herd nicely, can they walk well on the navigation meshes? Do they react well to the player etc.
+U0230 [call:set_text] This was the very first style test we made for Demon Turf. From the start we knew we'd want to combine 2D with 3D. We also already had a good sense of Beebz's overall design & attitude, as well as name, but her design's still a bit rough. The big enemy test in the back eventually became Fredo!
+U0231 [call:set_text] VOLUMETRIC LIGHT
+U0232 [call:set_text] We also did another pass on textures this time around, adding bump & height maps to imply depth eventhough these are just flat textures. Looks convincing and is great for performance!
+U0233 [call:set_text] We initially planned the game to have a fixed camera, making this a sort of 2.5D Platformer where you primarily move left/right but can walk back/forward occasionally as well. To accommodate that we even played with a minimap up top! This idea was eventually scrapped when we realized we were more excited about the prospects of a 3D Platformer.
+U0234 [call:set_text] We put a ton of care into making Beebz feel like she's part of the world she lives in. 8 directional facings, world-placed particles, reactive objects and more... But we also wanted to make sure the particles and sounds emitted from her walking and landing on a surface is reflective of the material! Metal should clang, grass should shuffle. So we build a system that detects the texture beneath her feet to determine what to play.
+U0235 [call:set_text] We're big fans of motion and reactive elements in games. Which is why we did a pass on all the objects to make sure they react to the player. Grass can be cut with your spin, snow falls of trees if you touch them, vending machines can be interacted with etc.
+U0236 [call:set_text] We're now in the final stretch of level design, finishing up the initial layouts for the final turf. The colors indicate what their final look is meant to be. Blue was for human structures while green was for organic, natural cliffs.
+U0237 [call:set_text] With most of Beebz's moves programmed, the next thing we had to tackle were mods. This was only possible once everything else was done, because they would directly impact the values of her abilities. Our intent was to rank these mods and use a weight scale on them so that the player needs to experiment what combinations work for them.
+U0238 [call:set_text] With the core designs accounted for, it was time to make the bosses come to life. Here you can see Fredo's initial set-up before we added animations and combat logic. It was an interesting challenge combining 3D with 2D for such a large character. Notice how we made his head & eyes track the player and use soft-body cloth physics on his ears to make them floppy!
+U0239 [challengeLabel] <align="center">BALL<br>RACE
+U0240 [challengeLabel] <align="center">COLLECT<br>ZONE
+U0241 [challengeLabel] <align="center">CURSE<br>ZONE
+U0242 [challengeLabel] <align="center">FOOT<br>RACE
+U0243 [challengeLabel] <align="center">RING<br>RACE
+U0244 [customText] <wave>Hello this is some text to test this dialogue box, how is your day going? I'm just chilling around I guess, being a prefab and all y'know?</wave>
+U0245 [description] A color inspired by a favorite ice cream, and equally delicious.
+U0246 [description] A doll of an ancient heroine called Lin, famously recovering some sort of magical sphere.
+U0247 [description] A dress almost as appealing as a bowl of the ice cream. Seriously, it's great, get on that!
+U0248 [description] A protective guardian defends against a lethal hit and will recharge over time!
+U0249 [description] A toy poodle, small enough to sit on your head. D'aw! Looks like Bellini!
+U0250 [description] A TRUE FIGHTER SIMPLY IGNORES LASERS! THEY'RE NOTHING!
+U0251 [description] A unique quirk of crabs found in Armadageddon is their odd two-legged posture.
+U0252 [description] A unique rabbit from Peak Plateau, loved by all due to its cute curly ears.
+U0253 [description] A WARRIOR NEVER GETS DIZZY, SPIN THEM TO DEATH!
+U0254 [description] A WARRIOR SMELLS AT ALL TIMES, CRUSH THEM!
+U0255 [description] A wisp circles around you causing knockback on enemies it touches and repelling bullets.\r
+U0256 [description] Adopt an air of aged distinction with this striking shade.
+U0257 [description] Alright little lady, you've got some skills. Get past this spiky gauntlet!
+U0258 [description] Amp up your natural look with this popping red.
+U0259 [description] An adorable teddy bear manufactured by a company that no longer exists.
+U0260 [description] An odd little slime that always travels with a white bird on its... head?
+U0261 [description] Are walls a baaaarrier, or a booooost!? You decide!
+U0262 [description] Black is the new black.
+U0263 [description] Brooom! Roll across the highways, yeeeehaaaaw!
+U0264 [description] Brrr, it sure is chiiilly! Hey Beebz, look at my snowman!
+U0265 [description] Burn up the streets in this sizzling outfit.
+U0266 [description] Can you haaaandle this heck t-t-ton of bullets?
+U0267 [description] Can't beat a classic!
+U0268 [description] CAN'T PUNCH UNDERWATER? RAM THEM!
+U0269 [description] Command respect with this regal 'do.
+U0270 [description] Dive deeeep in this wet one.
+U0271 [description] Don't get shoved around too much, bahahaha!
+U0272 [description] Don't get turned around in this maaaaze, the turrets won't!
+U0273 [description] Enemies are less likely to detect you and lose sight of you quickly.
+U0274 [description] Everything's going soooo fast, time out already!
+U0275 [description] Ewww, it's everywhere I can't get it off. Get it ooooff!
+U0276 [description] EXPLOSIVE GAS? EXPLOSIONS ARE MANLY!
+U0277 [description] FLY LIKE A BUTTERFLY? NO. FLY LIKE AN EAGLE AND STING LIKE A DRILL!
+U0278 [description] FLYING PIGS, DOESN'T MATTER. CRUSH THEM!
+U0279 [description] FOCUS! CONCENTRATE! SLAY!
+U0280 [description] Go for a jaded look with this fresh look.
+U0281 [description] Go green with this new spring look.
+U0282 [description] Gottaaaaa be tough with these toughs!
+U0283 [description] HANDS ARE MADE FOR PUNCHING. PUNCH! PUUUUUUNCH!
+U0284 [description] Hitting an enemy directly with the Time Out Bullet instead triggers a super slowdown on just that target.\t
+U0285 [description] Hmm, back already? Okay, okay, lets crank things up a bit!
+U0286 [description] Hold movement forward or back to increase or decrease speed! Also increases side to side movement speed.
+U0287 [description] Hold the glide dash button while in human form to charge a powerful glide dash diagonally upwards!
+U0288 [description] Hooo, no way you can stand on these jellies for long, no sireeee!
+U0289 [description] I admit, didn't think you'd get this far.... But you won't shoot past this!
+U0290 [description] I'm a big faaan, so here are some fans, from your fan!
+U0291 [description] It's a magical world, Beebz, ol' buuuuddy!
+U0292 [description] It's a pet rock. And that's a rock fact!
+U0293 [description] It's time to go on an heroic adventuuuuure!
+U0294 [description] Keep cool with this chill color.
+U0295 [description] Keep your footing in this waaaaacky ride!
+U0296 [description] Leave others green with envy with this bold new look.
+U0297 [description] Leaving enemies shaking with this onerous orange.
+U0298 [description] Less is more with this clean look.
+U0299 [description] Let's start things off slow. Even a baby could sink these holes!
+U0300 [description] LOBSTER FOR DINNER, GLADIATOR!
+U0301 [description] Look cool as a cucumber with this getup.
+U0302 [description] Look yellow while feeling the opposite.
+U0303 [description] Most people don’t realize these little pigs grow into humanoid Apocadesertians.
+U0304 [description] NEEDLES? NO FEAR! PUNCH THE NEEDLES!
+U0305 [description] NEEDS DESCRIPTION
+U0306 [description] NEVER GET COLD, FEEL THE HEAT OF YOUR WRATH!
+U0307 [description] NEVER LOSE YOUR FOOTING, KICK, PUNCH, SLAY!
+U0308 [description] NO TIME TO THINK, RIP THEM APART WARRIOR!
+U0309 [description] Nobody knows whose blocky skull this is... Eekum bokum?
+U0310 [description] Ohhh! Think you can best these blades without getting siiiiick?
+U0311 [description] Ohhh, fly through these tuuuuubes! How odd!
+U0312 [description] Ohhhh boy, these ramps and boosts are craaaaazy!
+U0313 [description] Ohhhh, everybody loves some games of chance riiiight? Especially if YOU are the ball!
+U0314 [description] PINBALL IN MY ARENA? THE ULTIMATE CHALLENGE!
+U0315 [description] Pummel the opposition in this pink perfection.
+U0316 [description] PUNCH RIGHT THROUGH THE LAVA, WARRIOR!
+U0317 [description] RIP AND TEAR THROUGH THE ELEMENTS GLADIATOR!
+U0318 [description] Rollout triggers immediately but no longer hops for extra height!
+U0319 [description] RUNNING IS FOR MAGGOTS, CRUSH THEIR SPIRIT!
+U0320 [description] Scientists are still debating whether this is a mouse or a rat, either way, it likes dark alleys.
+U0321 [description] SHIELDS ARE FOR WEAKLINGS, BE YOUR OWN SHIELD & WEAPON!
+U0322 [description] SLIPPERY? STICKY? DOESN'T MATTER, DESTROY THEM!
+U0323 [description] SLOW MOTION MEANS MORE TIME TO FEEL THE PAIN OF YOUR FORCE, WARRIOR!
+U0324 [description] Some say it's a descendant of a dragon, but it's really just an Apocadesertian lizard.\r
+U0325 [description] Spin while charging a punch to release the energy, knocking back enemies around you!
+U0326 [description] STAND YOUR GROUND, NEVER GIVE IN GLADIATOR!
+U0327 [description] Take to the skiiies with this breeeezy course.
+U0328 [description] That is one looooooong fall, yes it is, yes it is!
+U0329 [description] That's a negative sir! Nothing's sloooowing down!
+U0330 [description] The new harvest look leaves me a pleased pumpkin.
+U0331 [description] The perfect dress for your blue period.
+U0332 [description] The smallest resident of Forktown, this gloomy companion will keep you company.\r
+U0333 [description] The tiiiiime for timing  is nooooow!
+U0334 [description] Theeeese heavyweights really t-t-turn up the pressure.
+U0335 [description] THESE BIRDS ARE NO MATCH TO A WARRIOR'S SPIRIT!
+U0336 [description] THEY DON'T FEEL PAIN? I BEG TO DIFFER!
+U0337 [description] They say the nobility wear purple. Just saying.
+U0338 [description] They're watching, treaaaaad carefully!
+U0339 [description] This is quite the sticky situation, huuuuh?
+U0340 [description] This place is sli-pe-ryyyyy! Better watch your footing, yes yes!
+U0341 [description] This punk pink will give any pause before taking you on.
+U0342 [description] This sleek silver shade sends shivers.
+U0343 [description] This sterling style is sure to turn heads.
+U0344 [description] This vibrant yellow will leave your foes pushing daisies.
+U0345 [description] Those beeeells sure are useful, makes everything go sloooow!
+U0346 [description] Time to show your A game, little wanna be pro!
+U0347 [description] To juuuuump, or not to jump, is that the question?
+U0348 [description] Touch one of these bad boys and it's game over, you hear?!
+U0349 [description] What's that? I can't hear you over my soul hurting.
+U0350 [description] Who let these Apocadesertians on the golf track?!
+U0351 [description] Who needs conventional holes, this is going to get messy!
+U0352 [description] Woah woah woaaaaah! Who built this crazy slide?! What?! Meeeeee?
+U0353 [description] You can charge your punch longer and it’s more powerful, movement is slower during charge.
+U0354 [description] You can flutter your wings one more time in your double jump demon form.\r
+U0355 [description] You can yank enemies sideways making them spin into that direction.
+U0356 [description] You dash toward your target before releasing your punch, increasing range and power.
+U0357 [description] You fall slower.\r
+U0358 [description] You have a fourth checkpoint flag available to place in a level. (Can only be changed in hubs)
+U0359 [description] You rise up a little when you use your spin demon form and so do enemies nearby.
+U0360 [description] You run faster.
+U0361 [description] You'll need speed to best thiiiiis one.
+U0362 [description] You're starting to annoy me, this is all or nothing now!
+U0363 [description] YOU. PIGS. AN EPIC BRAWL!
+U0364 [description] Your camera is now equipped with a strong flash that can temporarily stun any enemies in the viewfinder.
+U0365 [description] Your jabs are weaker, but each one builds charge towards a final charged punch.
+U0366 [description] Your ol' can do 'do. Bring it.
+U0367 [description] Your second double jump gets a huge boost, but can no longer be cancelled until grounded!
+U0368 [description] Your spin briefly lifts you upwards when held!
+U0369 [description] Your spin causes enemies to spin around you like a hurricane! Mash the button to keep spinning until dizzy.
+U0370 [description] Your spin now reflect projectiles!
+U0371 [description] Your super jump dribble launches you forward with increased momentum!
+U0372 [description] You’re invincible for a short moment when entering your glide demon form.
+U0373 [dialogue] ...What?
+U0374 [dialogue] <shake intensity=.5>YOU!</shake>
+U0375 [dialogue] <shake intensity=1>ARE!!</shake>
+U0376 [dialogue] <shake intensity=2>FINISHED!!!</shake>
+U0377 [dialogue] <shake>Wooooah</shake> there pipsqueak. This is a private shindig, get lost!
+U0378 [dialogue] Bahahaha thought you could get chatterbox to help you out? It's just you and me in here!!
+U0379 [dialogue] Beebzie! Follow my voice!
+U0380 [dialogue] Better safe than sorry, right?
+U0381 [dialogue] C'mon Beebzie, let's go already!
+U0382 [dialogue] Don't worry, I got this!
+U0383 [dialogue] ENOUGH! This is over punk!
+U0384 [dialogue] Gah, not bad princess!
+U0385 [dialogue] Gonna... Get... Crushed...
+U0386 [dialogue] Guess this is going to be interesting after all!
+U0387 [dialogue] Hah! This paintbrush RULES!
+U0388 [dialogue] Hang on, lemme try something.
+U0389 [dialogue] He's going for it again Beebz, get outta there!
+U0390 [dialogue] Hey, Beebz?
+U0391 [dialogue] Huh, a dead end?
+U0392 [dialogue] I ain't seeing any safety goggles Beebz, make him regret it!
+U0393 [dialogue] I don't think your punches are gonna do much against these lunks, maybe their cronies can lend you a hand?
+U0394 [dialogue] I got an idea on how to get you up there...Hah!
+U0395 [dialogue] I have no idea what I'm looking at here.
+U0396 [dialogue] I'm just gonna wait for you over here...
+U0397 [dialogue] I'm trying to help here you ungrateful goblin!
+U0398 [dialogue] I... Hope that washes off.
+U0399 [dialogue] Just don't get crushed, you can do it yo!
+U0400 [dialogue] Let's see here...
+U0401 [dialogue] Looks like he's gonna book it!\nBetter get <color=#FFA200>rolling</color> before you're left behind!
+U0402 [dialogue] LUCE!
+U0403 [dialogue] MAN, I'm good!
+U0404 [dialogue] More spikes? No problem!
+U0405 [dialogue] No way a frontal assault will get through that shell! Maybe you can make an opening?
+U0406 [dialogue] Not a word on what just happened Luce..!
+U0407 [dialogue] Not helping, NOT HELPING AT ALL!
+U0408 [dialogue] Now THAT'S handy!
+U0409 [dialogue] Nu-uh! Nothing a bit of paint can't fix...
+U0410 [dialogue] Oh, whoops. Well I guess paint's better than spikes right?
+U0411 [dialogue] Okay, okay. How about some vents?
+U0412 [dialogue] Quick, <color=#FFA200>pull</color> that big trash heap down!
+U0413 [dialogue] Quick, <color=#FFA200>pull</pull> that big trash heap down!
+U0414 [dialogue] Reflect those back and see how he likes a taste of his own medicine!
+U0415 [dialogue] S-Sorry! This thing's hard to control!
+U0416 [dialogue] Seems like he's trying to keep his back protected, that must be his weakness!
+U0417 [dialogue] She has to slow down to fire that laser, send it right back at her!
+U0418 [dialogue] She's exhausted Beebz, get her off the stage!
+U0419 [dialogue] She's trying to get away, glide after her Beebz!
+U0420 [dialogue] So much for beating you with one hand tied behind my back. Here we go!
+U0421 [dialogue] Spin to shake off the poison he got on you!
+U0422 [dialogue] That doesn't look too stable Beebz! Use Time Out and the bells to keep your footing.
+U0423 [dialogue] That was AMAZING Beebzie!
+U0424 [dialogue] That's it Beebz! Keep giving them a helping hand!
+U0425 [dialogue] That's it beebz! You-
+U0426 [dialogue] That's one fast bird! The glide boost might give you the edge though!
+U0427 [dialogue] These treadmills look rough, lemme see how I can help!
+U0428 [dialogue] They look just like the real thing right?!
+U0429 [dialogue] Time to get a lil' fancy!
+U0430 [dialogue] Uh oh, he's charging up!\nUse the <color=#FFA200>hookshots</color> to get up there before it's too late!
+U0431 [dialogue] Uh-huh...
+U0432 [dialogue] W-Well it's better than nothing right?
+U0433 [dialogue] Wait, are these bouncy? Or sticky now?
+U0434 [dialogue] Watch out Beebz, she's getting angry! Keep your distance!
+U0435 [dialogue] Woah! Slow down, wait for me!
+U0436 [dialogue] Woah, he's summoning his own version of the turf leaders to throw at you!
+U0437 [dialogue] Woah, now that's a beam of death if I've ever seen one! Steer clear of that thing!
+U0438 [dialogue] Yeeeah, good call. Next segment looks rough yo!
+U0439 [dialogue] Yo, wanna move on or..?
+U0440 [dialogue] You ain't taking me down! Not on my turf!
+U0441 [dialogue] You can't go head to head against that dash, steer clear!
+U0442 [dialogue] You can't punch through that bellyfat Beebz!\nMaybe the hookshot can open up some options!
+U0443 [dialogue] You okay there Beebzie?!
+U0444 [dialogue] You should see yourself! Well, IF you could see anything right now.
+U0445 [dialogue] You've already taken them down once, you can do it again!
+U0446 [dialogue] Your paint stuff was pretty rad too yo!
+U0447 [disclaimerActive] #1 spot in leaderboards wins a personalized portrait found in the main game.
+U0448 [disclaimerOver] The Trials have concluded, repeating past challenges.
+U0449 [displayName] Biome 1
+U0450 [displayName] Biome 2
+U0451 [displayName] Biome 3
+U0452 [displayName] Break
+U0453 [displayName] Break 2
+U0454 [displayName] Break End
+U0455 [displayName] Cutscene
+U0456 [displayName] Death
+U0457 [displayName] Drama
+U0458 [displayName] End Stinger
+U0459 [displayName] Fallnale Biome 1
+U0460 [displayName] Fallnale Biome 2
+U0461 [displayName] Fallnale Biome 3
+U0462 [displayName] Flight 1
+U0463 [displayName] Flight 1 Outro
+U0464 [displayName] Flight 2
+U0465 [displayName] Flight 2 Outro
+U0466 [displayName] Forktown: Apocadesert
+U0467 [displayName] Forktown: Armadageddon
+U0468 [displayName] Forktown: Neo City
+U0469 [displayName] Forktown: Peak Plateau
+U0470 [displayName] Intro Vamp
+U0471 [displayName] Loop
+U0472 [displayName] Outro
+U0473 [displayName] Phase 1
+U0474 [displayName] Phase 1 & 2
+U0475 [displayName] Phase 2
+U0476 [displayName] Phase 3
+U0477 [displayName] Phase 3 Intro
+U0478 [displayName] Phase 4
+U0479 [displayName] Phase 4 Intro
+U0480 [displayName] Prompt 1
+U0481 [displayName] Prompt 2
+U0482 [displayName] Prompt 3
+U0483 [displayName] Safe Room 1
+U0484 [displayName] Stage 1
+U0485 [displayName] Stage 2
+U0486 [displayName] Stage 3
+U0487 [displayName] Stage Loop
+U0488 [displayName] Start
+U0489 [displayName] Vamp
+U0490 [dyeShopHint] I saw Frankie the other day, he was hyping up his new catalogue. \n\nYou could stop by his place in the town center if you're craving a new look!
+U0491 [hint]  "There's this super cool looking clock tower at the Sewage Factory and the janitor forgets to close up shop sometimes. Apparently during stormy weather?! I'd love to see the gears inside of that thing!"
+U0492 [hint] "Ah, to fly like a New Neo citizen… Or any bird, really. Could you imagine looking down through the clouds at Forktown? Whuzzat? You can do that from the Demon Soccer Golf courses?! Yeah but then I’d have to play and I am HORRIBLE at it. D’you mind doing that for me pleaaaaase?!"
+U0493 [hint] "Apparently Demon Soccer's enjoyed amongst New Neo Citizens too, floating amongst their skyscrapers! I even heard there's an exclusive, super-duper VIP golden membership version that comes with a course LITERALLY coated in gold during blue nights?! I gotta see that!"
+U0494 [hint] "Apparently New Neo City has seen better days. There’s talk of subway carts that are literally rotting away! Heck, I even heard the government is bombing them to bits AS WE SPEAK. That sounds pretty nuts, give me a snappy snappy!"
+U0495 [hint] "Apparently the Apocadesertian’s build a pretty impressive crane in some giant ravine? I mean, I don’t care much about construction equipment but if it’s large it must be cool, right?! Show me!"
+U0496 [hint] "Apparently there's ANOTHER pop-up artist that randomly leaves behind beauuutiful ice sculptures in the middle of snow storms! I heard one popped up at the very beginning of Peak Plateau!"
+U0497 [hint] "Apparently there's this cave near an abandoned shed in the canyons that, when entered by night, features a gigantic gem?! I wanna see that so bad!"
+U0498 [hint] "Apparently there's this really bougie restaurant in a tall radio tower that opens during blue nights near the beginning of New Neo City?! I wonder how the food tastes like... And how it looks like?!"
+U0499 [hint] "Apparently there’s this artist with an art piece that actually FLOATS on water! She only displays it during rough seas too, as if to make a statement that art is temporary! Absolutely wicked! I heard she’s been sighted at the very beginning of Armadageddon!"
+U0500 [hint] "Apparently there’s this solitary castle tower near a bunch of houses on stilts. Sounds straight out of a children’s storybook doesn’t it?! I gotta see that! Be close to it too, yeah?"
+U0501 [hint] "As you know, I’m cool as a cucumber. Any cooler than that and I’d be ice cold, y’know what I’m saying? But even I need to relax sometimes and the nearby purple woods are perfect for that! A bit small though… Can you snap me a pic of the petting zoo in it? I bet even the sight will relax me."
+U0502 [hint] "Can’t have an exhibit about Forktown without including the big cheese right?! Take the best picture you can possibly take of the Demon King’s castle!"
+U0503 [hint] "Did you know that there's this sick graffiti artist out there tagging the walls? I heard his most recent master piece was spotted inside a thin brick tower!"
+U0504 [hint] "Forktown’s famous for its nearby arena! I’ve been to it, actually! It’s pretty cool but also totally gruesome, y’know? But I bet it looks to-ta-lly different from the inside. But that would put me at risk! Can you take a pic of the crowds from the inside?!
+U0505 [hint] "Gosh, can you imagine standing INSIDE a volcano looking out at the STORMY sky?! It must be grueling, hot and dangerous… I need you to take a pic of that for me!"
+U0506 [hint] "I heard that there's this beautiful oasis out there that only appears at night near the beginning of the Apocadesert! And that an elusive fish lives in that oasis, I'd loooove to see that!"
+U0507 [hint] "I've been told that there's this fairy fountain on top of a giant flower that glows in the middle of the night. Sounds gorgeous, doesn't it? Show it to meee!"
+U0508 [hint] "I've heard about this diplomatic train where citizens from New Neo City and Peak Plateau try to negotiate peace between their warring turfs. Pretty noble, huh? I'm sure they'd be happy to pose for some pix during a blue night!"
+U0509 [hint] "Is sentient candy a type of demon? Or is it something else?! Either way, apparently there’s such a thing around here and honestly I have to see that. It sounds… SO weird!!"
+U0510 [hint] "It’s the center of attention, the center of all centers, it’s the town center! I’m still working on the slogan, okay?! But no collection would be complete without a nice, wide shot for Forktown’s center! Get the fork in view too, okay-dokay?"
+U0511 [hint] "Legends has it, a girl entered a construction site in the city and... Was never found again. Last time they spotted her, she entered a large pipe during a blue night. Sounds mysterious, find me some proof!"
+U0512 [hint] "Look, don’t judge me, okay, but I kind of have a thing for sweaty construction workers. Yes, yes, I know it’s a cliche but I just need a picture of a New Neo construction worker. It’s for the gallery okay?!"
+U0513 [hint] "Look, Forktowners tend to look a bit similar… Erm, myself included obviously! Long time resident Forktowner, yup yup! But apparently someone out there is a beauuutiful poet but I can’t figure out who. Can you talk to them and snap a piccy, pretty please?!"
+U0514 [hint] "Man, can you imagine what riches lie behind that giant vault the Apocadesertians protect? I'd kill to see what's inside! Take a pic of the vault door... From the INSIDE yo!"
+U0515 [hint] "People say that there's a genius scientist on the top of some ravine that is creating marvelous new technology like mini-submarines! Rumor has it he leaves his door open at night too, I wanna seeeee!"
+U0516 [hint] "Rumor has it that a house with chicken legs roam the night near a giant burg of some kind. How crazy is that?!"
+U0517 [hint] "So, so, so there's like a bridge inside a dome above lava where a legendary hero clad in red fought a giant lizard and used an axe to defeat him and honestly that sounds so amazing that I... HUAAAAGH... Had to catch my breath there for a minute... Ha... Ha... I-I just need to see that so badly okay?!"
+U0518 [hint] "Some kids were screaming about a secret arcade parlor below Forktown? And the building’s shaped like a… Can? Like, what? Time to see if those rumors are true yo!"
+U0519 [hint] "Soooo, apparently Frankie's from Armadageddon and has a place famous for its dramatic rising tides?! I've also heard he has a cousin that looks JUST like him, how funny's that?! Let's see if it's true! Heard he's shy and only has his door open during stormy days."
+U0520 [hint] "Tales have it that there’s this… Let’s call him an adventure, who found a lil’ nook for himself in a Sewage factory and camped out in there for YEARS. Odd, crazy and a bit spooky… Perfect for a photo hunt wouldn’t you say?!"
+U0521 [hint] "The ancient civilization of Armadageddonites apparently built nasty traps in their temples. We’re talking, like, red spiky traps y’know? The really dangerous ones. Show. Them. To. Me."
+U0522 [hint] "The Armadageddonites are very proud of their history, apparently their ancestors drew huuuuge murals on volcanic rock. I gotta see that, kapische?!”
+U0523 [hint] "The prison ward occasionally has open visitations, you can find it in the the shopping district. I bet you could get some pretty gnarly pics of the inmates! Frame it just right, you hear? This could go into the National Demongraphic!"
+U0524 [hint] "There are legends of a spooooky mansion that appears out of NOWHERE in the middle of New Neo City amongst other skyscrapers. That screams for some photographic evidence! Just watch out for vampires, they don’t like hu-... I mean other demons very much."
+U0525 [hint] "There's something afoot! A foul murder at play! It happened at the base of a skyscraper around a highway during a blue night and albeit morbid, I toooootally wanna see the crime scene!!"
+U0526 [hint] "There’s this place full of waterfalls and we all know behind them’s gotta be some secret caves full of treasures! We just HAVE to take a peek at that okay?!"
+U0527 [hint] "They say that near an Apocadesertian city, an anarchist group of Armadageddonites roams the city of spires and burns Apocadesertians furniture. Isn't that wicked?! I gotta see that!"
+U0528 [hint] "Up, up on top of the roof tops of New Neo City there's a cinema that only opens sometimes and plays really special indie titles! It's technically not quuuuuite legal but could you snap a picture of the flick for me? Pretty pleaaaase?"
+U0529 [hint] "Yeah, yeah, your goal is insane. You wanna become the new Demon Queen! Madness! But. BUT. If you do manage, pleaaaase snap a pic of Gol and Lem in Forktown! I mean, that would be INSANE!"
+U0530 [hint] "Your goal is to become the new head honcho, right?! Does that mean that once you beat Fredo he'll stop by here in Forktown?! Will he? WILL HE?! Please take a pic of that if it comes true, yeah?"
+U0531 [hint] “Big foot! The Yeti! The Abominable Snowman! It’s been sighted, ahhhhhhh! I need to see a pic p-r-o-n-t-o! Apparently it likes hiding in the tree tops, so find a snowy forest during the day time! I think I saw one with rolling spikeballs nearby... But don't get too close or you might spook it!”
+U0532 [hint] “Did you know that based on the season the ice caves of Peak Plateau can suddenly melt and submerge a whole area? And that this is when GIANT EELS suddenly emerge out of their holes? Like, what?! But apparently you need to camp out RIGHT infront of those caves for a while to spot one…”
+U0533 [hint] “I kid you not, apparently there’s a Peak Plateau Golem who reached ENLIGHTENMENT! Like, whaaaaat?! He hasn’t moved in a thousand years either, floating on top of a tower among ancient ruins when the day is nice.”
+U0534 [hint] “I mentioned before that Peak Plateau Golems are pretty insane architects right? Like… They have a set of temples that just… Hang from the ceiling of a cave?! Thatisjustotallyinsanelikewhat!!! I HAVE to see how their towers look like upside down!"
+U0535 [hint] “I’ve been told, by reliable sources, that some of your Apocadesertian gang are in Peak Plateau secretly stealing gems! Pretty impressive, let’s check it out ye? I think their hide out is in one of those temples among the cliffs, but they only leave the door open during nice weather!”
+U0536 [hint] “Look. Sometimes I can get geeky about machinery too and snowcats are just too darn cool right?! Like, they can climb INSANE slopes of snow as if it’s nuthin’?! So gimme a shiny pic of those bad boys pleaaaaase!"
+U0537 [hint] “No one can explain how lava just… Like… Shows up?! But apparently that’s happening near the gigantic mountain and some Armadagedonites are throwing a party on a modified ship of theirs. That sounds doooope!”
+U0538 [hint] “Now hear me out, I know you only care about candy and all, but apparently there's this secret pirate treasure in a sunken ship near a port town that crashed during a storm and... Gee, I've always wanted to see pirate gold for myself, pretty please?!"
+U0539 [hint] “Oh, oh, oh!! There’s this super fragile, delicate flower made out of ICE. Yeah, ICE! Apparently it only blooms in the right conditions too. It has to be a snowstorm while being near a light source… One fellow demon told me she saw one inside an abandoned shack near some ski pistes?”
+U0540 [hint] “Peak Plateau Golems are EXPERTS at building lofty buildings lemme tell ya. And nothing proves that more than the majestic sky bridge they built near their temples up on the cliffs! We just HAVE to have a piccie of that!”
+U0541 [label] ANGRY
+U0542 [label] GROUPIE
+U0543 [label] NORMAL
+U0544 [label] SHOCK
+U0545 [label] SMILE!
+U0546 [labelName] Apocadesert
+U0547 [labelName] Armadageddon
+U0548 [labelName] Demon King's Lair
+U0549 [labelName] New Neo City
+U0550 [labelName] Peak Plateau
+U0551 [labelName] Vlad's Arcade
+U0552 [levelName] Ancient Ruins
+U0553 [levelName] Apres Ski
+U0554 [levelName] Arena City
+U0555 [levelName] Baby Canyon
+U0556 [levelName] Baby City
+U0557 [levelName] Baby Cliffs
+U0558 [levelName] Baby Ocean
+U0559 [levelName] Beebz's Room
+U0560 [levelName] Boss: Capn Damp
+U0561 [levelName] Boss: Demon King
+U0562 [levelName] Boss: Fredo
+U0563 [levelName] Boss: Gol & Lem
+U0564 [levelName] Boss: Tomoe & Gozen
+U0565 [levelName] Burg Vault
+U0566 [levelName] Calm Bay
+U0567 [levelName] Castle Gate
+U0568 [levelName] Cave Huts
+U0569 [levelName] Chilly Slider
+U0570 [levelName] Crane Tracks
+U0571 [levelName] Dark Climb
+U0572 [levelName] Demon King Hub
+U0573 [levelName] Demon's Demise
+U0574 [levelName] Demon's Vault
+U0575 [levelName] Ding Dong
+U0576 [levelName] Falling Kingdom
+U0577 [levelName] Flip Flop
+U0578 [levelName] Flower Field
+U0579 [levelName] Forktown
+U0580 [levelName] Grander Canyon
+U0581 [levelName] Highest Way
+U0582 [levelName] Highway Robbery
+U0583 [levelName] Ice Ice Cavey
+U0584 [levelName] Leaping Falls
+U0585 [levelName] Lizard King
+U0586 [levelName] Misty Towers
+U0587 [levelName] Neon Splash
+U0588 [levelName] Outskirts
+U0589 [levelName] Peaking Temples
+U0590 [levelName] Playground
+U0591 [levelName] Pool Party
+U0592 [levelName] Port Manteau
+U0593 [levelName] Queen's Rule
+U0594 [levelName] Rickety Race
+U0595 [levelName] Scare Tower
+U0596 [levelName] Sewer Factory
+U0597 [levelName] Snowy Styles
+U0598 [levelName] Splash City
+U0599 [levelName] Subway Dreams
+U0600 [levelName] Subway Surfing
+U0601 [levelName] Tidal Climb
+U0602 [levelName] Tight Ravine
+U0603 [levelName] Top Roofs
+U0604 [levelName] Topsy Turvy
+U0605 [levelName] Tower
+U0606 [levelName] Tower Outskirts
+U0607 [levelName] Tower Peak
+U0608 [levelName] Town Square
+U0609 [levelName] Turf 1 Hub
+U0610 [levelName] Turf 2 Hub
+U0611 [levelName] Turf 3 Hub
+U0612 [levelName] Turf 4 Hub
+U0613 [levelName] Tutorial Dream
+U0614 [levelName] Underbelly
+U0615 [levelName] Union Builds
+U0616 [levelName] Urbtops
+U0617 [levelName] Vine Yard
+U0618 [levelName] Volcanic Trio
+U0619 [levelName] Water Basin
+U0620 [levelName] Water Hills
+U0621 [levelName] Woodlands
+U0622 [m_Text] !!! WARNING !!!
+U0623 [m_Text] "Adjust Beebz quips."
+U0624 [m_Text] "Allows you to adjust the volume for every sound in the game all at once!"
+U0625 [m_Text] "Automatically skip cutscenes."
+U0626 [m_Text] "Change how it triggers!"
+U0627 [m_Text] "Close menu on selection."
+U0628 [m_Text] "Didn't even break a sweat, ya' weaklings!
+U0629 [m_Text] "Disable to save storage space."
+U0630 [m_Text] "Hard mode's hard mode."
+U0631 [m_Text] "Hide some hookshot UI."
+U0632 [m_Text] "If ye wanna buy a pet, leave the money at the terminal aight?"
+U0633 [m_Text] "Left is Right!"
+U0634 [m_Text] "Make sure to costumize your loadout Beebz!"
+U0635 [m_Text] "Manually trigger cutaway camera."
+U0636 [m_Text] "Manually trigger focus camera."
+U0637 [m_Text] "Reset facing during transition"
+U0638 [m_Text] "Restart level on death."
+U0639 [m_Text] "Sync frames with screen type."
+U0640 [m_Text] "TAP THE BUTTON DO A SMALL JUMP WITHOUT REACHING MUCH HEIGHT."
+U0641 [m_Text] "Toggle controller rumble."
+U0642 [m_Text] "Toggle controller vibration."
+U0643 [m_Text] "Toggle game timer in GUI."
+U0644 [m_Text] "Toggle input for turf wheel."
+U0645 [m_Text] "Toggle input for walking."
+U0646 [m_Text] "Toggle level timer in GUI."
+U0647 [m_Text] "Toggle off for confidence boost."
+U0648 [m_Text] "Toggle off to remove slow mo."
+U0649 [m_Text] "Toggle on to show your name."
+U0650 [m_Text] "Toggle screenshake."
+U0651 [m_Text] "Toggle tutorial prompts."
+U0652 [m_Text] "Toggle UI prompts."
+U0653 [m_Text] "Turn off for performance gain."
+U0654 [m_Text] "Turn off for windowed mode."
+U0655 [m_Text] "Turn off if you prefer the OG look."
+U0656 [m_Text] "Turn off in case of eyestrain."
+U0657 [m_Text] "Turn on for performance gain."
+U0658 [m_Text] "Up is down!"
+U0659 [m_Text] "We haven't even met and ye bought everythin' already."
+U0660 [m_Text] (Hubs only.)
+U0661 [m_Text] 2x DOUBLE JUMP (AIR):
+U0662 [m_Text] <b>[ENTERING STANDBY]</b>\n\nRESUME ACTIVITIES IF ALL BATTERIES HAVE BEEN COLLECTED.
+U0663 [m_Text] <b>A duel wit' me?</b>\n\nYa'r got to steal de' batteries first, liddle shreemp!
+U0664 [m_Text] <b>Challenge ME?! To a duel?</b>\n\nDon't be absurd. Unless you collect all my batteries.
+U0665 [m_Text] <b>CHECK ON PHOTO HUNT</b>
+U0666 [m_Text] <b>COLLECTED:</b>
+U0667 [m_Text] <b>FROM THIS TURF ONLY.</b>
+U0668 [m_Text] <b>PHOTO BOOK</b>
+U0669 [m_Text] <b>REQUIRED:</b>
+U0670 [m_Text] <b>Wanna fight me, ey?</b>\n\nNab my batteries in each area or go home, shrimp!
+U0671 [m_Text] <b>YOUR PICTURE:</b>
+U0672 [m_Text] <color=#FFC200>Usually this leads to more story, the hub & all turf levels.</color>\nIn <color=#E30068>Trials</color> this leads back to the menu. Compete in the weekly trials & good luck, they're tough!
+U0673 [m_Text] Access all gameplay levels.
+U0674 [m_Text] Access all return trip level states.
+U0675 [m_Text] Access all turf special abilities.
+U0676 [m_Text] ACTIVE:\nFIRST TRIP
+U0677 [m_Text] AIR PUNCH
+U0678 [m_Text] AIR SPIN
+U0679 [m_Text] AMBIENT OCCLUSION\n
+U0680 [m_Text] ANTI-ALIASING
+U0681 [m_Text] Apocadesert 1 (Introduction)
+U0682 [m_Text] Apocadesert 2 (Canyons)
+U0683 [m_Text] Apocadesert 3 (Arena City)
+U0684 [m_Text] Apocadesert 4 (Burg)
+U0685 [m_Text] Apocadesert 5 (Spires)
+U0686 [m_Text] Apocadesert 6 (Flowers)
+U0687 [m_Text] Apocadesert 7 (Ravine)
+U0688 [m_Text] Apocadesert 8 (Boss) (Unavailable)
+U0689 [m_Text] Apocadesert Levels
+U0690 [m_Text] ARCADE CHALLENGES:
+U0691 [m_Text] Arcade Levels
+U0692 [m_Text] Arcade: ??? (Unavailable)
+U0693 [m_Text] Arcade: Mario 64 Bowser
+U0694 [m_Text] Arcade: Mario 64 Penguin
+U0695 [m_Text] Arcade: Mario 64 Tick Tock
+U0696 [m_Text] Arcade: Mario Sunshine 1
+U0697 [m_Text] Arcade: Mario Sunshine 2
+U0698 [m_Text] Are you sure you want to exit the level? Doing so forfeits any candy you've collected in this run.
+U0699 [m_Text] Are you sure you want to exit the level?\n\n\nThis level's progress won't be saved but you keep any sweets you've collected here.\n
+U0700 [m_Text] ARENA CHALLENGES:
+U0701 [m_Text] Armadageddon 1 (Introduction)
+U0702 [m_Text] Armadageddon 2 (Bay)
+U0703 [m_Text] Armadageddon 3 (Port Town)
+U0704 [m_Text] Armadageddon 4 (Volcano)
+U0705 [m_Text] Armadageddon 5 (Sewer)
+U0706 [m_Text] Armadageddon 6 (Waterfall)
+U0707 [m_Text] Armadageddon 7 (Tides)
+U0708 [m_Text] Armadageddon 8 (Boss) (Unavailable)
+U0709 [m_Text] Armadageddon Levels
+U0710 [m_Text] ASK FOR HELP!
+U0711 [m_Text] ATTACK SPIN
+U0712 [m_Text] AUDIO
+U0713 [m_Text] BACK
+U0714 [m_Text] Back
+U0715 [m_Text] BACK TO TITLE
+U0716 [m_Text] BACK TO TITLE SCREEN
+U0717 [m_Text] BEEBZ CHATTER
+U0718 [m_Text] BETA 1.0
+U0719 [m_Text] BLOOM
+U0720 [m_Text] BOSS DESIGN
+U0721 [m_Text] BUG REPORT
+U0722 [m_Text] BUTTON MAPPING
+U0723 [m_Text] CAMERA REORIENT
+U0724 [m_Text] CAMERA SENSITIVITY X
+U0725 [m_Text] CAMERA SENSITIVITY Y
+U0726 [m_Text] CAMERA TYPE
+U0727 [m_Text] CAMERA TYPE:
+U0728 [m_Text] CAMERA ZOOM
+U0729 [m_Text] CANCEL
+U0730 [m_Text] CHANGE ACCOUNT
+U0731 [m_Text] CHANGE DYES
+U0732 [m_Text] CHANGE MODS
+U0733 [m_Text] CHANGE PETS
+U0734 [m_Text] Cheat Menu
+U0735 [m_Text] Cheats
+U0736 [m_Text] CHECK IT OUT!
+U0737 [m_Text] CHECK OUT MOVESET LIST!
+U0738 [m_Text] COLLECTABLE HINT
+U0739 [m_Text] COLOR BLIND MODES
+U0740 [m_Text] Congratulations on beating the game! Interested in Game Development? Here we'll showcase some "Behind the Scenes" images & videos and talk about some aspects of how Demon Turf was made! This was an immense project for us to tackle and this bit of documentation is only a part of our two year journey to bring it to life.\n<color=#FFAA00>(Note: This is but a brief highlight of all the work involved and is skipping the last 6 months of polish.)</color>
+U0741 [m_Text] Connecting...
+U0742 [m_Text] CONNECTING...
+U0743 [m_Text] CONTINUE
+U0744 [m_Text] CONTROLS
+U0745 [m_Text] CREDITS
+U0746 [m_Text] CUTSCENES
+U0747 [m_Text] DASH
+U0748 [m_Text] DEATH RESTART
+U0749 [m_Text] DECREASE ZOOM
+U0750 [m_Text] DELETE\nSAVE
+U0751 [m_Text] DEMO:\nSELECT LVL
+U0752 [m_Text] Demon King  (Unavilable)
+U0753 [m_Text] Demon King Boss
+U0754 [m_Text] Demon King Level
+U0755 [m_Text] Demon Soccer 1
+U0756 [m_Text] Demon Soccer 2
+U0757 [m_Text] Demon Soccer 3
+U0758 [m_Text] Demon Soccer 4
+U0759 [m_Text] Demon Soccer 5
+U0760 [m_Text] Demon Soccer 6
+U0761 [m_Text] Demon Soccer 7
+U0762 [m_Text] Demon Soccer 8
+U0763 [m_Text] Demon Soccer Courses
+U0764 [m_Text] DEMON SOCCER GOLF:
+U0765 [m_Text] Destroy all photos?
+U0766 [m_Text] Destroy the photo?
+U0767 [m_Text] Deuteranopia
+U0768 [m_Text] DIALOGUE UI
+U0769 [m_Text] DISABLE DYES
+U0770 [m_Text] Disabled
+U0771 [m_Text] DISPLAY DEATH POINTS
+U0772 [m_Text] DIVE BOOST
+U0773 [m_Text] DIVING UP/DOWN
+U0774 [m_Text] DoF BLUR
+U0775 [m_Text] DOORS REORIENT CAMERA
+U0776 [m_Text] DOUBLE JUMP
+U0777 [m_Text] DOUBLE JUMP (AIR):
+U0778 [m_Text] DYE DESIGN
+U0779 [m_Text] EFFECT TEST
+U0780 [m_Text] ENEMY BOUNCE
+U0781 [m_Text] Enemy Spawner
+U0782 [m_Text] ENTER DESCRIPTION HERE!
+U0783 [m_Text] ENTER METHOD TO REPRODUCE HERE!
+U0784 [m_Text] ENTER TICKET NAME HERE!
+U0785 [m_Text] ENTER YOUR NAME HERE!
+U0786 [m_Text] EQUIP GLIDE
+U0787 [m_Text] EQUIP HOOKSHOT
+U0788 [m_Text] EQUIP ROLLOUT
+U0789 [m_Text] EQUIP TIMEOUT
+U0790 [m_Text] EQUIP/DEQUIP COSMETIC
+U0791 [m_Text] EQUIP/DEQUIP MOD SLAB
+U0792 [m_Text] EXIT!
+U0793 [m_Text] FAILS:
+U0794 [m_Text] FAKE DEPTH
+U0795 [m_Text] FAKE WINDOWS
+U0796 [m_Text] Favor Framerate
+U0797 [m_Text] Favor Resolution
+U0798 [m_Text] FILTERS
+U0799 [m_Text] FIND CANDY:
+U0800 [m_Text] FIND ITEMS
+U0801 [m_Text] FIRST FORKTOWN
+U0802 [m_Text] FIRST TURF 1
+U0803 [m_Text] FOLLOW
+U0804 [m_Text] For regular levels please use the collectables menu.
+U0805 [m_Text] Forktown Hubs
+U0806 [m_Text] Forktown: Main Hub Town
+U0807 [m_Text] Forktown: Turf 1
+U0808 [m_Text] Forktown: Turf 2
+U0809 [m_Text] Forktown: Turf 3
+U0810 [m_Text] Forktown: Turf 4 (Unavailable)
+U0811 [m_Text] FRAME CAP
+U0812 [m_Text] FREEZE FRAME
+U0813 [m_Text] FRIEND LIST
+U0814 [m_Text] Full
+U0815 [m_Text] FULLSCREEN
+U0816 [m_Text] GAME DEV DOCUMENTATION!
+U0817 [m_Text] GAMEPLAY
+U0818 [m_Text] GAMEPLAY BUG
+U0819 [m_Text] GAMEPLAY SETTINGS
+U0820 [m_Text] GAMMA BRIGHTNESS
+U0821 [m_Text] GENERAL BUG
+U0822 [m_Text] GENERAL MOVES
+U0823 [m_Text] GENERAL SUGGESTION
+U0824 [m_Text] GIZMOS
+U0825 [m_Text] GLIDE
+U0826 [m_Text] GLIDE CYCLONE (GROUND):
+U0827 [m_Text] GLIDE DASH
+U0828 [m_Text] GLIDE DASH:
+U0829 [m_Text] GLIDE HOP (GROUND):
+U0830 [m_Text] GLIDE SENSITIVITY X
+U0831 [m_Text] GLIDE SENSITIVITY Y
+U0832 [m_Text] GLIDE SWOOP
+U0833 [m_Text] Glide: Unlock
+U0834 [m_Text] GLOBAL LIST
+U0835 [m_Text] GO TO CHECKPOINT (HOLD):
+U0836 [m_Text] Ground Pig
+U0837 [m_Text] Have you checked out the new gallery in the town square? - Midgi
+U0838 [m_Text] HAZARD TEST
+U0839 [m_Text] HEADER TEXT HERE
+U0840 [m_Text] HEX MODE
+U0841 [m_Text] HIDDEN LEVEL SELECT
+U0842 [m_Text] HIDE HOOKSHOT UNEQUIPED
+U0843 [m_Text] High
+U0844 [m_Text] HIGH JUMP
+U0845 [m_Text] HIGH JUMP (HOLD):
+U0846 [m_Text] Hit enter to input text, you can use it to quickly cycle through options too.
+U0847 [m_Text] HOLD
+U0848 [m_Text] HOOKSHOT
+U0849 [m_Text] HOOKSHOT HOLD
+U0850 [m_Text] HOOKSHOT PULL
+U0851 [m_Text] Hookshot: Unlock
+U0852 [m_Text] HUB
+U0853 [m_Text] HUB?
+U0854 [m_Text] Hype up your photo!
+U0855 [m_Text] I'm out huntin'
+U0856 [m_Text] IMPOSTORS
+U0857 [m_Text] INCREASE ZOOM
+U0858 [m_Text] INSIDES
+U0859 [m_Text] INTERACT:
+U0860 [m_Text] INVERT CAMERA X
+U0861 [m_Text] INVERT CAMERA Y
+U0862 [m_Text] INVERT GLIDE Y
+U0863 [m_Text] JUMP
+U0864 [m_Text] JUMPS
+U0865 [m_Text] JUMPS:
+U0866 [m_Text] KO'S:
+U0867 [m_Text] LEADERBOARD
+U0868 [m_Text] LEADERBOARDS
+U0869 [m_Text] LEADERBOARDS MIGHT NOT UPDATE IMMEDIATELY!
+U0870 [m_Text] LEVEL CREATION
+U0871 [m_Text] LEVEL DESIGN
+U0872 [m_Text] LEVEL DESIGN ISSUE
+U0873 [m_Text] Level Selection
+U0874 [m_Text] LEVEL TIMER
+U0875 [m_Text] LEVEL TOOLS
+U0876 [m_Text] LIGHT FX
+U0877 [m_Text] LIGHT OPTIMIZER
+U0878 [m_Text] Locked while airborne
+U0879 [m_Text] LoD BIAS
+U0880 [m_Text] LONG SPIN (SPAMMING):
+U0881 [m_Text] LOOK DOWN
+U0882 [m_Text] LOOK LEFT
+U0883 [m_Text] LOOK RIGHT
+U0884 [m_Text] LOOK UP
+U0885 [m_Text] LOOKING AROUND
+U0886 [m_Text] LOOKING:
+U0887 [m_Text] Low
+U0888 [m_Text] MANUAL CUTAWAY CAM
+U0889 [m_Text] MANUAL FOCUS CAM
+U0890 [m_Text] MASTER VOLUME
+U0891 [m_Text] Medium
+U0892 [m_Text] MENU BUG
+U0893 [m_Text] MENU VOLUME
+U0894 [m_Text] Mini-Challenge 1
+U0895 [m_Text] Mini-Challenge 10
+U0896 [m_Text] Mini-Challenge 11
+U0897 [m_Text] Mini-Challenge 12
+U0898 [m_Text] Mini-Challenge 13
+U0899 [m_Text] Mini-Challenge 14
+U0900 [m_Text] Mini-Challenge 15
+U0901 [m_Text] Mini-Challenge 2
+U0902 [m_Text] Mini-Challenge 3
+U0903 [m_Text] Mini-Challenge 4
+U0904 [m_Text] Mini-Challenge 5
+U0905 [m_Text] Mini-Challenge 6
+U0906 [m_Text] Mini-Challenge 7
+U0907 [m_Text] Mini-Challenge 8
+U0908 [m_Text] Mini-Challenge 9
+U0909 [m_Text] Mini-Challenges
+U0910 [m_Text] MISSING MANDATORY INPUTS.
+U0911 [m_Text] MOD DESIGN
+U0912 [m_Text] MONTH 1-3
+U0913 [m_Text] MONTH 10-12
+U0914 [m_Text] MONTH 13-15
+U0915 [m_Text] MONTH 16-18
+U0916 [m_Text] MONTH 19-21
+U0917 [m_Text] MONTH 22-24
+U0918 [m_Text] MONTH 4-6
+U0919 [m_Text] MONTH 7-9
+U0920 [m_Text] MOUSE SENSITIVITY
+U0921 [m_Text] MOVE BACK
+U0922 [m_Text] MOVE DEADZONE
+U0923 [m_Text] MOVE FORWARD
+U0924 [m_Text] MOVE LEFT
+U0925 [m_Text] MOVE RIGHT
+U0926 [m_Text] MOVEMENT TEST
+U0927 [m_Text] MOVESET TUTORIAL
+U0928 [m_Text] MOVESET TUTORIALS
+U0929 [m_Text] MOVESET\nGUIDE
+U0930 [m_Text] MUSIC VOLUME
+U0931 [m_Text] Nah, I'm good
+U0932 [m_Text] Need help? Ask the revolutionaries under the town square. - Midgi
+U0933 [m_Text] NEW LIGHT
+U0934 [m_Text] NEW LUCI
+U0935 [m_Text] NEW MENUS
+U0936 [m_Text] NEW MIDGI
+U0937 [m_Text] New Neo City (Boss)
+U0938 [m_Text] New Neo City 1 (Introduction)
+U0939 [m_Text] New Neo City 2 (Subway)
+U0940 [m_Text] New Neo City 3
+U0941 [m_Text] New Neo City 4
+U0942 [m_Text] New Neo City 5
+U0943 [m_Text] New Neo City 6
+U0944 [m_Text] New Neo City 7
+U0945 [m_Text] New Neo-City Levels
+U0946 [m_Text] NEW SPRITES
+U0947 [m_Text] NewGame+
+U0948 [m_Text] NEXT!
+U0949 [m_Text] NO CONNECTION\n:(
+U0950 [m_Text] None Ranking Result
+U0951 [m_Text] NPC HERDING
+U0952 [m_Text] Oh, no! \nNevermind.
+U0953 [m_Text] Oh, no! Nevermind.
+U0954 [m_Text] Open ALBUM
+U0955 [m_Text] OPTION A
+U0956 [m_Text] OTHER
+U0957 [m_Text] Other Quests (Arena etc.)
+U0958 [m_Text] OTHER\nMOVES
+U0959 [m_Text] Our first test of basic platforming in a somewhat "official" looking level. Can you recognize it? This eventually became "Grander Canyon"! The gameplay is still quite rough here but it gave us a good sense of how much sprite work will be involved for Beebz's final animations. This is also the time where we realized hazards need to pop out of the environments more.
+U0960 [m_Text] Partial
+U0961 [m_Text] PARTICLE FX
+U0962 [m_Text] PAUSE MENU
+U0963 [m_Text] PAUSE\nRUN
+U0964 [m_Text] PERFORMANCE MODE
+U0965 [m_Text] PHOTO HUNTS:
+U0966 [m_Text] PHOTO MODE
+U0967 [m_Text] PHOTO MODE:
+U0968 [m_Text] PHOTO\nHUNT
+U0969 [m_Text] PHOTO\nMODE
+U0970 [m_Text] PHOTOGRAPHY MODE
+U0971 [m_Text] PICS TO TURN IN:
+U0972 [m_Text] PLAY LEVEL
+U0973 [m_Text] PLAYTIME:
+U0974 [m_Text] POST
+U0975 [m_Text] Press any input to rebind to:
+U0976 [m_Text] PREVIEW PET
+U0977 [m_Text] PREVIOUS BEST:
+U0978 [m_Text] Protanopia
+U0979 [m_Text] PUNCH
+U0980 [m_Text] PUNCHES
+U0981 [m_Text] Quest: Arena Challenges
+U0982 [m_Text] REACTIONS
+U0983 [m_Text] RECLAIMED:
+U0984 [m_Text] REDESIGN SKETCH
+U0985 [m_Text] REFLECT PUNCH
+U0986 [m_Text] REFLECT SPIN
+U0987 [m_Text] REGULAR PUNCH
+U0988 [m_Text] REORIENT CAMERA
+U0989 [m_Text] REORIENT:
+U0990 [m_Text] RESET LEVEL
+U0991 [m_Text] RESET SETTINGS
+U0992 [m_Text] Reset to Default
+U0993 [m_Text] RESOLUTION
+U0994 [m_Text] RESPAWN
+U0995 [m_Text] RETRY
+U0996 [m_Text] RETRY!
+U0997 [m_Text] RETRY?
+U0998 [m_Text] RETURN
+U0999 [m_Text] RETURN \nTO HUB
+U1000 [m_Text] Return State
+U1001 [m_Text] REVOLUTIONIST ARMY:
+U1002 [m_Text] RGB SPLIT
+U1003 [m_Text] RIGHT STICK LOOK X
+U1004 [m_Text] RIGHT STICK LOOK Y\t
+U1005 [m_Text] ROLLOUT
+U1006 [m_Text] ROLLOUT B-BALL
+U1007 [m_Text] ROLLOUT DRIFT
+U1008 [m_Text] ROLLOUT HOP:
+U1009 [m_Text] ROLLOUT JUMP:
+U1010 [m_Text] ROLLOUT SENSITIVITY X
+U1011 [m_Text] ROLLOUT SENSITIVITY Y
+U1012 [m_Text] ROLLOUT TACKLE
+U1013 [m_Text] ROLLOUT:
+U1014 [m_Text] Rollout: Unlock
+U1015 [m_Text] RUMBLE
+U1016 [m_Text] RUNNING
+U1017 [m_Text] RUNNING:
+U1018 [m_Text] SAVE PHOTOS TO ALBUM
+U1019 [m_Text] SCREENSHAKE
+U1020 [m_Text] SELFIE MODE
+U1021 [m_Text] SET CHECKPOINT
+U1022 [m_Text] SET CHECKPOINT (HOLD):
+U1023 [m_Text] SFX VOLUME
+U1024 [m_Text] SHADOW QUALITY
+U1025 [m_Text] Share it on
+U1026 [m_Text] SHARE IT ON FACEBOOK:
+U1027 [m_Text] SHARE IT ON IMGUR:
+U1028 [m_Text] SHORT JUMP
+U1029 [m_Text] SHORT JUMP (TAP):
+U1030 [m_Text] SHOTS:
+U1031 [m_Text] SIDE JUMP
+U1032 [m_Text] SIDE JUMP:
+U1033 [m_Text] SKIP CUTSCENES
+U1034 [m_Text] SLAUGHTERED IT, BEEBZ!
+U1035 [m_Text] SLIDING
+U1036 [m_Text] SLOW WALK TOGGLE
+U1037 [m_Text] SMALL PUNCHES
+U1038 [m_Text] SPIN
+U1039 [m_Text] SPIN (HOLD):
+U1040 [m_Text] SPINS
+U1041 [m_Text] Standard
+U1042 [m_Text] STANDARD
+U1043 [m_Text] Start remapping controls.
+U1044 [m_Text] STEPS:
+U1045 [m_Text] STREAMER NAME
+U1046 [m_Text] STYLE TEST
+U1047 [m_Text] SUBMIT TICKET
+U1048 [m_Text] SUPER DRIBBLE
+U1049 [m_Text] SUPER DRIBBLE ALT INPUT
+U1050 [m_Text] SUPER JUMP
+U1051 [m_Text] SUPER JUMP:
+U1052 [m_Text] SURFACES
+U1053 [m_Text] SWIM BOOST
+U1054 [m_Text] SWIM DOWN
+U1055 [m_Text] SWIM UP
+U1056 [m_Text] SWIM\nMOVES
+U1057 [m_Text] SWIMMING
+U1058 [m_Text] T1-Boss
+U1059 [m_Text] T2-Boss
+U1060 [m_Text] T3-Boss
+U1061 [m_Text] T4-Boss
+U1062 [m_Text] TAKE A SCREENSHOT AND INCLUDE IN TICKET?
+U1063 [m_Text] TALK TO THE REAL CAP'N DAMP!
+U1064 [m_Text] TELEPORTING
+U1065 [m_Text] Test: Building
+U1066 [m_Text] Test: Combat
+U1067 [m_Text] Test: Cutscene
+U1068 [m_Text] Test: Playground
+U1069 [m_Text] Test: Turf 3 Hazards
+U1070 [m_Text] Test: Turf 4 Snow
+U1071 [m_Text] Testing Scenes (Dev)
+U1072 [m_Text] TEXTURE QUALITY
+U1073 [m_Text] THE END
+U1074 [m_Text] THIS ENDS THE DEMO!
+U1075 [m_Text] THROUGH THIS DOOR TO LEARN\nMORE ABOUT TURF WHEEL ABILITIES!\n<color=#FFF>(Usually unlocked later in the campaign.)</color>
+U1076 [m_Text] TICKET SUBMISSION!
+U1077 [m_Text] TICKET SUBMITTED!
+U1078 [m_Text] TIME OUT
+U1079 [m_Text] TIME OUT AIR
+U1080 [m_Text] Time Out: Unlock
+U1081 [m_Text] title
+U1082 [m_Text] Title Screen
+U1083 [m_Text] TO DIVE UNDER.
+U1084 [m_Text] TOGGLE FOLLOW
+U1085 [m_Text] TOGGLE ZOOM
+U1086 [m_Text] TOP RANK
+U1087 [m_Text] TOTAL GAME TIMER
+U1088 [m_Text] TRIALS:
+U1089 [m_Text] TRIPLE JUMP
+U1090 [m_Text] TRIPLE JUMP:
+U1091 [m_Text] Tritanopia
+U1092 [m_Text] TURF 1 BOSS
+U1093 [m_Text] TURF 2 ASSETS
+U1094 [m_Text] TURF 4 ASSETS
+U1095 [m_Text] Turf 4 Levels (Unavailable)
+U1096 [m_Text] Turf Abilities
+U1097 [m_Text] TURF ABILITIES 1
+U1098 [m_Text] TURF ABILITIES 2
+U1099 [m_Text] TURF ABILITY
+U1100 [m_Text] TURF ABILITY BOTTOM
+U1101 [m_Text] TURF ABILITY LEFT
+U1102 [m_Text] TURF ABILITY RIGHT
+U1103 [m_Text] TURF ABILITY SETTINGS
+U1104 [m_Text] TURF ABILITY TOGGLE
+U1105 [m_Text] TURF ABILITY TOP
+U1106 [m_Text] TURF MENU
+U1107 [m_Text] TURF WHEEL
+U1108 [m_Text] TURF WHEEL AUTO CLOSE
+U1109 [m_Text] TURF WHEEL SLOW MO
+U1110 [m_Text] TURF WHEEL TOGGLE
+U1111 [m_Text] Turf4 (Unavailable)
+U1112 [m_Text] Turf4 1
+U1113 [m_Text] Turf4 2 (Unavailable)
+U1114 [m_Text] Turf4 3 (Unavailable)
+U1115 [m_Text] Turf4 5 (Unavailable)
+U1116 [m_Text] Turf4 6 (Unavailable)
+U1117 [m_Text] Turf4 7 (Unavailable)
+U1118 [m_Text] Turf4 8 (Boss) (Unavailable)
+U1119 [m_Text] TURF\nMOVES
+U1120 [m_Text] TUTORIAL PROMPTS
+U1121 [m_Text] Tutorial: Dream
+U1122 [m_Text] Tutorials
+U1123 [m_Text] Twitter
+U1124 [m_Text] UI PROMPTS
+U1125 [m_Text] UI SCALING
+U1126 [m_Text] UI SETTINGS
+U1127 [m_Text] Uncapped
+U1128 [m_Text] Unlock Levels
+U1129 [m_Text] Unlock Turf Abilities
+U1130 [m_Text] Unlock Turf State 2
+U1131 [m_Text] UPLOADING...
+U1132 [m_Text] V-SYNC
+U1133 [m_Text] VeryLow
+U1134 [m_Text] VIBRATION
+U1135 [m_Text] VIEW IT FULLSCREEN:
+U1136 [m_Text] VISUALS
+U1137 [m_Text] VOICE OVER VOLUME
+U1138 [m_Text] VOLUMETRIC FOG
+U1139 [m_Text] VOLUMETRIC LIGHTING
+U1140 [m_Text] WALK
+U1141 [m_Text] WALKING
+U1142 [m_Text] WALL JUMP
+U1143 [m_Text] WALL JUMP:
+U1144 [m_Text] WATER OPTIMIZER
+U1145 [m_Text] WET FX
+U1146 [m_Text] What the heck?!
+U1147 [m_Text] YOU SURE?
+U1148 [m_Text] YOUR RANK
+U1149 [m_Text] YOUR TIME:
+U1150 [m_Text] Yup, exit!
+U1151 [m_Text] Yup, Gimme!
+U1152 [m_Text] ZOOM
+U1153 [m_Text] ZOOM IN/OUT:
+U1154 [m_text] "Beebz! Don't forget to place your checkpoints!"
+U1155 [m_text] "Beebz! This seems like a great spot for a checkpoint maybe?!"
+U1156 [m_text] "Dark and broody just like you like it."
+U1157 [m_text] "IF I WERE A SUBWAY SURFER... I'D TRAVERSE NOW BETWEEN TUNNELS. YEAH."<color=#FFF> - Some dude</color>
+U1158 [m_text] "Some say it’s a descendant of a dragon, but it’s really just an Apocadesertian lizard."
+U1159 [m_text] "That makes no sense!!"
+U1160 [m_text] "This floor drops away in wave 2! Ahhhh!"
+U1161 [m_text] "You can flutter your wings one more time in your double jump demon form."
+U1162 [m_text] + Dribble
+U1163 [m_text] + First Double Jump
+U1164 [m_text] + Glide Dash
+U1165 [m_text] + Perfect Dribble
+U1166 [m_text] + Rollout Hop
+U1167 [m_text] + Second Double Jump
+U1168 [m_text] + Spin Held
+U1169 [m_text] + Spin Tapping
+U1170 [m_text] + Super Jump
+U1171 [m_text] + Wall Jump with 2x Double Jump
+U1172 [m_text] +HOLD
+U1173 [m_text] - HOLD -
+U1174 [m_text] 100% COMPLETION\n<color=#D270F5><size=1.25>Get all golden trophies, sweets and vinyls to unlock something special!</size></color>
+U1175 [m_text] 3D MODELLING
+U1176 [m_text] 60.0 FPS (Avg 58.5) - 15ms
+U1177 [m_text] 7 DAYS
+U1178 [m_text] <- Apocadesert Display
+U1179 [m_text] <- Forktown Display
+U1180 [m_text] <align="center">COMBAT<br>ZONE
+U1181 [m_text] <b>DOUBLE JUMP AND THEN FLUTTER SPIN</b><br>\n<color=#D270F5><size=250>Jump, then double jump and then finally spin to cover even greater distances!</size></color>
+U1182 [m_text] <b>FILTER</b>: NONE
+U1183 [m_text] <b>FLUTTER SPIN</b><br>\n<color=#D270F5><size=250>Jump and then spin in the air to cover extra distance. You fall slower during a spin too!</color>\n\n</size><size=250><color=#FF9200>(Let go to fall faster again. Tap for more distance.)</size></color>
+U1184 [m_text] <b>JUMP AND FLUTTER SPIN</b><br>\n<color=#D270F5><size=250>Jump and then spin in the air to cover extra distance. You fall slower during a spin too! </size><size=200><i>(Let go to fall faster again. Tap for more distance.)</i></size></color>
+U1185 [m_text] <b>JUMP AND FLUTTER SPIN</b><br>\n<color=#D270F5><size=250>Jump and then spin in the air to cover extra distance. You fall slower during a spin too! </size><size=200><i>(Let go to fall faster again.)</i></size></color>
+U1186 [m_text] <b>SELFIE</b>: OFF
+U1187 [m_text] <color=#4CBC07><size=3>Yarr...</size></color>\n<b>ARMADAGEDDON</b>
+U1188 [m_text] <color=#7B52D2>discord.gg/fabraz</color>\n<size=26>JOIN THE COMMUNITY!</size>
+U1189 [m_text] <color=#98007C><b>2DxFX</color></b>\n\n<color=#98007C><b>BEAUTIFY\n& VOLUMETRIC FOG</color></b>\n\n<color=#98007C><b>COLORFUL FX</color></b>\n\n<color=#98007C><b>Hx VOLUMETRIC LIGHTING</color></b>\n\n<color=#98007C><b>LUX WATER</color></b>\n\n<color=#98007C><b>REAL RAIN</color></b>
+U1190 [m_text] <color=#98007C><b>A*STAR PATHFINDING</color></b>\n\n<color=#98007C><b>INCONTROL</color></b>\n\n<color=#98007C><b>FLEECE</color></b>\n\n<color=#98007C><b>KINEMATIC CHARACTER CONTROLLER</color></b>\n\n<color=#98007C><b> IMPOSTORS</color></b>\n\n<color=#98007C><b>REASON</color></b>\n\n<color=#98007C><b>PROBUILDER\n& POLY BRUSH</color></b>\n\n<color=#98007C><b>DISCORD BOT</color></b>
+U1191 [m_text] <color=#98007C><b>BEEBZ DOLL</color></b>
+U1192 [m_text] <color=#98007C><b>BEEBZ</color></b>\n\n<color=#98007C><b>LUCI & MIDGI</color></b>
+U1193 [m_text] <color=#98007C><b>BEEBZ</color></b>\n\n<color=#98007C><b>MIDGI & FREDO</color></b>\n\n<color=#98007C><b>LUCI & TOMOE</color></b>\n\n<color=#98007C><b>CAP'N DAMP</color></b>\n\n<color=#98007C><b>GOL & LEM</color></b>\n\n\n<color=#98007C><b>DEMON KING</color></b>
+U1194 [m_text] <color=#98007C><b>BEEBZ</color></b>\n\n<color=#98007C><b>MIDGI</color></b>\n\n<color=#98007C><b>LUCI</color></b>
+U1195 [m_text] <color=#98007C><b>ENGINE</color></b>
+U1196 [m_text] <color=#98007C><b>FAT BARD</color></b>\n\n<color=#98007C><b>FAT BARD</color></b>
+U1197 [m_text] <color=#98007C><b>FAT BARD</color></b>\n\n<color=#98007C><b>FAT BARD</color></b>\n\n<color=#98007C><b>M. R. MILLER</color></b>
+U1198 [m_text] <color=#98007C><b>INDEPENDENT</color></b>
+U1199 [m_text] <color=#98007C><b>LEAD DESIGN, ART & LEVEL DESIGN</color></b>\n\n<color=#98007C><b>LEAD DESIGN & PROGRAMMING</color></b>\n\n<color=#98007C><b>LEVEL DESIGN & SOUND WORK</color>
+U1200 [m_text] <color=#98007C><b>LEAD DESIGN, ART & LEVEL DESIGN</color></b>\n\n<color=#98007C><b>LEAD DESIGN & PROGRAMMING</color></b>\n\n<color=#98007C><b>REMIX LEVEL DESIGN & SOUND WORK</color>
+U1201 [m_text] <color=#98007C><b>LEAD DESIGNER & ARTIST</color></b>\n\n<color=#98007C><b>LEAD DESIGNER & PROGRAMMER</color></b>\n\n<color=#98007C><b>LEVEL DESIGN & SOUND </color>
+U1202 [m_text] <color=#98007C><b>MAGIC BOOK & LANTERN</color></b>
+U1203 [m_text] <color=#98007C><b>MARKETING & PR</color></b>
+U1204 [m_text] <color=#98007C><b>MUSIC + BOSS SYSTEM</color>\n\n<color=#98007C><b>SOUND DATABASE</color>
+U1205 [m_text] <color=#98007C><b>Playtonic Captain</color></b>\n\n<color=#98007C><b>Business Dev</color></b>\n\n<color=#98007C><b>Head of Publishing</color></b>\n\n<color=#98007C><b>Comms Manager</color></b>\n<color=#98007C><b>Digital Marketer</color></b>\n\n<color=#98007C><b>Head of Production</color></b>\n<color=#98007C><b>Producer</color></b>\n\n<color=#98007C><b>Porting Dev</color></b>\n<color=#98007C><b>Porting Help</color></b>\n<color=#98007C><b>Porting Help</color></b>\n<color=#98007C><b>QA</color></b>\n<color=#98007C><b>QA</color></b>\n
+U1206 [m_text] <color=#98007C><b>PLAYTONIC CAPTAIN</color></b>\n\n<color=#98007C><b>BUSINESS DEVELOPMENT</color></b>\n\n<color=#98007C><b>SOCIAL & MARKETING</color>\n\n\n\n<color=#98007C><b>PRODUCTION & FINANCE</color></b>\n\n<color=#98007C><b>PORTING</color></b>
+U1207 [m_text] <color=#98007C><b>POSTER #1</color></b>\n\n<color=#98007C><b>POSTER #2</color></b>\n\n<color=#98007C><b>POSTER #3</color></b>\n\n<color=#98007C><b>FABRAZ LOGO</color></b>\n\n<color=#98007C><b>STAMPS</color></b>
+U1208 [m_text] <color=#98007C><b>POSTER</color></b>
+U1209 [m_text] <color=#98007C><b>TURF 4 RAP 1</color></b>\n\n<color=#98007C><b>TURF 4 RAP 2</color></b>\n\n<color=#98007C><b>TURF 1 FLUTE</color></b>\n\n<color=#98007C><b>TURF 2 TROMBONE</color></b>\n\n\n<color=#98007C><b>BOSS DRUMS</color></b>\n\n<color=#98007C><b>BOSS STRINGS</color></b>\n\n<color=#98007C><b>BOSS GUITAR</color></b>\n\n<color=#98007C><b>MIXING</color></b>
+U1210 [m_text] <color=#98007C><b>VANITY & SLIMEMANTHA</color></b>\n\n<color=#98007C><b>SKIPPY (SKELLBOY)</color></b>\n\n<color=#98007C><b>LIN (SPIRITSPHERE DX)</color></b>\n\n<color=#98007C><b>AERIA</color></b>\n\n<color=#98007C><b>YOOKA LAYLEE</color></b>\n\n<color=#98007C><b>NIKO & PEPPER (HERE COMES NIKO!)</color></b>
+U1211 [m_text] <color=#9A5E5E><size=3>Howdy'</size></color>\n<b>APOCADESERT</b>
+U1212 [m_text] <color=#EAAD00><b>PHOTO HUNT TARGET</b></color>:
+U1213 [m_text] <color=#F13487>SWITCH TO</color> REMIX LEVELS
+U1214 [m_text] <color=#FF0050><size=3>Konnichiwa </size></color>\n<b>NEW NEO CITY</b>
+U1215 [m_text] <color=#FFAC00>REQUIRES PERMISSION FOR</color> EPIC GAMES STORE <color=#FFAC00>\nTO VIEW PROFILE NAME.</color>
+U1216 [m_text] <color=#FFC700>DOUGLAS BOGART</color>\nSTEVE GROLL\nNICK ZUCLICH\nBRIAN ALTANO\nBRIAN SILVA\nKEVIN SCHULZ\nIsaac Stump
+U1217 [m_text] <color=#FFC700>NITRO</color>\nmegaluigi -Fn6-\nstoffel-duss\nGostaine\nalicode1111\nElemental226\nWales "Airhead" Grey\nEccles\nMorelia\n<color=#FFC700>GIYGAS (@GIYGASBLUES)</color>\ntambotam\nPochitron\nFastDasher\nnicsow\npsimon\nmath823g\nNamonRing\nmaxter017\nDr. Drexan, PhD\nJDellaFlor\nRainbow_Wine\nGorgak\nZWIRB\nPhilMoreJenkins\n<color=#FFC700>SABAKU</color>\nOperator23\njustvisiting\nRestful64\nMarkus Jost\n<color=#FFC700>TanukiTales</color>\n<color=#FFC700>Spamlet</color>\n<color=#FFC700>Glint</color>\nRecrees\nYahav\nSimpire\nMadzinah\nJonusfatson\nRyte\nKimba C\nDisaster\nDynamix
+U1218 [m_text] <color=#FFF><size=3>Greetings</size></color>\n<b>PEAK PLATEAU</b>
+U1219 [m_text] <size=26>1.0.5</size>
+U1220 [m_text] @fabrazz | discord.gg/fabraz
+U1221 [m_text] [TOGGLING EMOTIVE RESPONSE]\n<color=#FF6700><size=1.25>We are very impressed that you have collected all our batteries.</size></color>
+U1222 [m_text] \n<color=#98007C><b>ENGINE</color></b>
+U1223 [m_text] \n<color=#98007C><b>ONLINE SERVICES</color></b>
+U1224 [m_text] \nEPIC ONLINE SERVICES
+U1225 [m_text] \nUNITY
+U1226 [m_text] ABILITY UNLOCKED:
+U1227 [m_text] ABOUT TIME!
+U1228 [m_text] ADRIENNE'S PIZZA BAR\nOUR FAMILIES\nPEER SCHNEIDER\nJIRARD KAHLIL\nJOSEPH SUTTON\nDAVID LASKEY\n<color=#FFC700>TEAM ENTITY (FNF MOD)</color>
+U1229 [m_text] Aldarn
+U1230 [m_text] ALRIGHT, WHAT'S IT GONNA BE BEEBZ?!
+U1231 [m_text] ANCIENT RUINS
+U1232 [m_text] AND SPECIAL THANKS TO OUR FRIENDS: UMAIKI GAMES
+U1233 [m_text] ANTON CORAZZA\n\nDAVID COHN\n\nKRISTIN NAIGUS\n\nJEREMY "SKATUNE NETWORK" HUNTER\n\nMax Sandza\n\nCynthia Tolson\n\nTom Strahle\n\nBen Bloomberg
+U1234 [m_text] ANY%
+U1235 [m_text] Any%:
+U1236 [m_text] ANYTHING WITH <color=#FF3E4A>THIS COLOR</color> WILL <color=#FF3E4A><b>K.O</b></color> YOU +  WATER.
+U1237 [m_text] ANYTHING WITH <color=#FF3E4A>THIS COLOR</color> WILL <color=#FF3E4A><b>K.O</b></color> YOU AND ENEMIES.
+U1238 [m_text] APOCADESERT
+U1239 [m_text] APOCADESERT LIZARD
+U1240 [m_text] APOCADESERTIAN LIZARD
+U1241 [m_text] APRES SKI
+U1242 [m_text] ArcenDash
+U1243 [m_text] Are you an experienced player and comfortable with cameras? Pick <color=#FFA300>MANUAL</color>! Need a bit of help or a guiding hand instead? Pick <color=#FFA300>AUTO</color>!\n\n<b>Don't worry, you can toggle this in-game <color=#FFA300>any time</color> with     !</b>
+U1244 [m_text] ARENA CITY
+U1245 [m_text] ARENA OF THE CHAMPIONS!
+U1246 [m_text] Arimic
+U1247 [m_text] ARMADAGEDDON
+U1248 [m_text] Armadageddon Display ->
+U1249 [m_text] ARON GRANBERG\n\nGALLANT GAMES\n\nKAI CLAVIER\n\nPHILLIP ST-AMAND\n\n\n\nAMPLIFY CREATIONS\n\nREASON STUDIOS\n\nPROCORE\n\n\nNITRO
+U1250 [m_text] ART & ANIMATION
+U1251 [m_text] AUTO
+U1252 [m_text] BABY CANYON
+U1253 [m_text] BABY CITY
+U1254 [m_text] BABY CLIFFS
+U1255 [m_text] BABY OCEAN
+U1256 [m_text] BACK TO MENU
+U1257 [m_text] BE PROUD.
+U1258 [m_text] BEATEN
+U1259 [m_text] Beebz
+U1260 [m_text] Beebz! Hit this with your time out ability!\n<size=0.8>(Don't ask me how I got here so quick...)</size>
+U1261 [m_text] belastbarkeitiii 
+U1262 [m_text] BenMirath
+U1263 [m_text] BEST TIME: 
+U1264 [m_text] BEST:
+U1265 [m_text] BIG JUMP\n<color=#D270F5><size=1.25>Hold for a big jump.</size></color>
+U1266 [m_text] BLACK GOTH (Hair)
+U1267 [m_text] Black like your heart, rock this goth outfit to show the world how little you care.
+U1268 [m_text] BODY MOD NAME
+U1269 [m_text] Bombed it, Beebz...
+U1270 [m_text] BOSS
+U1271 [m_text] BRONZE
+U1272 [m_text] BROWSE CUSTOM LEVELS
+U1273 [m_text] BURG VAULT
+U1274 [m_text] Buy & Equip!
+U1275 [m_text] Buy + Try!
+U1276 [m_text] BUY DYES
+U1277 [m_text] BUY MODS
+U1278 [m_text] BUY ON STEAM:
+U1279 [m_text] BUY PETS
+U1280 [m_text] CALM BAY
+U1281 [m_text] CAMERA ANGLE MATTERS\n<color=#D270F5><size=1.25>Look directly forwards if you are having difficulties crossing this gap.</size></color>
+U1282 [m_text] CAMERA HINTS\n<color=#D270F5><size=1.1>The camera will automatically show you points of interest. This can be changed in the options menu!</size></color>
+U1283 [m_text] CAMERA MODE\n<color=#D270F5><size=1.25>Take photos & selfies</size></color>
+U1284 [m_text] CAMERA ZOOM\n<color=#D270F5><size=1.25>Zoom your camera in or out at any time! </size></color>
+U1285 [m_text] Can do!
+U1286 [m_text] CAN'T JUMP & GLIDE
+U1287 [m_text] CAUTION!\n<color=#D270F5><size=1.25>Can't double jump & super jump!</size></color>
+U1288 [m_text] CAVE HUTS
+U1289 [m_text] Change to Return Trip
+U1290 [m_text] CHARGE PUNCH\n<color=#D270F5><size=1.25>Hold to charge punch to deflect bullets! </size></color>
+U1291 [m_text] CHARGE PUNCHES<br>\n<color=#D270F5><size=250>Hold the button to charge your punch and aim with your camera. The longer you charge, the bigger the impact when releasing the punch.</size></color>
+U1292 [m_text] CHECK OUT DEMON TURF
+U1293 [m_text] CHECK OUT LEVEL CREATION TOOL
+U1294 [m_text] CHECK OUT MORE DEMON TURF
+U1295 [m_text] CHECK RANKINGS
+U1296 [m_text] CHEVY RAY
+U1297 [m_text] Chickenrio
+U1298 [m_text] CHILLY SLIDER
+U1299 [m_text] Choose your fate!
+U1300 [m_text] CHRIS SCHEIDIG\nBJOERN SCHELLIN\nLUDWIG OETKER\nac4pic\nSpook Rooster\nChickenSoup\n<color=#FFC700>belastbarkeit</color>\nTiMan\nfdp_san\n<color=#FFC700>Ariana Taller</color>\nSpal\nMercifulManiacM\nalicode1111\nRianburguer\nKishibby Diggy\nAnnoying Dog\nJon Jon\nJonny\nSeyVetch\n<color=#FFC700>ShishiSpR</color>\nXagarath\nHanamigi\nbarucassanova\nBegamo\nPupa\n[Dango]\nSnuki\nVery Powerful Thighs\ntoybraiins\nFawful\n<color=#FFC700>SewnChaos</color>\n<color=#FFC700>Desiree Pratt</color>\nPeter F.\nMiraraa\nTolly Maggs\nMartijn Hertog\nRecrees\nkingt34\nsonicyellow\nAldarn\nViolet Procyon
+U1301 [m_text] City \nCup
+U1302 [m_text] CLEVERLY COMBINE MOVES!\n<color=#D270F5><size=1.25>Wall jump -> Double Jump -> Spin</size></color>
+U1303 [m_text] CLOTHES DYES
+U1304 [m_text] CLOTHES DYES:
+U1305 [m_text] COLLECT
+U1306 [m_text] COLLECT:
+U1307 [m_text] COLLECTED:
+U1308 [m_text] COMPETE IN WEEKLY TRIAL
+U1309 [m_text] COMPOSE TWEET:
+U1310 [m_text] Congratulations, yo! You just unlocked...\n\n<color=#FF3F2B>THE SUPER SECRET SPECIAL LEVEL!</color>
+U1311 [m_text] CONTINUE GAME
+U1312 [m_text] CONTINUE:
+U1313 [m_text] COOL!
+U1314 [m_text] CROWN CHEATS
+U1315 [m_text] CRUSHED IT, BEEBZ!
+U1316 [m_text] Cruz
+U1317 [m_text] Current Time
+U1318 [m_text] Current trial:
+U1319 [m_text] CUSTOM LEVELS
+U1320 [m_text] DANG KID, YOU NABBED ALL MY BATTERIES HUH?\n<color=#FF6700><size=1.25>Well, I still ain't callin' you boss but I'll see ya' back at Forktown.</size></color>
+U1321 [m_text] DARK CLIMB
+U1322 [m_text] DEFAULT NAME
+U1323 [m_text] DEFLECT BULLETS\n<color=#D270F5><size=1.25>Deflect bullets with a punch attack!</size></color>
+U1324 [m_text] DEL NORTHERN
+U1325 [m_text] DEL NORTHERN\n\nJEFF PETE\n\nPriscilla Bampoh\n\nJON BLISS\n\nXochitl Cornejo
+U1326 [m_text] DELETING PHOTO...
+U1327 [m_text] DEMO 1.3
+U1328 [m_text] DEMO\n(BETA) 1.2
+U1329 [m_text] DEMON KING
+U1330 [m_text] DEMON'S DEMISE
+U1331 [m_text] DEMON'S VAULT
+U1332 [m_text] DerHundMitEinemGrund
+U1333 [m_text] Desert \nCup
+U1334 [m_text] DING DONG
+U1335 [m_text] DING DONG SPIRE
+U1336 [m_text] Disaster
+U1337 [m_text] DO A WHEELIE!
+U1338 [m_text] Don't know some of these moves, Beebz?\n\n<color=#FFB100>Learn more about them in the Playground!</color>
+U1339 [m_text] DOUBLE JUMP AGAIN\n<color=#D270F5><size=1.15>Jump again TWICE in the air for a ton of air.</size></color>
+U1340 [m_text] DOUBLE JUMP HEX
+U1341 [m_text] DOUBLE JUMP\n<color=#D270F5><size=1.15>Jump again in the air once.</size></color>
+U1342 [m_text] Dynamix
+U1343 [m_text] ENGINE
+U1344 [m_text] ENTER THIS PLAYGROUND TO TEST OUT YOUR MOVEMENT OPTIONS + SOME SECRETS!
+U1345 [m_text] EQUIP DYE
+U1346 [m_text] EQUIP DYES
+U1347 [m_text] EQUIP IT!
+U1348 [m_text] EQUIP MENU
+U1349 [m_text] EQUIP MOD
+U1350 [m_text] EQUIP MODS
+U1351 [m_text] EQUIP PET
+U1352 [m_text] EQUIP PETS
+U1353 [m_text] EQUIP\n
+U1354 [m_text] EXIT
+U1355 [m_text] EXIT BACK
+U1356 [m_text] EXIT CAMERA
+U1357 [m_text] EXIT THE FULLSCREEN:
+U1358 [m_text] EXPERIMENT
+U1359 [m_text] EXPERIMENTS
+U1360 [m_text] EXTEND JUMP\n<color=#D270F5><size=1.25>"Cover great distances by double jumping after a rollout jump.</size></color>
+U1361 [m_text] EXTRA MUSIC TALENT
+U1362 [m_text] FABIAN RASTORFER\n\n\nBEN MILLER\n\n\nEDGAR CASTRO
+U1363 [m_text] Fabraz
+U1364 [m_text] FETCHING...
+U1365 [m_text] FIND THE KEYS\n<color=#D270F5><size=1.25>Points to where keys and sweets are nearby.</size></color>
+U1366 [m_text] FIND THE SECRET BUTTON TO PROCEED!
+U1367 [m_text] FIRST TRIP
+U1368 [m_text] FLIP FLOP
+U1369 [m_text] FLOOR 10
+U1370 [m_text] FLOOR 20
+U1371 [m_text] FLOOR 25
+U1372 [m_text] FLOOR 35
+U1373 [m_text] FLOOR 40
+U1374 [m_text] FLOOR 5
+U1375 [m_text] FLOOR:
+U1376 [m_text] FlOOR\nX/X
+U1377 [m_text] FLOORS FALLEN: 
+U1378 [m_text] FLOWER FIELD
+U1379 [m_text] FlOWER FIELDS
+U1380 [m_text] FONTS
+U1381 [m_text] FORKTOWN
+U1382 [m_text] FOUND
+U1383 [m_text] Freestyle
+U1384 [m_text] Fresh Start Baby!
+U1385 [m_text] Full Jump
+U1386 [m_text] Further Displays ->
+U1387 [m_text] G-lint
+U1388 [m_text] GAVIN PRICE\n\nSTEPH DARRAH\n\n\nTEGAN MURDOCH\n\nMARK BOAM\n\nANDY WILSON\n\n\nSIMON GERGES\n\nJens Restemeier\n\nJames Lawrence
+U1389 [m_text] GAVIN PRICE\n\nSTEPH DARRAH\n\nDANNY SPITERI\n\nTEGAN MURDOCH\nMARK BOAM\n\nANDY WILSON\nROBYN MURPHY\n\nJENS RESTEMEIER\nSIMON GERGES\nJAMES LAWRENCE\nLEE Jackson\nHarley Douthwaite
+U1390 [m_text] GENERAL COMPLETION
+U1391 [m_text] GET OUT OR... BOOM!
+U1392 [m_text] Glide
+U1393 [m_text] GLIDE DASH<br>\n<color=#D270F5><size=200>Tap to do an air dash that has quick horizontal speed!\n\n\n<color=#FFB1F6><size=150>(Can also be done on the ground leaving behind a cyclone that boosts you up.)</size></color>
+U1394 [m_text] GLIDE DASH\n<color=#D270F5><size=250>Press the input while grounded to do a quick glide dash that leaves behind a lil' cyclone!\n\nThe cyclone can boost you or enemies up in the air!</size></color>
+U1395 [m_text] GLIDE DASH\n<color=#D270F5><size=250>Press the input while grounded to do a quick glide dash that leaves behind a lil' cyclone!\n\nThe cyclone can boost you up in the air!</size></color>
+U1396 [m_text] GLIDE FORM<br>\n<color=#D270F5><size=200>Hold the input to enter Glide and cover great distances!\n\nUse your camera to move left and right!</size></color>\n\n<color=#FFB1F6><size=150>Check out the moveset menu for more advanced techniques.</size></color>
+U1397 [m_text] GLIDE HOP\n<color=#D270F5><size=1.25>"Glide from the ground and jump afterwards for some air!"</size></color>
+U1398 [m_text] GLIDE INTO FAN FOR BOOST!
+U1399 [m_text] GLIDE SWOOP\n<color=#D270F5><size=1.>Angle your camera down and up at the right time to swoop up!</size></color>
+U1400 [m_text] GLIDE TACKLE\n<color=#D270F5><size=1.25>Fly into enemies to knock them back.</size></color>
+U1401 [m_text] GO TO FLAG
+U1402 [m_text] GoBlue
+U1403 [m_text] GOLD
+U1404 [m_text] Good to know!
+U1405 [m_text] GORGEOUS SHINY GEMS
+U1406 [m_text] Gotcha! 
+U1407 [m_text] GRANDER CANYON
+U1408 [m_text] GUEST CHARACTERS
+U1409 [m_text] H-HEY... THAT... WAS PRETTY FUNNY!
+U1410 [m_text] HAIR DYE: BLACK
+U1411 [m_text] HAIR DYES
+U1412 [m_text] HAIR DYES:
+U1413 [m_text] Head back to the Photo Hunt Gallery in Forktown to submit your pictures for your rewards.
+U1414 [m_text] HEAD MOD NAME
+U1415 [m_text] Hello this is some text to test this dialogue box, how is your day going? I'm just chilling around I guess, being a prefab and all y'know?
+U1416 [m_text] HELP BEEBZ BECOME THE DEMON QUEEN!
+U1417 [m_text] HEY BEEBZ!
+U1418 [m_text] HIGHEST FLOOR:
+U1419 [m_text] HIGHEST WAY
+U1420 [m_text] Hold for ROLLING\n<color=#D270F5><size=1.25>Roll over slippery surfaces with speed!</size></color>
+U1421 [m_text] HOLD for TIME OUT\n<color=#D270F5><size=1.15>Hold to charge and shoot a time out bubble far away!</size></color>
+U1422 [m_text] Hold to CLAIM TURF\n<color=#D270F5><size=1>Place your own checkpoints.\nYou can teleport between them!</size></color>
+U1423 [m_text] Hold to DIVE ROCKET\n<color=#D270F5><size=1.25>Rocket through water by\ncontrolling the camera.</size></color>
+U1424 [m_text] Hold to DIVE\n<color=#D270F5><size=1.25>Hold the button to dive \nunder!</size></color>
+U1425 [m_text] Hold to GLIDE\n<color=#D270F5><size=1.25>Aim with your camera and glide across the sky!</size></color>
+U1426 [m_text] HOLD TO RESET\n<color=#D270F5><size=1.25>Resets you back to the last checkpoint!</size></color>
+U1427 [m_text] Hold to RISE UP\n<color=#D270F5><size=1.25>Hold the button to rise\nback up!</size></color>
+U1428 [m_text] HOLD TO skip:
+U1429 [m_text] Hold to SPIN ATTACK\n<color=#D270F5><size=1.25>Stun enemies, makes them weaker to punches!</size></color>
+U1430 [m_text] Hold to SPIN FLUTTER\n<color=#D270F5><size=1.25>Hover in the air, slows fall.</size></color>
+U1431 [m_text] HOLD UP!
+U1432 [m_text] Hole 1
+U1433 [m_text] HolyCookie
+U1434 [m_text] Hookshot
+U1435 [m_text] HOOKSHOT BALL\n<color=#D270F5><size=1.25>"Aim and tap or HOLD to pull ball around."</size></color>
+U1436 [m_text] HOOKSHOT BATTLING\n<color=#D270F5><size=1.25>Aim and HOLD to remove their shells.</size></color>
+U1437 [m_text] HOOKSHOT PULL<br>\n<color=#D270F5><size=200>Objects & enemies can be pulled towards you using the hookshot. Hold the input to pull stronger! Can be used to remove armor off enemies too.</size></color>
+U1438 [m_text] HOOKSHOT SWING<br>\n<color=#D270F5><size=200>You can swing up and past these claws using your hookshot! Use your momentum to climb as high as possible!</size></color>
+U1439 [m_text] HOOKSHOT SWINGING\n<color=#D270F5><size=1.25>Aim with the camera using the reticle and shoot off!</size></color>
+U1440 [m_text] HOOKSHOT\n\n<color=#D270F5><size=200>Press the input to interact with any Hookshot claws, walls or platforms! \n\n\n <b><color=#DB9D00>Be aware that you can only hookshot while in human form.</b></color>
+U1441 [m_text] HOW TO USE IT:
+U1442 [m_text] I LIKE THIS DEMON!
+U1443 [m_text] I wanna tackle the normal levels. <color=#D9A800>(FIRST TRIP)</b></color>
+U1444 [m_text] I WOULDN'T THINK ABOUT IT TOO MUCH.
+U1445 [m_text] I've heard rumors that the Apocadesert gang has a giant stash of precious gems in a giant hidden stash of theirs. Man, I'd LOVE to see that!
+U1446 [m_text] I-I'M TRYING AT... LEAST.
+U1447 [m_text] ICE ICE CAVEY
+U1448 [m_text] ILLUSTRATIONS
+U1449 [m_text] INTERACT
+U1450 [m_text] INTERACT\n<color=#D270F5><size=1.25>Look out for interactions like sitting down right here!</size></color>
+U1451 [m_text] Interturfenal\nCup
+U1452 [m_text] IS IT <color=#FF3E4A>TOO DARK</color>? INCREASE THE GAMMA IN THE VISUAL SETTINGS!
+U1453 [m_text] ITEM SEARCH
+U1454 [m_text] ITEMS
+U1455 [m_text] JAB PUNCHES\n<color=#D270F5><size=250>Quickly and continuously tap the button for smaller consecutive punches that you can do while moving around!</size></color>
+U1456 [m_text] Jump & TIME OUT\n<color=#D270F5><size=1.1>Release the Time Out in the air to shoot straight down to the floor!</size></color>
+U1457 [m_text] Just you and the pigs on equal footing. Can you survive the oncoming horde?!
+U1458 [m_text] Kafybun 
+U1459 [m_text] KATHERINE NELSON
+U1460 [m_text] Kexet
+U1461 [m_text] King's Lair
+U1462 [m_text] KING'S VAULT
+U1463 [m_text] KNOCK BEFORE ENTERING
+U1464 [m_text] LAST FLOOR:
+U1465 [m_text] LAYLEE! PLEASE, NOT HERE.
+U1466 [m_text] LAYOUT
+U1467 [m_text] LEADERBOARD SCORES WON'T BE REGISTERED WHILE USING CHEATS.
+U1468 [m_text] LEAPING FALLS
+U1469 [m_text] LEMME SEE YOUR PICCIES!
+U1470 [m_text] Let's do this!
+U1471 [m_text] LETHAL PUNCH
+U1472 [m_text] Lets start things off slow. Even a baby could sink these holes.
+U1473 [m_text] LEVEL CHALLENGE:
+U1474 [m_text] LEVEL COMPLETIONS
+U1475 [m_text] LEVEL NAME
+U1476 [m_text] LEVEL NAME HERE
+U1477 [m_text] LEVEL TIME
+U1478 [m_text] LIZARD KING
+U1479 [m_text] LOADING
+U1480 [m_text] LOADING...
+U1481 [m_text] LOCKED: Checkpoint has been placed!
+U1482 [m_text] LOCKED: Fairy has been damaged!
+U1483 [m_text] LOOK FOR KEYS\n<color=#D270F5><size=1.1>Your magic arrow prioritizes keys over sweets!</size></color>
+U1484 [m_text] LOOK FOR SWEETS\n<color=#D270F5><size=1.25>Points to where sweets are nearby.</size></color>
+U1485 [m_text] LOOKING AROUND\n<color=#D270F5><size=1.25>Lets you look around.</size></color>
+U1486 [m_text] Lunalia
+U1487 [m_text] M. R. MILLER
+U1488 [m_text] MANUAL
+U1489 [m_text] MAX GILLIS
+U1490 [m_text] MAYHAPS YOU BE A PIRATE TOO? ALL ME BATTERIES ARE GONE!\n<color=#FF6700><size=1.25>See you back in Forktown cap'n.</size></color>
+U1491 [m_text] MIDGI
+U1492 [m_text] Midgi's Custom Level Workshop
+U1493 [m_text] MIKE MILLER\n\n\nSONNISS
+U1494 [m_text] Miraraa
+U1495 [m_text] MISTY TOWER
+U1496 [m_text] Mod description goes\nin here and describes\nthe effect that this item\nhas.
+U1497 [m_text] MOD NAME
+U1498 [m_text] MOON JUMP
+U1499 [m_text] MOVEMENT MODS
+U1500 [m_text] MOVES
+U1501 [m_text] MOVING AROUND\n<color=#D270F5><size=1.25>Lets you move about.</size></color>
+U1502 [m_text] Mr.<color=#DC5858> Mint's</color> Trials
+U1503 [m_text] Mr.<color=white> Mint's</color> Trials
+U1504 [m_text] MuRiFO
+U1505 [m_text] MUSIC
+U1506 [m_text] Nah, I'm good!
+U1507 [m_text] Nah, Stay Mysterious
+U1508 [m_text] NAILED IT!!!
+U1509 [m_text] NAME HERE
+U1510 [m_text] NEW NEO CITY
+U1511 [m_text] New Neo City Display ->
+U1512 [m_text] NEXT
+U1513 [m_text] NEXT HEX LIFTED:
+U1514 [m_text] NITRO
+U1515 [m_text] NO DEMO ACCESS, SORRY!
+U1516 [m_text] No statement available.
+U1517 [m_text] NO TIME ZONE\n<color=#D270F5><size=1.25>Beware, things with this effect don't slow down!</size></color>
+U1518 [m_text] Not so fast pipsqueak. Ya gotta best the level to get back your collateral!
+U1519 [m_text] Now you've got him mad, Beebz!\nUse the <color=#FFA200>hookshot</color> to get out of there!
+U1520 [m_text] Nubi's got some premo artifacts that help you take down the Demon King! \n\nYou should check out his mug shop in the center of town.
+U1521 [m_text] NUMBER
+U1522 [m_text] O-OKAY... This... Is a bit awkward.
+U1523 [m_text] Ocean \nCup
+U1524 [m_text] Oh no, nevermind!
+U1525 [m_text] OH, SWEET! YOU CAN SPEAK GIBBERISH!
+U1526 [m_text] ONLINE SERVICES
+U1527 [m_text] ONWARDS!
+U1528 [m_text] OSCAR MARDONES\n\nRAFAEL FRANCOI
+U1529 [m_text] OTHER MODS
+U1530 [m_text] OUT NOW!
+U1531 [m_text] OWN:
+U1532 [m_text] OWNED
+U1533 [m_text] OWNED:
+U1534 [m_text] PATRICK CRECELIUS\n\nZACH FENDELMAN
+U1535 [m_text] PATRICK CRECELIUS\n\nZACH FENDELMAN\n\nMIKE MILLER
+U1536 [m_text] PAUSE FOR MOVES\n<color=#D270F5><size=1.2>More move details in pause. Also check out the Playground in level select!</size></color>
+U1537 [m_text] PAUSE FOR MOVES\n<color=#D270F5><size=1.2>More move details in pause.</size></color>
+U1538 [m_text] PAUSE FOR MOVES\n<color=#D270F5><size=1.2>You can see all of your moves and its combos in the pause menu,</size></color>
+U1539 [m_text] PAUSE GAME
+U1540 [m_text] PEAK PLATEAU
+U1541 [m_text] Peak Plateau Display ->
+U1542 [m_text] PEAKING TEMPLES
+U1543 [m_text] Photo Count: 00/16
+U1544 [m_text] PHOTO HUNT TIME!
+U1545 [m_text] PHOTOGRAPHY
+U1546 [m_text] PHOTOS
+U1547 [m_text] PHOTOS FULL
+U1548 [m_text] PHOTOS:
+U1549 [m_text] pixeldasher
+U1550 [m_text] PLAY
+U1551 [m_text] PLAY CUSTOM LEVEL
+U1552 [m_text] PLAY THE DEMO
+U1553 [m_text] PLAY THE DEMON TURF DEMO
+U1554 [m_text] PLAYGROUND
+U1555 [m_text] PLEASE DON'T ENCOURAGE HER.
+U1556 [m_text] POISON SHOWER\n<color=#D270F5><size=1.25>This handy shower gets rid of any poison on you!</size></color>
+U1557 [m_text] PORT MANTEAU
+U1558 [m_text] PREFS
+U1559 [m_text] PRESS to continue:
+U1560 [m_text] PRESS:
+U1561 [m_text] PREVIOUS
+U1562 [m_text] Profile has changed! \nPress any button to select a new account!
+U1563 [m_text] PROGRESS ISN'T SAVED DURING THE DEMO!
+U1564 [m_text] PUNCH & SPIN IN COMBAT\n<color=#D270F5><size=200><b>Punch:</b> Use your charge punch OR jabs to force enemies into red spikes.\n\n<b>Spin:</b> Spin near enemies to stun them. <b>Also makes them weaker to punches.</b>\n\n<b>Jump:</b> You can also jump on enemies to stun them as well!</size></color>
+U1565 [m_text] PUNCH & SPIN IN COMBAT\n<color=#D270F5><size=200>\n<b>Punch:</b> Charge up your punch to shove enemies into red spikes. Charged punches reflect bullets.\n\n<b>Spin:</b> Spin near enemies to stun them. Also makes them weaker to punches.\n\n<b>Jump:</b> You can also jump on enemies to stun them.</size></color>
+U1566 [m_text] PUNCH MODS
+U1567 [m_text] QUESTS
+U1568 [m_text] QUESTS & CHALLENGES
+U1569 [m_text] QUESTS IN MENU\n<color=#D270F5><size=1.>Check up on your progress and teleport between levels quickly!</size></color>
+U1570 [m_text] Rad, gimme!
+U1571 [m_text] READY FOR A NAME DROP?!
+U1572 [m_text] RECENTER CAMERA\n<color=#D270F5><size=1.25>Center right behind you again.</size></color>
+U1573 [m_text] RECORD
+U1574 [m_text] REGULAR JUMP\n<color=#D270F5><size=1.15>Tap or hold to jump higher.</size></color>
+U1575 [m_text] REMIX VINYLS\n<color=#D270F5><size=1.25>Did you know collecting these unlocks remix versions of each level?!</size></color>
+U1576 [m_text] REMIX VINYLS\n<color=#D270F5><size=1.25>Did you know collecting vinyls unlocks remix versions of the level?!</size></color>
+U1577 [m_text] Renew
+U1578 [m_text] REQUIRED:
+U1579 [m_text] REQUIRES PERMISSION FOR\nEGS TO VIEW PROFILE NAME.
+U1580 [m_text] RESET THE CANNONS\n<color=#D270F5><size=1.1>I bought these cannons at a yard sale and it shows... Hit the button to reset them if they are acting weird.\n- The Jester</size></color>
+U1581 [m_text] RESET THE CUBES\n<color=#D270F5><size=1.25>Don't wanna wait for the cubes to come back? Hit this handy dandy button. Impatient pleb. - The Jester</size></color>
+U1582 [m_text] RESET THE WALLS\n<color=#D270F5><size=1.25>Wall's out of sync? Hit this handy dandy button. Everything's fine.\n- The Jester</size></color>
+U1583 [m_text] RESET TO FLAG
+U1584 [m_text] RETURN TO TURF AREA!
+U1585 [m_text] RETURN TRIP
+U1586 [m_text] Reward: 
+U1587 [m_text] REWARDS
+U1588 [m_text] Rollout
+U1589 [m_text] ROLLOUT DEETS\n<color=#D270F5><size=1.25>Use your camera to lean into a curve.</size></color>
+U1590 [m_text] ROLLOUT DRIFT\n<color=#D270F5><size=1.25>Enter and exit a rollout quickly to drift around sharp corners!</size></color>
+U1591 [m_text] ROLLOUT DRIFT\n<color=#D270F5><size=1.25>Enter and exit a rollout quickly to drift around!</size></color>
+U1592 [m_text] ROLLOUT HOP\n<color=#D270F5><size=1.25>"Rollout mid-air and use it to get extra height! Even bounces off walls."</size></color>
+U1593 [m_text] Rollout Jump
+U1594 [m_text] ROLLOUT JUMP\n<color=#D270F5><size=1.25>"Jump during rollout to cover great lengths!"</size></color>
+U1595 [m_text] ROLLOUT SPIN\n<color=#D270F5><size=1.25>"If you spin during a rollout jump you lose all momentum!"</size></color>
+U1596 [m_text] ROLLOUT<br>\n<color=#D270F5><size=200>Hold the input to enter Rollout! The longer you go, the faster you get!\n\nUse your camera for sharp turns and press forward/back to adjust your speed. Bumping into objects/enemies will send them flying too!</size></color>
+U1597 [m_text] ROLLOUT\n<color=#D270F5><size=200>Hold the input to enter Rollout! You'll go real fast and won't slide! You can jump during this too.\n\nUse your camera for sharp turns and press forward/back to adjust your speed. <b><color=#DB9D00>Let go to skid around and quickly adjust your direction.</b></color>
+U1598 [m_text] ROSS O'DONOVAN\n\n\nUMAIKI GAMES\n\nMARTINO WULLEMS\n\n\nARSENIQUEZ & JAZYL H\n\nPLAYTONIC\n\nFROG VIBES
+U1599 [m_text] RUN DURATION: 
+U1600 [m_text] Runner Name
+U1601 [m_text] RUNTIME:
+U1602 [m_text] Sad
+U1603 [m_text] SCARE TOWER
+U1604 [m_text] Second Triple Jump
+U1605 [m_text] Second Triple Jump & Side Jump
+U1606 [m_text] SECRET MEETING! MEMBERS ONLY!\n<color=#D270F5><size=1.25>NO PIGS ALLOWED.</size></color>
+U1607 [m_text] SELECT YOUR CAMERA!
+U1608 [m_text] SELECT YOUR PET!
+U1609 [m_text] SenorKatze
+U1610 [m_text] SET & TELEPORT TO CHECKPOINTS<br>\n<color=#D270F5><size=250>Set another checkpoint and interact with it to teleport between previously set checkpoints.<br>\n<size=175>You can also reset to teleports with</size></color>
+U1611 [m_text] SET A FLAG
+U1612 [m_text] SET CHECKPOINT<br>\n<color=#D270F5><size=250>Set a checkpoint any time. If you perish, you will respawn here.\n\nReplaceable or lasts more than twice based on hex choice.
+U1613 [m_text] SET CHECKPOINT<br>\n<color=#D270F5><size=250>Set a checkpoint any time. Place it again to replace the previous one!<br>\nYou can also reset to teleports with
+U1614 [m_text] Set your streamer name yo!
+U1615 [m_text] SETTINGS
+U1616 [m_text] SETTINGS\n<color=#D270F5><size=1.25>There are a ton of settings worth looking into, there's a lot!</size></color>
+U1617 [m_text] SEWER FACTORY
+U1618 [m_text] SewnChaos
+U1619 [m_text] SHOP
+U1620 [m_text] Short Jump
+U1621 [m_text] SIDE JUMP\n<color=#D270F5><size=1.15>Reverse direction and jump during the skid for extra height.</size></color>
+U1622 [m_text] SILVER
+U1623 [m_text] Skip Level?
+U1624 [m_text] SLIPPERY: NO!\n<color=#D270F5><size=1.25>Roll over slippery surfaces with rollout!</size></color>
+U1625 [m_text] Slots:
+U1626 [m_text] SLOW MOTION
+U1627 [m_text] SMALL JUMP\n<color=#D270F5><size=1.25>Tap for a short jump.</size></color>
+U1628 [m_text] SMALL PUNCHES\n<color=#D270F5><size=1.25>Spam to throw little punches!</size></color>
+U1629 [m_text] Snow \nCup
+U1630 [m_text] SOAR THE SKIES!
+U1631 [m_text] Some say it’s a descendant of a dragon, but it’s really just an Apocadesertian lizard.
+U1632 [m_text] SOMETHING ELSE
+U1633 [m_text] sonicyellow
+U1634 [m_text] SOUND SYSTEM
+U1635 [m_text] SPAM
+U1636 [m_text] SPECIAL THANKS
+U1637 [m_text] SPECIAL UNLOCK!
+U1638 [m_text] Sperbs
+U1639 [m_text] SPIN HEX
+U1640 [m_text] SPIN MODS
+U1641 [m_text] SPIN TO ADJUST CANNON\n<color=#D270F5><size=1.25>Spin to adjust cannon angle!</size></color>
+U1642 [m_text] SPIN TO BREAK\n<color=#D270F5><size=1.25>Spin to break these cracked metal boxes!</size></color>
+U1643 [m_text] SPIN TO BREAK\n<color=#D270F5><size=1.25>Spin to break these sweet crystals!</size></color>
+U1644 [m_text] SPIN TO ELEVATE\n<color=#D270F5><size=1.25>Spin gears to rise up!</size></color>
+U1645 [m_text] SPIN TO REDUCE POISON\n<color=#D270F5><size=1.25>Spin a bunch to shake off the poison! Go, go, go!</size></color>
+U1646 [m_text] START CHALLENGE
+U1647 [m_text] START COURSE
+U1648 [m_text] START GAME
+U1649 [m_text] START LEVEL
+U1650 [m_text] START NEW GAME
+U1651 [m_text] START TRIAL
+U1652 [m_text] Stefano Petrullo\n\nGreg Jones
+U1653 [m_text] SUBMIT BUG/FEEDBACK
+U1654 [m_text] SUBWAY SURFING
+U1655 [m_text] SUPER FUN
+U1656 [m_text] SUPER JUMP\n<color=#D270F5><size=1.25>Jump during a spin!</size></color>
+U1657 [m_text] SUPER MEGA DEMON SOCCER GOLF DELUXE!!!
+U1658 [m_text] SUPER RUN
+U1659 [m_text] SUSAN CRECELIUS\n\nPHILLIP SACRAMENTO\n\nAIMEE SMITH\n
+U1660 [m_text] SUSAN CRECELIUS\n\nPHILLIP SACRAMENTO\n\nAIMEE SMITH\n\nTHOMAS BURT\n\nPATRICK CRECELIUS\n& ZACH FENDELMAN\n\nSEAN CHIPLOCK
+U1661 [m_text] SWITCH PROFILE
+U1662 [m_text] SYSTEMS
+U1663 [m_text] TAKE IT EASY!\n<color=#D270F5><size=1.25>There's a lot to learn about your moveset here but you don't "need" most of it! Learn it intuitively!</size></color>
+U1664 [m_text] TAKE PHOTO
+U1665 [m_text] TanukiTale
+U1666 [m_text] Tap/Hold for TIME OUT\n<color=#D270F5><size=1.1>Aim, charge and shoot to create a slowdown bubble!</size></color>
+U1667 [m_text] teddy
+U1668 [m_text] TELEPORT TO CHECKPOINT\n<color=#D270F5><size=1>Place antother checkpoint &\n interact with it to teleport to \nthe other checkpoint.</size></color>
+U1669 [m_text] Tensen
+U1670 [m_text] Test
+U1671 [m_text] Test Mod
+U1672 [m_text] TESTERS
+U1673 [m_text] THANK YOU FOR PLAYING!
+U1674 [m_text] THE DEMON WORLD IS INHABITED BY ALL KINDS OF NASTIES...
+U1675 [m_text] THE DEVS CERTAINLY DIDN'T.
+U1676 [m_text] THE SUPER JUMP<br>\n<color=#D270F5><size=200>If you DON'T double jump but spin first, and THEN jump out of the spin you will perform a very long super jump! </size></color><br>\n<color=#FFB600><size=220>HOLD LAST JUMP INPUT UNTIL YOU LAND TO BOUNCE.</size></color>
+U1677 [m_text] These vinyl-unlocked remix levels are harder!
+U1678 [m_text] Third Triple Jump
+U1679 [m_text] Third Tripple Jump
+U1680 [m_text] This b-e-a-uuuuuutiful challenge is all about that nifty hookshot of yours, yup yup! What a great amount of fuuuuun!
+U1681 [m_text] THIS ICON INDICATES WHEN YOUR GAME'S PROGRESS HAS BEEN SAVED.
+U1682 [m_text] This is a return trip, mix it up! <b><color=#D9A800>(RETURN TRIP)</b></color>
+U1683 [m_text] THIS WILL CAUSE A SLIDE!\n<color=#D270F5><size=1.25>You've got limited control during it.</size></color>
+U1684 [m_text] This will erase any existing gameplay data, are you sure?
+U1685 [m_text] This will reset ALL your progress!!! Are you sure you wanna do it champ?
+U1686 [m_text] This will reset your settings to their defaults, are you sure?
+U1687 [m_text] THROW PUNCH\n<color=#D270F5><size=1.1>Tap for small punch. Hold to charge for strong punch.</size></color>
+U1688 [m_text] THROW PUNCH\n<color=#D270F5><size=1.25>Hold to charge punch to deflect bullets! </size></color>
+U1689 [m_text] TIDAL CLIMB
+U1690 [m_text] TIGHT RAVINE
+U1691 [m_text] TIME LEFT:
+U1692 [m_text] Time left:
+U1693 [m_text] Time Out
+U1694 [m_text] TIME OUT BELL\n<color=#D270F5><size=1.25>Hit that bell to create a huge time out zone!</size></color>
+U1695 [m_text] TIME OUT\n<color=#D270F5><size=180>Hold the input to charge up and release to shoot a time bullet! You can press the input again to trigger a shot mid-flight! The greater the charge, the greater the size of the time bubble you create! \n\nEverything within the time bubble is slowed down A LOT compared to you!!</size></color>
+U1696 [m_text] TIME TO DYE (YOUR STUFF)!
+U1697 [m_text] TischFracht
+U1698 [m_text] Title
+U1699 [m_text] TO UNLOCK LEVEL GATE!
+U1700 [m_text] TOGGLE AUTO CAM\n<color=#D270F5><size=1.1>Toggle whether the camera moves automatically or not!</size></color>
+U1701 [m_text] TOGGLE CAM
+U1702 [m_text] TOP ROOFS
+U1703 [m_text] TOPSY TURVY
+U1704 [m_text] TOTAL COMPLETION:
+U1705 [m_text] Total Rewards:
+U1706 [m_text] Totes, gimme!
+U1707 [m_text] TRIAL OF THE WEEK!
+U1708 [m_text] TRIALS
+U1709 [m_text] TRIPLE JUMP\n<color=#D270F5><size=1.15>Immediately jump again after landing, each successive jump is higher.</size></color>
+U1710 [m_text] TROPHY TIME:
+U1711 [m_text] TRY CHECKING YOUR TIME A LITTLE LATER IF THE DISPLAYED TIME ISN'T UP TO DATE
+U1712 [m_text] TURF MODS
+U1713 [m_text] TURF RADIAL\n<color=#D270F5><size=1.25>Hold and select your ability while in the air!</size></color>
+U1714 [m_text] TURF RADIAL\n<color=#D270F5><size=1.25>Hold and select your ability!</size></color>
+U1715 [m_text] TURF WHEEL ABILITY<br>\n<color=#D270F5><size=200>Hold the input to bring up the turf ability wheel! Then select the relevant ability and let go! </size></color>\n\n<color=#FFB600><size=220>You can also tap the button to cycle between them quickly.</size></color>
+U1716 [m_text] TURF: APOCADESERT
+U1717 [m_text] TURN AROUND YOUR CAMERA WHEN INSIDE, TRUST ME!
+U1718 [m_text] Uh oh, seems like your controller has disconnected! Please reconnect a controller to continue.
+U1719 [m_text] UNION BUILDS
+U1720 [m_text] UNITY
+U1721 [m_text] Unlock all the remix levels by finding the hidden vinyls, collect all the sweets, beat all the trophies...\n\n<color=#FF3F2B>WHO KNOWS WHAT AWAITS YOU AT 100% COMPLETION?</color>
+U1722 [m_text] UNLOCKED <size=80><color=#E37B00>TURF</color></size>\nABILITIES:
+U1723 [m_text] UNTITLED
+U1724 [m_text] URBTOPS
+U1725 [m_text] USE EVERYTHING YOU LEARNED TO CLIMB THIS TOWER!
+U1726 [m_text] USEFUL MODS\n<color=#D270F5><size=1.25>Spend your sweets on useful gameplay modifiers in the main menu.</size></color>
+U1727 [m_text] User:  StrangeBloops
+U1728 [m_text] VETASOFT\n\nKRONNECT\n\n\nTHOMAS HOURDEL\n\nHITBOX TEAM\n\n\nFORST\n\nKRIPTO FX\n
+U1729 [m_text] VFX
+U1730 [m_text] VIEW IN ALBUM:
+U1731 [m_text] visit the mod shop to buy the ability of placing 3 checkpoints!
+U1732 [m_text] VOICE ACTING
+U1733 [m_text] VOLCANIC TRIO
+U1734 [m_text] VULNERABILITY:
+U1735 [m_text] WAIT... IT'S CALLED GIBBERISH?
+U1736 [m_text] WALK SLOWLY\n<color=#D270F5><size=1.25>Adjust your speed!</size></color>
+U1737 [m_text] WALL JUMP\n<color=#D270F5><size=1>Jump against a wall to slide down and jump off it. Only works in human form.</size></color>
+U1738 [m_text] WANNA PASS? <size=5><br>BEAT DEM PIGGIES!
+U1739 [m_text] WANNA PASS? <size=5><br>DEFLECT DEM BULLETS!
+U1740 [m_text] WANNA PASS? <size=5><br>FIND DAT CAKE!
+U1741 [m_text] WANNA PASS? <size=5><br>MOVE DEM\nCRATES & BALLS!
+U1742 [m_text] WANNA PASS? <size=5><br>SET ANOTHER FLAG & TELEPORT!
+U1743 [m_text] WARNING! THESE ARE EXTRA TOUGH CHALLENGES!
+U1744 [m_text] WATCH YOUR SHADOW!\n<color=#D270F5><size=1.1>Look at the circular drop shadow beneath you to know exactly where you will land!</size></color>
+U1745 [m_text] WATER BASIN
+U1746 [m_text] WATER HILLS
+U1747 [m_text] WAVE 0/0
+U1748 [m_text] We fixed an illegal tech move and had to delete everyone's best local times for the current trial to ensure leaderboards remain clean. \n\nDon't worry, <b>YOUR</b> time is still on the leaderboards <i>IF</i> your time was legit! \n\nThe wipe only occurred for your local display.\r
+U1749 [m_text] We recommend playing with a gamepad of your choice:
+U1750 [m_text] WE WILL NOW FORWARD YOU TO YOUR BROWSER, MAKE SURE TO BE LOGGED INTO <color=#24A5E3>TWITTER</color>. ENTER THE <color=#E59606>7 DIGIT PIN</color> IN THE FIELD BELOW TO LINK YOUR <color=#24A5E3>TWITTER</color> ACCOUNT.\n
+U1751 [m_text] WE'RE NOT OPEN YET!\n<size=1.25>But get ready for the ultimate demon soccer golf challenge soon!</size>
+U1752 [m_text] Webbinmaine
+U1753 [m_text] WHAT A HOOK!
+U1754 [m_text] What? No Way!
+U1755 [m_text] Whirlwind
+U1756 [m_text] WIN
+U1757 [m_text] WIND STREAMS\n<color=#D270F5><size=1.25>Fly into wind streams for a boost!</size></color>
+U1758 [m_text] WINGED DEMON
+U1759 [m_text] WISHLIST ON STEAM!
+U1760 [m_text] WOAH! REALLY?!
+U1761 [m_text] WOODLANDS
+U1762 [m_text] Would you like to purchase Flutter Flight for this amount?
+U1763 [m_text] Would you like to try this level again? Any progress in the current level will be lost.
+U1764 [m_text] Yeah! <br>Go For It!
+U1765 [m_text] Yeah! <br>Go Time!
+U1766 [m_text] Yo! This ain't for your eyes!\n<color=#D270F5><size=1.1>I see we have a boundary breaker on our hands, huh? Shoo, shoo!!</size></color>
+U1767 [m_text] YOU ARE NOT DONE YET!
+U1768 [m_text] You can flutter your wings one more time in your double jump demon form.
+U1769 [m_text] YOU HAVE BESTED THE TOWER
+U1770 [m_text] YOU HAVE STOLEN EVERY BATTERY FROM ME.\n<color=#FF6700><size=1.25>I would be furious, if I weren't forced to recognize you as our leader now. So, congratulations.</size></color>
+U1771 [m_text] You spin like a cyclone, twirling enemies around you! Can repeatedly trigger to spin longer, eventually triggering a dizzy state.
+U1772 [m_text] YOU SURE?!
+U1773 [m_text] YOU'VE UNLOCKED:
+U1774 [m_text] YOUR BEST TIME:
+U1775 [m_text] YOUR RECORD:
+U1776 [m_text] Yup, That's Me!
+U1777 [modShopHint] Nubi's got some premo artifacts that help you take down the Demon King! \n\nYou should check out his shop in the center of town.
+U1778 [name] A Crumbling City!
+U1779 [name] A Foreign Visitor!
+U1780 [name] A full on Invasion!
+U1781 [name] A Gladiator’s Nightmare!
+U1782 [name] A Mustache of Legend!
+U1783 [name] A Nerd’s Den!
+U1784 [name] A Quiet Respite!
+U1785 [name] A Real Hermit Crab!
+U1786 [name] A Red Herring?!
+U1787 [name] A Tragedy!
+U1788 [name] Abominable Nuisance!
+U1789 [name] An Artist’s Manifesto!
+U1790 [name] Ancient Crabbies!
+U1791 [name] Aqua Assault
+U1792 [name] Baba Nono!
+U1793 [name] Baby Pig
+U1794 [name] Back Off
+U1795 [name] Ball Pit
+U1796 [name] Ballad of Ice & Fire
+U1797 [name] Big Fandom
+U1798 [name] Bird’s Eye View!
+U1799 [name] Breath of Fresh Air
+U1800 [name] Bridge to the Heavens!
+U1801 [name] Bullet Heck
+U1802 [name] Bully the Bullies
+U1803 [name] Burning Lungs
+U1804 [name] Burst Dribble
+U1805 [name] Cats love Snow.
+U1806 [name] Clay Mud
+U1807 [name] Cloudy with a Chance of Bougie!
+U1808 [name] Crab’s Revolt at Night!
+U1809 [name] Crane-ing my Neck, get it?!
+U1810 [name] Danksy’s new Dopeness!
+U1811 [name] Das Demonen Boot!
+U1812 [name] Dawn of Another Day!
+U1813 [name] Demon King
+U1814 [name] Desert Gecko
+U1815 [name] Diamonds are a Demon’s Best Friend!
+U1816 [name] Dr. Jones would be Proud!
+U1817 [name] Energy Shielding
+U1818 [name] Escape from the City
+U1819 [name] Exclusive VIP Viewing!
+U1820 [name] Excuuuuuse me, Fairy!
+U1821 [name] Existing isn’t a Crime!
+U1822 [name] Explorer’s Party!
+U1823 [name] Falling Dilemma
+U1824 [name] Feelin Jumpy
+U1825 [name] Flag Hoarder
+U1826 [name] Flutter Boost
+U1827 [name] For the Sake of Democracy!
+U1828 [name] Frigid Beauty...
+U1829 [name] Frozen Solid
+U1830 [name] Gale Dash
+U1831 [name] Gloomy Crow
+U1832 [name] Gotta Go Fast
+U1833 [name] Gotta Go Faster
+U1834 [name] Gotta Hand it to Them
+U1835 [name] Greedy Piggies!
+U1836 [name] Guardian Angel
+U1837 [name] Hidden Thiefs.
+U1838 [name] Hide And Seek
+U1839 [name] Hole 10: Hole in One
+U1840 [name] Hole 1: Beginner's Luck
+U1841 [name] Hole 2: Ramp it Up
+U1842 [name] Hole 3: Bonus Round
+U1843 [name] Hole 4: Shooting for Stars
+U1844 [name] Hole 5: Drowning in Strikes
+U1845 [name] Hole 6: Birdie's Flight
+U1846 [name] Hole 7: Pigsty
+U1847 [name] Hole 8: Bully Corner
+U1848 [name] Hole 9: Bumpy Road
+U1849 [name] Hot Tamale, Hot Hot Tamale!
+U1850 [name] Ice to Meet You!
+U1851 [name] Icy Waters
+U1852 [name] Laser Tag
+U1853 [name] Lavin' It
+U1854 [name] Let's Go Exploring!
+U1855 [name] Light As A Feather
+U1856 [name] Lin Doll
+U1857 [name] Lively-ish Candy!
+U1858 [name] Lobster Trap
+U1859 [name] Luci
+U1860 [name] Made You Look
+U1861 [name] Me’ Demon’s Treasures, Yoho!
+U1862 [name] Midgi
+U1863 [name] Murder on the Express!
+U1864 [name] Narrow Window
+U1865 [name] Negative Nancy
+U1866 [name] Neo Nuveau Mouse
+U1867 [name] Ninja Bird
+U1868 [name] No Time To Waste
+U1869 [name] None
+U1870 [name] Pachinko Pinball
+U1871 [name] Peaka Bunny
+U1872 [name] Pet Rock
+U1873 [name] Pig Sty
+U1874 [name] Pigeon Loft
+U1875 [name] Piggy, let down your Hair!
+U1876 [name] Pins and Needles
+U1877 [name] Pipe Dream
+U1878 [name] Porco Rosso
+U1879 [name] Protective Wisp
+U1880 [name] Ramping Boosts
+U1881 [name] Revving Punches
+U1882 [name] Ringer
+U1883 [name] Rotating Rounds
+U1884 [name] Round and Round
+U1885 [name] Safety Bubble
+U1886 [name] Seaside Crab
+U1887 [name] Serpentine Handling
+U1888 [name] Sidewinder
+U1889 [name] Skippy Head
+U1890 [name] Sky High
+U1891 [name] Sky Walker
+U1892 [name] Slime-san
+U1893 [name] Slip or Slide
+U1894 [name] Slippery Slalom
+U1895 [name] Slippery Stuff
+U1896 [name] Snowy Playground
+U1897 [name] Speed Snake
+U1898 [name] Split Focus
+U1899 [name] Spooooky Mansion!
+U1900 [name] Stick Around
+U1901 [name] Sticky Situation
+U1902 [name] Stinky Situation
+U1903 [name] Stoic Justice
+U1904 [name] Surveillance State
+U1905 [name] Sweaty, Glistening Feathers!
+U1906 [name] Teddy Bear
+U1907 [name] The Best Seats in the House!
+U1908 [name] The Center of Centers!
+U1909 [name] The Eel Deal?
+U1910 [name] The King’s Lair!
+U1911 [name] Throwaway Can!
+U1912 [name] Time Out Tantrum
+U1913 [name] Time Out Wizards
+U1914 [name] Topsy Turvy?
+U1915 [name] Toy Poodle
+U1916 [name] Triple Tussle
+U1917 [name] Tubular Vents
+U1918 [name] Turn On the Enlightenment!
+U1919 [name] Turning Heads
+U1920 [name] Underwater Turbulence
+U1921 [name] Updraft
+U1922 [name] Uphill Battle
+U1923 [name] Walled In
+U1924 [name] Weighty Decisions
+U1925 [name] What are You in For?!
+U1926 [name] Whirlpool
+U1927 [name] Who’s the Darn Poet?!
+U1928 [name] Winged Demon
+U1929 [name] Womp Womp
+U1930 [name] You Jelly?
+U1931 [nextHexIndicatorContent] FLOOR {0}
+U1932 [petShopHint] I can't go out in the field with ya Beebz, but you could maybe pick up a buddy to keep you company at the ol' pet shop in the outskirts!
+U1933 [promptContent] Would you like to get help with {0} for this amount?\n\nYou will be taken to the level's gate and any progress in the current level will be lost.
+U1934 [promptContent] Would you like to purcahse {0} for this amount?
+U1935 [promptContent] Would you like to purchase {0} for this amount?
+U1936 [unlockedLabel] NABBED
+U1937 [unlockedLabel] NEW STUFF

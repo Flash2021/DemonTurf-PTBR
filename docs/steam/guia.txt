@@ -1,0 +1,47 @@
+﻿CRIAR EM: https://steamcommunity.com/sharedfiles/editguide/?appid=1325900
+TÍTULO: Tradução PT-BR completa - Demon Turf
+DESCRIÇÃO: Tradução completa de Demon Turf para português do Brasil, com instalador. Download, instalação e créditos. Por Flash21.
+CATEGORIA: Modding or Configuration
+IDIOMA: Portuguese - Brazil
+
+======== Sobre a tradução ========
+Tradução completa para português do Brasil, feita a partir do inglês, o idioma original do jogo. Vale para os três jogos da pasta do Demon Turf: o jogo principal, o [b]Neon Splash[/b] e o [b]Tower[/b], além do launcher.
+
+[b]O que está em português[/b]
+[list]
+[*]Todos os diálogos, com o jeito de falar de cada personagem
+[*]Menus, opções, tutoriais, lista de golpes, loja, mods, tinturas, mascotes, fotos, recordes e créditos
+[*]Imagens com texto refeitas com as letras do próprio jogo: placas, cartazes, grafites, letreiros, os telões da pista de esqui e as placas do Tower
+[*]Acentos que faltavam desenhados na fonte principal
+[/list]
+Versão da tradução: 1.0, para a versão Steam do jogo. Gratuita.
+
+======== Download ========
+A tradução fica na página do projeto no GitHub:
+[url=https://github.com/Flash2021/DemonTurf-PTBR]https://github.com/Flash2021/DemonTurf-PTBR[/url]
+
+Lá, siga o link da seção "Baixar" e baixe o arquivo [b]DemonTurf_Traducao_PTBR_v1.0.exe[/b].
+
+======== Como instalar ========
+[olist]
+[*]Baixe o instalador e feche o jogo.
+[*]Execute o instalador. Ele procura o jogo sozinho; se não achar, selecione o [b]Demon Turf.exe[/b] na pasta do jogo.
+[*]Abra o jogo pela Steam. O português ocupa o lugar do inglês nos três jogos; as vozes não mudam.
+[/olist]
+As cópias separadas do Neon Splash e do Tower na Steam (se você tiver) não são traduzidas: o instalador traduz as versões que ficam dentro da pasta do Demon Turf. Continuam no original: os logotipos, os nomes nos créditos, os vídeos da galeria de bastidores e o que a Steam mostra fora do jogo.
+
+======== Atualizações e desinstalação ========
+[b]Se o jogo atualizar[/b]
+Se a Steam restaurar os arquivos, o jogo volta para o inglês: execute o instalador de novo.
+
+[b]Para desinstalar[/b]
+Configurações do Windows > Aplicativos > "Tradução PT-BR" do jogo > Desinstalar. Os arquivos originais do jogo são restaurados. Feche o jogo antes de desinstalar.
+
+======== Créditos ========
+[b]Tradução PT-BR:[/b] Flash21
+
+A tradução é gratuita.
+
+Achou um erro? Comente aqui dizendo onde aparece e como está escrito.
+
+Tradução feita por fã, sem vínculo com Fabraz e Playtonic Friends.

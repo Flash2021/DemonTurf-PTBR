@@ -1,0 +1,59 @@
+﻿DEMON TURF - TRADUÇÃO PT-BR v1.0
+================================
+
+Tradução PT-BR: Flash21
+Apoie o tradutor (opcional): https://livepix.gg/flash21
+Arquivos da tradução: https://github.com/Flash2021/DemonTurf-PTBR
+
+Jogo original: Demon Turf, da Fabraz / Playtonic Friends (versão Steam).
+
+O QUE É INSTALADO
+A tradução vale para os três jogos que vêm na pasta do Demon Turf:
+o jogo principal, o Demon Turf: Neon Splash e o Demon Turf Tower
+(os dois últimos abrem pelo menu do próprio Demon Turf). O launcher,
+a tela de escolha do jogo que abre primeiro, também está traduzido.
+
+Textos em português: todos os diálogos, nomes de personagens, menus,
+opções, tutoriais e lista de golpes, loja, mods, tinturas, mascotes,
+fotos, nomes de fases, desafios, recordes, dicas, avisos, a galeria de
+bastidores e os créditos. A tradução foi feita a partir do inglês, o
+idioma original do jogo.
+
+Também foram traduzidas as imagens com texto, refeitas com as letras
+e as cores do próprio jogo: placas, cartazes ("Beebz para Rainha",
+Fábrica de Esgoto, "Resista!"), grafites, letreiros (Fliperama do Vlad,
+Coliseu, Pós-Esqui), os telões da pista de esqui, o logo do Super Mega
+Futegolfe Demoníaco Deluxe, a tela "INICIANDO..." e as placas do Tower.
+A fonte principal ganhou os acentos que faltavam.
+
+Continuam no original: o logotipo do jogo e os da abertura, os nomes nos
+créditos, o grafite "ARMADAY4LIFE" (nome da gangue), os cartazes em
+japonês, o anúncio no telão da cidade, os vídeos da galeria de
+bastidores (filmagens de versões antigas do jogo) e o que a Steam mostra
+fora do jogo. As vozes não mudam.
+
+As conquistas da Steam e os jogos salvos não são afetados.
+
+Se você tiver o Neon Splash ou o Tower instalados como jogos separados
+na Steam, essas cópias separadas continuam em inglês: este instalador
+traduz as versões que ficam dentro da pasta do Demon Turf.
+
+COMO INSTALAR
+1. Feche o jogo.
+2. Execute o instalador. Ele procura o jogo sozinho; confira o caminho
+   do "Demon Turf.exe" (ou clique em Procurar e selecione o executável
+   na pasta do jogo) e clique em Avançar.
+3. Abra o jogo pela Steam.
+
+O instalador confere se os arquivos do jogo são da versão esperada
+antes de mexer em qualquer coisa. Ele guarda uma cópia dos arquivos
+originais (cerca de 2 GB) para poder desinstalar.
+
+COMO DESINSTALAR
+Painel de Controle > Programas > "Demon Turf - Tradução PT-BR".
+Os arquivos do jogo voltam a ser os originais.
+
+SE A STEAM ATUALIZAR O JOGO
+Se a Steam restaurar os arquivos, basta executar o instalador de novo.
+Se ele disser que um arquivo não é da versão esperada, o jogo recebeu
+uma atualização e a tradução precisa ser ajustada.

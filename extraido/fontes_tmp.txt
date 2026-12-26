@@ -1,0 +1,43 @@
+### Demon Turf/Demon Turf_Data
+StreamingAssets\aa\StandaloneWindows64\core-transitionmenu_assets_all.bundle ChevyRay - Magic Book SDF - Overlay 94 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\decorations-forktown_assets_humanoidobjects.bundle LiberationSans SDF 250 acentos fallbacks 0 
+StreamingAssets\aa\StandaloneWindows64\environment-forktownrooms_assets_photohuntquest(camera).bundle LiberationSans SDF 250 acentos fallbacks 0 
+StreamingAssets\aa\StandaloneWindows64\fontscore_assets_all.bundle ChevyRay - Magic Book SDF (World Canvas) 92 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\fontscore_assets_all.bundle ChevyRay - Magic Book SDF 94 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\gui-arenamenu_assets_all.bundle ChevyRay - Magic Book SDF - Overlay 94 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\gui-batterythiefmenu_assets_all.bundle ChevyRay - Magic Book SDF - Overlay 94 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\gui-dialogue_assets_all.bundle ChevyRay - Magic Book SDF - Overlay 94 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\gui-documentationmenu_assets_all.bundle ChevyRay - Magic Book SDF - Overlay 94 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\gui-dsgmenu_assets_all.bundle ChevyRay - Magic Book SDF - Overlay 94 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\gui-dyesmenubuy_assets_all.bundle ChevyRay - Magic Book SDF - Overlay 94 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\gui-gameplayhud_assets_all.bundle ChevyRay - Magic Book SDF - Overlay 94 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\gui-leaderboard_assets_all.bundle ChevyRay - Magic Book SDF - Overlay 94 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\gui-minichallengesmenu_assets_all.bundle ChevyRay - Magic Book SDF - Overlay 94 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\gui-modsmenubuy_assets_all.bundle ChevyRay - Magic Book SDF - Overlay 94 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\gui-petsmenubuy_assets_all.bundle ChevyRay - Magic Book SDF - Overlay 94 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\gui-petsmenuequip_assets_all.bundle ChevyRay - Magic Book SDF - Overlay 94 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\gui-photohuntmenu_assets_all.bundle ChevyRay - Magic Book SDF - Overlay 94 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\gui-racehud_assets_all.bundle ChevyRay - Magic Book SDF - Overlay 94 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\gui-winmenu_assets_all.bundle LiberationSans SDF 250 acentos fallbacks 0 
+StreamingAssets\aa\StandaloneWindows64\gui-winmenu_assets_all.bundle ChevyRay - Magic Book SDF - Overlay 94 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\misc_assets_persistingprefabmanager.bundle LiberationSans SDF 250 acentos fallbacks 0 
+StreamingAssets\aa\StandaloneWindows64\npcs-yookalaylee_assets_all.bundle ChevyRay - Magic Book SDF - Overlay 94 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\object-computerterminal_assets_all.bundle ChevyRay - Magic Book SDF - Overlay 94 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\player_assets_all.bundle ChevyRay - Magic Book SDF - Overlay 94 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\scenes_scenes_cutscene_splash.bundle ChevyRay - Magic Book SDF - Overlay 94 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\fontsspecialized_assets_assets\images\fonts\chevyray-magicbooksdf(flat).asset.bundle ChevyRay - Magic Book SDF (Flat) 92 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\fontsspecialized_assets_assets\images\fonts\chevyray-magicbooksdf(neonglow).asset.bundle ChevyRay - Magic Book SDF (Neon Glow) 92 SEM fallbacks 0 dinamica
+### Demon Turf Neon Splash/Demon Turf NEON SPLASH_Data
+StreamingAssets\aa\StandaloneWindows64\core-managers_assets_persistingprefabmanager.bundle LiberationSans SDF 250 acentos fallbacks 0 
+StreamingAssets\aa\StandaloneWindows64\fontscore_assets_all.bundle ChevyRay - Magic Book SDF (World Canvas) 92 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\fontscore_assets_all.bundle ChevyRay - Magic Book SDF 94 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\fontscore_assets_all.bundle ChevyRay - Magic Book SDF - Overlay 94 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\fontsspecialized_assets_chevyray-magicbooksdf(flat).bundle ChevyRay - Magic Book SDF (Flat) 92 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\gui-winmenu_assets_all.bundle LiberationSans SDF 250 acentos fallbacks 0 
+### Demon Turf Tower/Demon Turf TOWER_Data
+StreamingAssets\aa\StandaloneWindows64\core-managers_assets_persistingprefabmanager.bundle LiberationSans SDF 250 acentos fallbacks 0 
+StreamingAssets\aa\StandaloneWindows64\fontscore_assets_all.bundle ChevyRay - Magic Book SDF (World Canvas) 92 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\fontscore_assets_all.bundle ChevyRay - Magic Book SDF 94 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\fontscore_assets_all.bundle ChevyRay - Magic Book SDF - Overlay 94 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\fontsspecialized_assets_chevyray-magicbooksdf(flat).bundle ChevyRay - Magic Book SDF (Flat) 92 SEM fallbacks 0 dinamica
+StreamingAssets\aa\StandaloneWindows64\gui-winmenu_assets_all.bundle LiberationSans SDF 250 acentos fallbacks 0 
