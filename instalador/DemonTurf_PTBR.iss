@@ -119,7 +119,7 @@ begin
   Lista[30] := 'Demon Turf_Data\Demon Turf Neon Splash\Demon Turf NEON SPLASH_Data\StreamingAssets\aa\StandaloneWindows64\scenes_scenes_neonpanic_playground.bundle'; ShaO[30] := '6dfa0e5d5be626dfb19d61184323f7b2a5cba195'; ShaP[30] := '3e65b329bdf98f1d55dafd57b47f63041ceb6ed6';
   Lista[31] := 'Demon Turf_Data\Demon Turf Neon Splash\Demon Turf NEON SPLASH_Data\il2cpp_data\Metadata\global-metadata.dat'; ShaO[31] := 'b5b47c806a54d03823d20547d2c5c54942573531'; ShaP[31] := '101d943688fc9204c1650834ed70ca05744201b6';
   Lista[32] := 'Demon Turf_Data\Demon Turf Neon Splash\Demon Turf NEON SPLASH_Data\level0'; ShaO[32] := 'b788b7a4d70f790ad12fbf390ab83420dab5ffb9'; ShaP[32] := 'd8f0c0e0c09daa67690f46b94452d59237dfd509';
-  Lista[33] := 'Demon Turf_Data\Demon Turf Neon Splash\Demon Turf NEON SPLASH_Data\resources.assets'; ShaO[33] := 'c491326c016520779e3137affe50219ed93ca0ed'; ShaP[33] := '973a2db9f7ef5b03d2007a08a62cdd729b998d19';
+  Lista[33] := 'Demon Turf_Data\Demon Turf Neon Splash\Demon Turf NEON SPLASH_Data\resources.assets'; ShaO[33] := 'c491326c016520779e3137affe50219ed93ca0ed'; ShaP[33] := '741af4051008f158505e3db62201aab4696fc615';
   Lista[34] := 'Demon Turf_Data\Demon Turf Tower\Demon Turf TOWER_Data\StreamingAssets\aa\StandaloneWindows64\core-managers_assets_persistingprefabmanager.bundle'; ShaO[34] := '02d0860e1c0a4b82d064423eebe6422d1ec66bba'; ShaP[34] := '3d4a16bcfb3f060c09cd77d34e9754fc68447fad';
   Lista[35] := 'Demon Turf_Data\Demon Turf Tower\Demon Turf TOWER_Data\StreamingAssets\aa\StandaloneWindows64\core-managers_assets_recordsdatamanager.bundle'; ShaO[35] := 'be9f3f541ab554e9d5de08a52997bd013e707b72'; ShaP[35] := 'd96e750f99c8767c05e8425e0e6957ab4b53e43f';
   Lista[36] := 'Demon Turf_Data\Demon Turf Tower\Demon Turf TOWER_Data\StreamingAssets\aa\StandaloneWindows64\core-soundsmanager_assets_soundmanager.bundle'; ShaO[36] := '6caa7a28919564779830f4999c154725fd5a76b3'; ShaP[36] := 'a2853f4a423c45cac26865b6eacd731c6db6b348';
@@ -138,7 +138,7 @@ begin
   Lista[49] := 'Demon Turf_Data\Demon Turf Tower\Demon Turf TOWER_Data\StreamingAssets\aa\StandaloneWindows64\scenes_scenes_towertopcutscenes.bundle'; ShaO[49] := 'c7aa70e8fc0ca4b41d67bf21bc8b65d315854c6e'; ShaP[49] := '28467f01258a2be5c9892a40f5628cd835c66563';
   Lista[50] := 'Demon Turf_Data\Demon Turf Tower\Demon Turf TOWER_Data\il2cpp_data\Metadata\global-metadata.dat'; ShaO[50] := 'dc1634075604cf150c246326224d163acac12a62'; ShaP[50] := '3b0ba80e97bf29ee737e2d81b5d98db5da2d6fcb';
   Lista[51] := 'Demon Turf_Data\Demon Turf Tower\Demon Turf TOWER_Data\level0'; ShaO[51] := 'b9d97b91e0d97de2b166f8b29ec5f760d48f4823'; ShaP[51] := '07535a5e35d493052c8096104d57a8440e9538e2';
-  Lista[52] := 'Demon Turf_Data\Demon Turf Tower\Demon Turf TOWER_Data\resources.assets'; ShaO[52] := 'a4df636c73a30a80a6c4c7a88f96089a796a9bee'; ShaP[52] := '0d4633fe6400cb11ef2bb4c264d72dfd616a44f8';
+  Lista[52] := 'Demon Turf_Data\Demon Turf Tower\Demon Turf TOWER_Data\resources.assets'; ShaO[52] := 'a4df636c73a30a80a6c4c7a88f96089a796a9bee'; ShaP[52] := 'bf6ffb2703923b968c18d811c551de2ac73b5a08';
   Lista[53] := 'Demon Turf_Data\Demon Turf\Demon Turf_Data\StreamingAssets\aa\StandaloneWindows64\arena_assets_all.bundle'; ShaO[53] := '2adfa4699a9865dd98b364eb710bd112c2beb75f'; ShaP[53] := 'db1f71793c88e34d394e8334da479a293abadc46';
   Lista[54] := 'Demon Turf_Data\Demon Turf\Demon Turf_Data\StreamingAssets\aa\StandaloneWindows64\core-records_assets_all.bundle'; ShaO[54] := 'fd2f768eff911da8df9066eff2938ae511f5276f'; ShaP[54] := '51a99479ff1fcd3f03d4fa6f380f061f625b4211';
   Lista[55] := 'Demon Turf_Data\Demon Turf\Demon Turf_Data\StreamingAssets\aa\StandaloneWindows64\core-soundsmanager_assets_soundmanager.bundle'; ShaO[55] := 'ff273f3a64170cfebdc9955259c12aeb31df62f2'; ShaP[55] := '81c3e4573c142b8f0dc7eccebf9f06409b268720';
@@ -308,7 +308,7 @@ begin
   Lista[219] := 'Demon Turf_Data\Demon Turf\Demon Turf_Data\level0'; ShaO[219] := '61888af37e29bec9ef12353cd56e241cbf994a09'; ShaP[219] := 'b3017848feaa80b4fa0de36c09241475503d8802';
   Lista[220] := 'Demon Turf_Data\Demon Turf\Demon Turf_Data\level2'; ShaO[220] := '8bf71b08b869b6e27922f0de9a0284648fef6b0e'; ShaP[220] := '971c919f7a5adef34bd89ce7962904095f8bb5e5';
   Lista[221] := 'Demon Turf_Data\Demon Turf\Demon Turf_Data\level3'; ShaO[221] := '7822e11417b13c0e305e3ed5dd0cb94dfebb1bf6'; ShaP[221] := '3117e3f0d08f1a7b7dff27eca556a4d06cf9fb20';
-  Lista[222] := 'Demon Turf_Data\Demon Turf\Demon Turf_Data\resources.assets'; ShaO[222] := '40d9098f8b8278148cfb49510aa4065dbd5fbc5c'; ShaP[222] := '9dc52929cc06b074947ce7d49bdb531c6f694a35';
+  Lista[222] := 'Demon Turf_Data\Demon Turf\Demon Turf_Data\resources.assets'; ShaO[222] := '40d9098f8b8278148cfb49510aa4065dbd5fbc5c'; ShaP[222] := 'fb9ee90173fc9a3c0a0115af98959d0cf8772245';
   Lista[223] := 'Demon Turf_Data\level0'; ShaO[223] := '7a908d13645a5524054ab4a732b6d2e83e101e65'; ShaP[223] := '6852465298b636003b1d98166167656aa6053829';
 end;
 
